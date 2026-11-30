@@ -1,5 +1,613 @@
 [
   {
+    "id": "2611.37914",
+    "title": "DAJE-JWST Spectroscopy of the Lensed Little Red Dot A2744-QSO1: A Massive Black Hole Enshrouded in Dense Gas",
+    "authors": [
+      "Fan Zou",
+      "Elena Gallo",
+      "Tommaso Treu",
+      "Adriano Fontana",
+      "Guido Roberts-Borsani",
+      "Raunaq Singh Rai",
+      "Massimo Stiavelli",
+      "Giorgia Di Rosa",
+      "Daniel Gilman",
+      "Marco Lombardi",
+      "Piero Rosati",
+      "Paras Sharma",
+      "Ana Acebron",
+      "Lorenzo Bazzanini",
+      "Pietro Bergamini",
+      "Marusa Bradac",
+      "Antonello Calabro",
+      "Riccardo Caleno",
+      "Marco Castellano",
+      "Sunmyon Chon",
+      "Richard Ellis",
+      "Giovanni Gandolfi",
+      "Karl Glazebrook",
+      "Claudio Grillo",
+      "Matthew Malkan",
+      "Massimo Meneghetti",
+      "Matteo Messa",
+      "Takahiro Morishita",
+      "Themiya Nanayakkara",
+      "Evan Nunez-Cravin",
+      "Borja Perez-Diaz",
+      "Paola Santini",
+      "Raffaella Schneider",
+      "Michele Trenti",
+      "Eros Vanzella",
+      "Benedetta Vulcani",
+      "Tommaso Zana"
+    ],
+    "published": "2026-11-27",
+    "updated": "2026-11-27",
+    "category": "astro-ph.GA",
+    "categories": [
+      "astro-ph.GA"
+    ],
+    "topic": "agn",
+    "tags": [
+      "agn",
+      "quasar",
+      "broad-line",
+      "balmer"
+    ],
+    "score": 24,
+    "status": "Preprint / verify journal status",
+    "version": 1,
+    "review_status": "metadata_only",
+    "evidence_level": "arXiv abstract (unreviewed)",
+    "link": "https://arxiv.org/abs/2611.37914",
+    "abstract": "We investigate A2744-QSO1, a triply lensed little red dot at $z=7.04$, with new ultra-deep NIRSpec spectroscopy at $R\\sim1000$ from the Deep Amplified JWST Experiment (DAJE) and archival spectra. Accounting for the lensing time delays, microlensing and achromatic millilensing, we find no significant variability of the H$β$ and H$α$ equivalent widths in seven spectra spanning 2.8 rest-frame years. The variability reported earlier lies within the systematic uncertainties of the measurements, while our limits (15% in H$α$) still allow the $\\lesssim7\\%$ changes expected for an ordinary quasar. The Balmer line profiles reveal an intermediate-width H$α$ component (${\\rm FWHM}\\simeq700$ km s$^{-1}$), with no detected counterpart in H$β$, which likely arises outside the broad-line region. Once this component is excluded, broad H$β$ and H$α$ have comparable widths (${\\rm FWHM}\\simeq2000$ km s$^{-1}$) and imply a black hole mass of $10^{6.7}$-$10^{7.3}$ $M_\\odot$. Within the 0.4 dex scatter of single-epoch estimators, this mass agrees with the dynamical estimate of $10^{7.7\\pm0.3}$ $M_\\odot$, as expected if the lines are broadened by gravity rather than by electron scattering. We detect narrow He I $\\lambda5876$; its ratio to narrow H$β$ is several times the recombination value, requiring very dense gas ($n_e\\gtrsim10^{9}$ cm$^{-3}$) with a small velocity dispersion, outside the broad-line region. The broad Balmer decrement implies either 1.5-3 magnitudes of visual extinction or gas denser than $10^{8.5}$ cm$^{-3}$. Photoionization models of the narrow lines yield $12+\\log({\\rm O/H})=$6.0-7.1 (0.2-3% of the solar value), at which little dust is expected to form. These results point to a massive black hole enshrouded in dense, metal-poor gas.",
+    "lay_summary": "",
+    "scientific_summary": "",
+    "caveat": "",
+    "reference": "Fan Zou, Elena Gallo, Tommaso Treu et al. (2026), arXiv:2611.37914."
+  },
+  {
+    "id": "2611.37513",
+    "title": "A Systematic Search for Broad Absorption Line Outflows in Changing-Look Active Galactic Nuclei",
+    "authors": [
+      "Bin Duan",
+      "Zhicheng He",
+      "Guilin Liu",
+      "Yu Rong",
+      "Zhenyi Cai"
+    ],
+    "published": "2026-11-27",
+    "updated": "2026-11-27",
+    "category": "astro-ph.GA",
+    "categories": [
+      "astro-ph.GA"
+    ],
+    "topic": "agn",
+    "tags": [
+      "active galactic",
+      "agn",
+      "changing-look"
+    ],
+    "score": 23,
+    "status": "Preprint / verify journal status",
+    "version": 1,
+    "review_status": "metadata_only",
+    "evidence_level": "arXiv abstract (unreviewed)",
+    "link": "https://arxiv.org/abs/2611.37513",
+    "abstract": "Changing-look active galactic nuclei (CLAGNs) provide a probe of the relationship between accretion-state transitions and AGN outflows. We systematically searched for broad absorption line (BAL) signatures in a well-defined sample of 370 optically selected CLAGNs and identified one LoBAL source, SDSS J160139.10+412529.3, corresponding to an observed LoBAL fraction of $0.27\\%_{-0.17\\%}^{+0.44\\%}$. The available spectra do not permit an unambiguous ionic identification of the low-ionization absorption trough, which may arise from \\ion{Mg}{2} or \\ion{Fe}{2}. Multi-epoch spectroscopy from SDSS and DESI, together with long-term photometric monitoring, shows a $\\sim$2 mag decline in the $g$ band over two decades, accompanied by substantial weakening of both the \\ion{Mg}{2}/\\ion{Fe}{2} BAL feature and the broad emission lines. The single LoBAL detection in this sample suggests that detectable low-ionization BAL outflows may be uncommon among optically selected CLAGNs, although observational selection effects may also contribute. The observed LoBAL fraction is about a factor of two lower than that in ordinary AGNs with similar Eddington ratios, but the difference is not statistically significant. Larger samples and ultraviolet spectroscopy are required to establish the incidence of BAL outflows among CLAGNs and to determine the ionic origin of the absorption in SDSS J160139.10+412529.3.",
+    "lay_summary": "",
+    "scientific_summary": "",
+    "caveat": "",
+    "reference": "Bin Duan, Zhicheng He, Guilin Liu et al. (2026), arXiv:2611.37513."
+  },
+  {
+    "id": "2611.37786",
+    "title": "JWST/MIRI analysis of star formation and supermassive black hole growth from cosmic dawn to cosmic noon",
+    "authors": [
+      "Jordan C. J. D'Silva",
+      "Christopher J. Conselice",
+      "Duncan Austin",
+      "Qiong Li",
+      "Louis Quilley",
+      "Vadim Rusakov",
+      "Carys J. E. Gilbert",
+      "Megan H. Martinez",
+      "Julien Marabotto"
+    ],
+    "published": "2026-11-27",
+    "updated": "2026-11-27",
+    "category": "astro-ph.GA",
+    "categories": [
+      "astro-ph.GA"
+    ],
+    "topic": "agn",
+    "tags": [
+      "active galactic",
+      "agn",
+      "balmer"
+    ],
+    "score": 18,
+    "status": "Preprint / verify journal status",
+    "version": 1,
+    "review_status": "metadata_only",
+    "evidence_level": "arXiv abstract (unreviewed)",
+    "link": "https://arxiv.org/abs/2611.37786",
+    "abstract": "We investigate the union of star formation and supermassive black hole (SMBH) growth from cosmic dawn to cosmic noon with the Mid-Infrared Instrument (MIRI) on the James Webb Space Telescope (JWST). Photometric redshifts, stellar masses, star formation rates (SFRs) and active galactic nucleus (AGN) bolometric luminosities from a sample of $3218$ galaxies at $1 \\lesssim z \\lesssim 10$ are inferred by EAZY and PROSPECT spectral energy distribution (SED) fitting. The fraction of galaxies hosting significant AGN ($\\geq 10$ per cent of the fitted SED in the rest-frame UV or integrated $3-20 \\, μ\\mathrm{m}$) across redshift and their AGN luminosities ($\\mathrm{L_{AGN} \\gtrsim 10^{44} \\, erg \\, s^{-1}}$) from broadband fitting are generally in agreement with spectroscopic results. Significant AGNs are especially prevalent in galaxies with $\\mathrm{M_{\\star} \\lesssim 10^{9} \\, M_{\\odot}}$ and at $z \\gtrsim 2$, and are located across the breadth of the $\\mathrm{SFR-M_{\\star}}$ plane. The ratio between the SFRs and the AGN matter accretion rates is on average $\\lesssim 1$ in galaxies with $\\mathrm{M_{\\star} \\lesssim 10^{7} \\, M_{\\odot}}$ at $z\\gtrsim 3$. A toy model derived from simple accretion physics indicates that the ratio of their SMBH to stellar masses could have been as much as $\\approx 3$~dex greater than local relations, facilitated by super-Eddington accretion (up to $\\mathrm{λ_{Edd} \\approx 3.7}$). This rapid growth of SMBHs and stars precedes the onset of star formation quenching and AGN downsizing. Lastly, alternative AGN SED models for a subsample of Little Red Dots (LRDs) were explored. Gaseous envelope models estimate a median of $\\approx 0.6$~dex lower AGN luminosities than dusty torus models. The stellar masses of LRDs can be $\\approx 2$~dex lower if the fitted Balmer break largely originates from a non-stellar component.",
+    "lay_summary": "",
+    "scientific_summary": "",
+    "caveat": "",
+    "reference": "Jordan C. J. D'Silva, Christopher J. Conselice, Duncan Austin et al. (2026), arXiv:2611.37786."
+  },
+  {
+    "id": "2611.37480",
+    "title": "Multiwavelength study of NGC 2993 and its candidate ultraluminous X-ray sources",
+    "authors": [
+      "Anastasia Kilina",
+      "Olivier Godet",
+      "Benoît Epinat",
+      "Christophe Morisset",
+      "Andrés Gúrpide"
+    ],
+    "published": "2026-11-27",
+    "updated": "2026-11-27",
+    "category": "astro-ph.HE",
+    "categories": [
+      "astro-ph.HE"
+    ],
+    "topic": "agn",
+    "tags": [
+      "agn",
+      "accretion disk"
+    ],
+    "score": 12,
+    "status": "Preprint / verify journal status",
+    "version": 1,
+    "review_status": "metadata_only",
+    "evidence_level": "arXiv abstract (unreviewed)",
+    "link": "https://arxiv.org/abs/2611.37480",
+    "abstract": "Ultraluminous X-ray sources (ULXs) are accreting stellar-mass compact objects with X-ray luminosities $>10^{39}$ erg s$^{-1}$. Some ULXs are found to ionize their environment by UV/X-ray radiation and/or winds from their supercritical accretion disk. Studying the influence of ULXs on their surroundings may help to better understand physics behind the supercritical accretion onto compact objects. We study the nature of two ULX candidates (ULX1 and ULX2) and of two central sources (X1 and X2) in the NGC 2993 star-forming galaxy interacting with NGC 2992. We aim to understand the local variations in the environment where ULXs are formed, and how their presence influences their surrounding interstellar medium (ISM). We use archival X-ray observations from the Chandra and XMM-Newton X-ray observatories to search for spectral variability and to measure their X-ray fluxes. We use archival data from the MUSE instrument on the Very Large Telescope to study spatially resolved properties of the NGC 2993 ISM. We also perform optical photometry on the counterparts of ULX1 and ULX2 using archival HST images. We found an HST point-like counterpart to ULX2, while ULX1 appears to be located in a HST resolved stellar cluster with a radius of 5.1$\\pm$1.1 pc and a mass below $3.50\\times10^6$ M$_{\\odot}$. We do not detect any significant spectroscopic evidence of the ULX1 impact on its surroundings through either hard X-ray photoionization or shocks, although it may be hidden by the insufficient spatial resolution and/or strong stellar photoionization. In addition, we found a possible local nitrogen enrichment at the ULX1 position, unresolved by MUSE. Its origin is unclear, but it might be associated with the evolution of the binary system leading to ULX1 or with Wolf-Rayet stars present in its host cluster. Finally, we did not find any indication of AGN activity in the galaxy.",
+    "lay_summary": "",
+    "scientific_summary": "",
+    "caveat": "",
+    "reference": "Anastasia Kilina, Olivier Godet, Benoît Epinat et al. (2026), arXiv:2611.37480."
+  },
+  {
+    "id": "2611.37940",
+    "title": "Learning to Jet: A Surrogate Subgrid Model for AGN Feedback in Cosmological Simulations",
+    "authors": [
+      "Leena Iwamoto",
+      "Olga Borodina",
+      "Mark Goldstein",
+      "Carolina Cuesta-Lazaro",
+      "Keiya Hirashima",
+      "Lars Hernquist"
+    ],
+    "published": "2026-11-27",
+    "updated": "2026-11-27",
+    "category": "astro-ph.GA",
+    "categories": [
+      "astro-ph.GA"
+    ],
+    "topic": "agn",
+    "tags": [
+      "active galactic",
+      "agn"
+    ],
+    "score": 10,
+    "status": "Preprint / verify journal status",
+    "version": 1,
+    "review_status": "metadata_only",
+    "evidence_level": "arXiv abstract (unreviewed)",
+    "link": "https://arxiv.org/abs/2611.37940",
+    "abstract": "Cosmological simulations demonstrate the importance of active galactic nuclei (AGN) in quenching star formation and shaping the long-term evolution of galaxies. However, their limited resolution prevents them from directly capturing many important physical processes, including interactions between AGN jets and the surrounding interstellar medium (ISM). Here, we introduce a novel method for modeling AGN jet feedback: a generative flow-matching model with a 3D U-Net architecture, trained to predict AGN jet evolution. Our model is trained on pairs of coarse-grained, high-resolution AGN jet simulations that resolve the turbulent ISM within the central 1 kpc of the host galaxy. The model reproduces the spatial distribution of five key physical quantities and recovers the total energy with a median error of 13.5% over held-out validation simulations. During model rollout, or repeated application of the model to its own outputs, it remains stable over several steps, with final total-energy errors below 10% in the best-performing regimes. At around three orders of magnitude faster than direct simulation, our model functions as a viable subgrid prescription for AGN jet feedback in cosmological simulations.",
+    "lay_summary": "",
+    "scientific_summary": "",
+    "caveat": "",
+    "reference": "Leena Iwamoto, Olga Borodina, Mark Goldstein et al. (2026), arXiv:2611.37940."
+  },
+  {
+    "id": "2611.37406",
+    "title": "Metal-THINGS: Spatially Resolved Dust-to-Gas and CO-to-H2 scaling relations in Low-Mass Galaxies",
+    "authors": [
+      "LE Garduño",
+      "MA Lara López",
+      "J Zaragoza Cardiel",
+      "IA Zinchenko",
+      "LS Pilyugin",
+      "Vidhi Tailor",
+      "Viviana Casasola",
+      "Jesús Gallego",
+      "MM Puebla",
+      "Santiago Alvarez Cordoba",
+      "G Valé",
+      "ME De Rossi",
+      "Sami Dib",
+      "Jacopo Fritz",
+      "Omar López Cruz",
+      "M Valerdi"
+    ],
+    "published": "2026-11-27",
+    "updated": "2026-11-27",
+    "category": "astro-ph.GA",
+    "categories": [
+      "astro-ph.GA"
+    ],
+    "topic": "agn",
+    "tags": [
+      "agn"
+    ],
+    "score": 6,
+    "status": "Preprint / verify journal status",
+    "version": 1,
+    "review_status": "metadata_only",
+    "evidence_level": "arXiv abstract (unreviewed)",
+    "link": "https://arxiv.org/abs/2611.37406",
+    "abstract": "Context. Although global relations between the dust-to-gas ratio (DGR), CO-to-H$_2$ conversion factor ($α_{\\mathrm{CO}}$), and oxygen metallicity are well established, their spatially resolved counterparts on scales of $\\sim 100$-$1000$ pc remain poorly constrained, particularly in low-mass, low-metallicity galaxies. Aims. We aim to characterize local correlations between these interstellar medium (ISM) diagnostics at $\\sim 250$-$550$ pc scales in five nearby low-mass star-forming galaxies (NGC 4214, NGC 2976, NGC 3077, NGC 2403, NGC 925), spanning distances $\\sim 2.9$-$6.4$ Mpc, $\\mathrm{SFR} \\sim 0.05$-$1.09\\,\\mathrm{M}_{\\odot}\\,\\mathrm{yr}^{-1}$, and $12+\\log(\\mathrm{O/H}) \\sim 8.1$-$8.45$. Methods. Oxygen metallicities were derived from optical IFU spectroscopy using the S-calibration. Spatially resolved dust masses were estimated via pixel-by-pixel SED fitting with CIGALE using DustPedia photometry. Atomic gas masses and CO(2-1) luminosities were obtained from THINGS HI 21-cm and HERACLES maps, respectively. DGR and $α_{\\mathrm{CO}}$ were solved simultaneously by relating dust mass to total gas mass. Results. We find a positive DGR-metallicity correlation in all five galaxies, with negative radial DGR gradients in most galaxies except NGC 4214 (flat) and NGC 3077 (positive). We recover an $α_{\\mathrm{CO}}$-metallicity anti-correlation and positive radial gradients for NGC 2403 and NGC 925, while lower-mass galaxies show flat relations and profiles. Conclusions. Our spatially resolved analysis supports the DGR-metallicity and $α_{\\mathrm{CO}}$-metallicity correlations on sub-kiloparsec scales, while revealing significant galaxy-to-galaxy scatter and local deviations not explained by metallicity alone. This highlights the importance of spatially resolved, multi-tracer observations to accurately constrain ISM conditions in low-mass galaxies.",
+    "lay_summary": "",
+    "scientific_summary": "",
+    "caveat": "",
+    "reference": "LE Garduño, MA Lara López, J Zaragoza Cardiel et al. (2026), arXiv:2611.37406."
+  },
+  {
+    "id": "2611.35381",
+    "title": "HST Ultraviolet Spectroscopic and Multi-band Imaging Constraints on the Candidate Coalescing Supermassive Black Hole Binary SDSS J1430+2303",
+    "authors": [
+      "Arran C. Gross",
+      "Xin Liu",
+      "Liam Nolan"
+    ],
+    "published": "2026-11-26",
+    "updated": "2026-11-26",
+    "category": "astro-ph.GA",
+    "categories": [
+      "astro-ph.GA",
+      "astro-ph.HE"
+    ],
+    "topic": "agn",
+    "tags": [
+      "agn",
+      "seyfert",
+      "broad line",
+      "broad-line",
+      "balmer"
+    ],
+    "score": 36,
+    "status": "Preprint / verify journal status",
+    "version": 1,
+    "review_status": "metadata_only",
+    "evidence_level": "arXiv abstract (unreviewed)",
+    "link": "https://arxiv.org/abs/2611.35381",
+    "abstract": "SDSS J1430+2303 is a low-redshift (z=0.081) Seyfert galaxy whose chirping optical and X-ray light curve over 2018-2022 was interpreted as a candidate uneven-mass-ratio highly eccentric supermassive black hole (SMBH) binary on the verge of coalescence (Jiang et al. 2022). We present HST/STIS near-ultraviolet (UV) spectroscopy and HST/WFC3 three-band imaging to test that interpretation. We address two largely independent predictions of the binary scenario. First, a spectral deficit in the near-UV continuum expected from a circumbinary accretion disk: we find no coherent deficit, although systematics in modeling the UV Fe II emission preclude a quantitative upper limit; this null result is not, by itself, is not decisive against a binary because simulations including minidisks predict spectra that differ only modestly from single-AGN templates. Second, a kinematic test based on the broad emission lines: in a relativistic disk-emitter, the low-ionization Mg II line should track the multi-peaked Balmer profile, whereas in a binary in which one SMBH retains a bound broad-line region, Mg II and the broad Balmer lines should be similarly profiled and share a coherent centroid offset from [O III]. Both broad lines are single-peaked with matching widths and lack the double-peaked structure expected for a disk-emitter; the broad Mg II core is blueshifted relative to that of Hbeta by ~640 km s-1, a ~3sigma offset once cross-grating systematics are included. Broad C IV is single-peaked and blueshifted, consistent with a normal accretion-disk wind and uninformative as a centroid anchor. WFC3 imaging shows an elliptical/S0-like host with no significant tidal features at a depth of mu~25.1 mag/arcsec2. We interpret our HST constraints in the context of post-2022 multi-wavelength follow-up, which has found no continuation of the chirping periodicity and disfavors the imminent-merger interpretation.",
+    "lay_summary": "",
+    "scientific_summary": "",
+    "caveat": "",
+    "reference": "Arran C. Gross, Xin Liu, Liam Nolan (2026), arXiv:2611.35381."
+  },
+  {
+    "id": "2611.35552",
+    "title": "The MAGPI Survey: Investigating Properties of He II λ1640 Å Emitters at z ~ 2 - 4",
+    "authors": [
+      "I. U. Aalia",
+      "T. Zafar",
+      "T. Mukherjee",
+      "T. Nanayakkara",
+      "A. Hopkins",
+      "E. Wisnioski",
+      "S. M. Croom",
+      "C. Foster",
+      "C. D. P. Lagos",
+      "J. T. Mendel",
+      "K. E. Harborne",
+      "L. M. Valenzuela",
+      "J. Prathap",
+      "P. Sharda",
+      "X. Lyu",
+      "A. Mailvaganam",
+      "S. Carlson",
+      "A. Raidani",
+      "A. J. Battisti",
+      "D. P. Triani",
+      "I. Breda",
+      "G. van de Ven",
+      "K. Grasha"
+    ],
+    "published": "2026-11-26",
+    "updated": "2026-11-26",
+    "category": "astro-ph.GA",
+    "categories": [
+      "astro-ph.GA"
+    ],
+    "topic": "agn",
+    "tags": [
+      "agn",
+      "broad-line"
+    ],
+    "score": 14,
+    "status": "Preprint / verify journal status",
+    "version": 1,
+    "review_status": "metadata_only",
+    "evidence_level": "arXiv abstract (unreviewed)",
+    "link": "https://arxiv.org/abs/2611.35552",
+    "abstract": "We present a spectroscopic sample of He II λ1640 Å emitting galaxies detected within 56 fields of the Middle Ages Galaxy Properties with Integral Field Spectroscopy (MAGPI) survey over 2 < z < 4. Leveraging VLT/MUSE integral field spectroscopy, we performed spectral inspection combined with spatial analysis of the data cubes to verify He II detections, resulting in 31 He II emitters. After excluding three broad-line AGN, the final sample comprises 28 He II emitters with a median MUV = -21.2. Comparison of rest-frame UV emission line diagnostics with photoionisation models shows that the line ratios are consistent with sub-solar metallicity star-forming systems with moderately high ionisation parameters, with no compelling evidence of dominant AGN activity. Interestingly, ~ 77% of the He II emitters exhibit double-peaked Ly profiles, prompting us to explore their connection with He II. Our results indicate correlations between He II and Lyα properties, suggesting that hard ionising radiation fields in metal-poor star-forming systems are linked to the neutral gas conditions governing Lyα escape. Finally, we identify four sources showing Lyα and He II emission without any UV metal lines, making them potential candidates for chemically primitive systems with very low metallicities.",
+    "lay_summary": "",
+    "scientific_summary": "",
+    "caveat": "",
+    "reference": "I. U. Aalia, T. Zafar, T. Mukherjee et al. (2026), arXiv:2611.35552."
+  },
+  {
+    "id": "2611.36279",
+    "title": "A nearly complete census of ultra bright QSOs at z~4 in the southern hemisphere: the AGN Luminosity Function",
+    "authors": [
+      "Konstantina Boutsia",
+      "Andrea Grazian",
+      "Emanuele Giallongo",
+      "Stefano Cristiani",
+      "Fabio Fontanot",
+      "Giorgio Calderone",
+      "Valentina D'Odorico",
+      "Francesco Guarneri",
+      "Matteo Porru",
+      "Andrea Trost"
+    ],
+    "published": "2026-11-26",
+    "updated": "2026-11-26",
+    "category": "astro-ph.GA",
+    "categories": [
+      "astro-ph.GA"
+    ],
+    "topic": "agn",
+    "tags": [
+      "active galactic",
+      "agn"
+    ],
+    "score": 12,
+    "status": "Preprint / verify journal status",
+    "version": 1,
+    "review_status": "metadata_only",
+    "evidence_level": "arXiv abstract (unreviewed)",
+    "link": "https://arxiv.org/abs/2611.36279",
+    "abstract": "We present a significantly extended and nearly complete determination of the Active Galactic Nuclei (AGN) Luminosity Function (LF) at redshift $z\\sim4$, spanning more than 10 magnitudes in absolute luminosities ($M_{1450}$ = -30.0 to -18.0). We combine a spectroscopically complete, bright-QSO sample from QUBRICS for Y-band$\\leq$18.5 ($\\sim M_{1450} \\leq -27.5$) in the 3.6$\\leq z \\leq$4.2 redshift range, over 13,966 $deg^{2}$, with intermediate-luminosity data from DESI DR1 and faint-end constraints from JWST. This allows us to provide the most stringent constraints to date on the `knee' ($M_{1450}^{*}$) of the LF offering a highly accurate description of the transition between bright and faint AGN populations. Including recent JWST measurements yields higher faint-AGN space densities than most pre-JWST determinations and a fitted faint-end slope of $α=-1.92$. This regime, which has important implications for understanding early supermassive black hole (SMBH) growth and their impact on cosmological Reionization, nevertheless remains subject to substantial field-to-field variance and AGN-classification uncertainties. Comparison with the GAEA semi-analytic model indicates that while theoretical predictions align with faint-end observations, they tend to overpredict the speed of redshift evolution at the bright end between $z\\sim$4 and $z\\sim$5. Our estimate for the $z\\sim$4 LF represents a critical benchmark for studying supermassive black hole (SMBH) evolution and making accurate predictions for future wide-area imaging surveys such as Euclid, Vera Rubin LSST, and Roman.",
+    "lay_summary": "",
+    "scientific_summary": "",
+    "caveat": "",
+    "reference": "Konstantina Boutsia, Andrea Grazian, Emanuele Giallongo et al. (2026), arXiv:2611.36279."
+  },
+  {
+    "id": "2611.36198",
+    "title": "HALO: An AGN Monitoring Program to Constrain the Hubble Constant",
+    "authors": [
+      "Amit Kumar Mandal",
+      "Bożena Czerny",
+      "Francisco Pozo Nuñez",
+      "Vikram Kumar Jaiswal",
+      "Mohammad Hassan Naddaf",
+      "Swayamtrupta Panda",
+      "Paulina Karczmarek",
+      "Grzegorz Pietrzyński"
+    ],
+    "published": "2026-11-26",
+    "updated": "2026-11-26",
+    "category": "astro-ph.GA",
+    "categories": [
+      "astro-ph.GA",
+      "astro-ph.CO",
+      "hep-ph"
+    ],
+    "topic": "agn",
+    "tags": [
+      "agn",
+      "accretion disk"
+    ],
+    "score": 11,
+    "status": "Preprint / verify journal status",
+    "version": 1,
+    "review_status": "metadata_only",
+    "evidence_level": "arXiv abstract (unreviewed)",
+    "link": "https://arxiv.org/abs/2611.36198",
+    "abstract": "We present a model that couples a standard accretion disk, an optional inner hot flow, lamp-post irradiation, a radiation-pressure-regulated BLR, and emission from a dusty torus. Parameterized by black hole mass, accretion rate, inclination, lamp-post height, and cloud properties, the model reproduces the spectral energy distribution (SED), the H$β$ BLR lag, and inter-band continuum delays. Simultaneous SED and lag-spectrum fitting with free accretion rate and luminosity distance, enables an estimate of the Hubble constant ($H_{0}$), demonstrating that inter-band delays offer strong cosmological leverage. To advance this approach, we have initiated a long-term AGN monitoring program with the 60 cm telescope at the Rolf Chini Cerro Murphy Observatory (OCM) in Chile.",
+    "lay_summary": "",
+    "scientific_summary": "",
+    "caveat": "",
+    "reference": "Amit Kumar Mandal, Bożena Czerny, Francisco Pozo Nuñez et al. (2026), arXiv:2611.36198."
+  },
+  {
+    "id": "2611.35550",
+    "title": "Hierarchical Bayesian full-Stokes imaging and polarimetric calibration with Comrade: A 25-source 15 GHz VLBA benchmark",
+    "authors": [
+      "Jongho Park",
+      "Paul Tiede"
+    ],
+    "published": "2026-11-26",
+    "updated": "2026-11-26",
+    "category": "astro-ph.IM",
+    "categories": [
+      "astro-ph.IM",
+      "astro-ph.HE"
+    ],
+    "topic": "agn",
+    "tags": [
+      "active galactic",
+      "agn"
+    ],
+    "score": 10,
+    "status": "Preprint / verify journal status",
+    "version": 1,
+    "review_status": "metadata_only",
+    "evidence_level": "arXiv abstract (unreviewed)",
+    "link": "https://arxiv.org/abs/2611.35550",
+    "abstract": "Bayesian forward-modeling methods have shown potential for super-resolution in horizon-scale very long baseline interferometry (VLBI), but remain largely untested for survey-scale centimeter-wavelength imaging of extended, complex jets in active galactic nuclei (AGNs). We test whether Bayesian full-Stokes imaging reproduces conventional VLBI image and calibration products and establish checks for structures recovered below the CLEAN beam. We applied a hierarchical Comrade framework to 25 AGNs observed with the Very Long Baseline Array at 15 GHz, jointly inferring full-Stokes brightness distributions, residual antenna gains, and instrumental polarization leakages (D-terms). We compared these products with an independent CLEAN+GPCAL reduction. We examined leakage consistency among nearby sources and compared the PolExp and Poincaré-sphere polarization representations. For PolExp, all 25 CLEAN-beam-convolved Stokes I reconstructions have normalized cross-correlations above 0.999 with CLEAN. The complex-polarization agreement decreases toward weakly polarized sources. The inferred gain amplitudes and D-terms are consistent with CLEAN+GPCAL, and nearby sources show similar gain and leakage evolution. R/L gain ratios are more consistent across nearby sources, but insufficiently constrained for sub-percent Stokes V measurements. The two representations are nearly indistinguishable at nominal resolution but differ at sub-beam scales. Native-resolution reconstructions reveal an edge-brightened M87 jet and counterjet consistent with higher-frequency VLBI observations, as well as polarization features smoothed out in CLEAN images. Hierarchical Bayesian full-Stokes imaging is practical and reliable for survey-scale centimeter-wavelength VLBI. Agreement at nominal resolution and independent recovery of instrumental behavior provide real-data checks for assessing sub-beam structure.",
+    "lay_summary": "",
+    "scientific_summary": "",
+    "caveat": "",
+    "reference": "Jongho Park, Paul Tiede (2026), arXiv:2611.35550."
+  },
+  {
+    "id": "2611.36538",
+    "title": "Tomographic Mapping of Primordial Minihalos through Rotational Emission Lines of Molecular Hydrogen",
+    "authors": [
+      "Yu. Kulinich",
+      "B. Novosyadlyj"
+    ],
+    "published": "2026-11-26",
+    "updated": "2026-11-26",
+    "category": "astro-ph.GA",
+    "categories": [
+      "astro-ph.GA",
+      "astro-ph.CO"
+    ],
+    "topic": "agn",
+    "tags": [
+      "agn"
+    ],
+    "score": 7,
+    "status": "Preprint / verify journal status",
+    "version": 1,
+    "review_status": "metadata_only",
+    "evidence_level": "arXiv abstract (unreviewed)",
+    "link": "https://arxiv.org/abs/2611.36538",
+    "abstract": "The formation of the first gravitationally bound structures during the Dark Ages and Cosmic Dawn was accompanied by molecular cooling, driven mainly by rotational transitions of molecular hydrogen (\\(\\mathrm{H}_2\\)). The cumulative emission from unresolved primordial minihalos may produce a diffuse line-intensity background, offering a probe of early structure formation and radiative feedback. We calculate \\(\\mathrm{H}_2\\) rotational line luminosities over a broad range of minihalo masses and formation redshifts, and investigate the resulting three-dimensional intensity distribution and global spectrum over \\(6 \\le z \\le 35\\). We use the \\texttt{CosmoChem} chemical-kinetic and thermal-balance code to model non-equilibrium chemistry and rotational excitation during gravitational collapse and virialization. Halo luminosities are combined with \\texttt{21cmFAST} simulations to construct three-dimensional minihalo number-density and line-intensity fields. We find that \\(\\mathrm{H}_2\\) dominates molecular cooling, with the lowest rotational transitions contributing most. The ortho-\\(\\mathrm{H}_2\\) \\(J=3\\rightarrow1\\) line dominates near the emission peak at \\(ν_{\\mathrm{obs}}\\sim 1.75\\ \\mathrm{THz}\\). Although its spectral shape resembles the Cosmic Infrared Background, its amplitude is about eight orders of magnitude lower in our homogeneous-halo approximation. Internal density inhomogeneities may enhance \\(\\mathrm{H}_2\\) formation through three-body reactions and significantly increase the signal. A two-order-of-magnitude enhancement would bring it closer to the sensitivity of next-generation far-infrared and submillimetre missions such as FOSSIL. Joint observations of ortho- and para-\\(\\mathrm{H}_2\\) transitions could enable multi-line spectral tomography, identifying structures at common redshifts and tracing the spatial distribution of the first gravitationally bound objects.",
+    "lay_summary": "",
+    "scientific_summary": "",
+    "caveat": "",
+    "reference": "Yu. Kulinich, B. Novosyadlyj (2026), arXiv:2611.36538."
+  },
+  {
+    "id": "2611.36657",
+    "title": "Spatial Variations of the CO Spectral Line Energy Distribution Across the Central Region of NGC 7469 from CO(1--0) to CO(8--7) at 120 pc Resolution",
+    "authors": [
+      "Alejandro Saravia",
+      "Loreto Barcos-Muñoz",
+      "Aaron S. Evans",
+      "Paul van der Werf",
+      "Kevin Harrington",
+      "Tanio Díaz-Santos",
+      "María Sánchez-García",
+      "George Privon",
+      "Sean Linden",
+      "Lee Armus",
+      "Vivian U",
+      "Marina Bianchin",
+      "Ezequiel Treister",
+      "Yiqing Song",
+      "Clemente Riesco",
+      "Thomas Lai",
+      "Yu-Hsuan Teng",
+      "Darshan Kakkad",
+      "Emmanuel Momjian",
+      "Ilsang Yoon",
+      "Cristina M. Lofaro",
+      "Ming-Yi Lin",
+      "Laura Lenkic",
+      "Núria Torres-Albà",
+      "Cosima Eibensteiner",
+      "Breanna Yeboah",
+      "Jaya Nagarajan-Swenson",
+      "Kara Green",
+      "Susanne Aalto",
+      "Devaky Kunneriath",
+      "Victorine Buiten",
+      "Justin Kader",
+      "Anne Medling",
+      "Takuma Izumi",
+      "Eduardo Rodas-Quito",
+      "Gabriela A. Meza",
+      "Kimberly Emig",
+      "Jason Surace",
+      "David Sanders"
+    ],
+    "published": "2026-11-26",
+    "updated": "2026-11-26",
+    "category": "astro-ph.GA",
+    "categories": [
+      "astro-ph.GA",
+      "astro-ph.CO"
+    ],
+    "topic": "agn",
+    "tags": [
+      "seyfert"
+    ],
+    "score": 6,
+    "status": "Preprint / verify journal status",
+    "version": 1,
+    "review_status": "metadata_only",
+    "evidence_level": "arXiv abstract (unreviewed)",
+    "link": "https://arxiv.org/abs/2611.36657",
+    "abstract": "We present matched-resolution ALMA observations of seven CO transitions spanning CO(1-0) to CO(8-7) in NGC 7469, resolving its Seyfert nucleus and circumnuclear star-forming ring at $\\sim$120 pc scales. The CO spectral line energy distributions (SLEDs) reveal enhanced nuclear excitation and substantial diversity within the ring. The nucleus exhibits the strongest high-J CO emission relative to CO(1-0), although some ring regions show comparable ratios between the highest observed consecutive transitions. Within the central $\\sim$1.6 kpc-diameter field, the circumnuclear ring and surrounding molecular gas contribute $\\sim$74-91$\\%$ of the recovered CO flux from CO(1-0) through CO(7-6), despite the stronger nuclear excitation. One-component non-LTE modeling of the nucleus and three ring complexes yields molecular gas densities of $n_{\\rm H_2}\\sim10^3$-$10^5$ cm$^{-3}$ and kinetic temperatures from tens to $\\sim10^3$ K. The solutions reveal regional diversity rather than a simple progression from nucleus to ring, and the enhanced nuclear CO excitation does not require the highest gas temperature. Illustrative two-component models suggest that a small fraction of hot molecular gas ($T_{\\rm kin}\\sim800$ K), embedded within a more extended, cooler CO-emitting reservoir, can simultaneously reproduce the observed CO SLED and account for the higher-excitation H$_2$ emission reported in mid-infrared studies. Modified blackbody modeling of the 461-922 GHz continuum reveals no significant nuclear-ring differences in spectral shape, while the temperature-emissivity degeneracy prevents robust constraints on spatial variations in dust temperature. These findings demonstrate how spatially distinct molecular environments contribute to integrated CO SLEDs, complicating the interpretation of unresolved observations in terms of a single set of physical conditions.",
+    "lay_summary": "",
+    "scientific_summary": "",
+    "caveat": "",
+    "reference": "Alejandro Saravia, Loreto Barcos-Muñoz, Aaron S. Evans et al. (2026), arXiv:2611.36657."
+  },
+  {
+    "id": "2611.36596",
+    "title": "Revisiting the electromagnetic perspective on the black hole mass distribution",
+    "authors": [
+      "Aina S. Nambena",
+      "Fabian R. N. Schneider",
+      "Eva Laplace",
+      "Jorge Casares",
+      "Teo Muñoz-Darias",
+      "Manuel A. P. Torres",
+      "Gastón J. Escobar"
+    ],
+    "published": "2026-11-26",
+    "updated": "2026-11-26",
+    "category": "astro-ph.HE",
+    "categories": [
+      "astro-ph.HE",
+      "astro-ph.GA",
+      "astro-ph.SR"
+    ],
+    "topic": "agn",
+    "tags": [
+      "agn"
+    ],
+    "score": 6,
+    "status": "Preprint / verify journal status",
+    "version": 1,
+    "review_status": "metadata_only",
+    "evidence_level": "arXiv abstract (unreviewed)",
+    "link": "https://arxiv.org/abs/2611.36596",
+    "abstract": "Gravitational wave (GW) detections have opened a new window into our Universe, offering unprecedented insights into stellar-mass black holes (BHs), while electromagnetic (EM) searches provide a complementary perspective. Previous EM studies suggested a mass gap between the most massive neutron stars (NSs) and the least massive BHs, based on 20 BH mass measurements. This gap does not appear in GW observations. Here, we compile an updated sample of 40 BHs with known masses from X-ray binaries, inert BH binary systems, and one microlensing event, doubling the previous EM sample. Using a hierarchical Bayesian framework, we fit four parametric models of increasing flexibility to constrain the observed BH mass distribution. Across all models, we find a dominant component at $5-10\\rm M_\\odot$, encompassing about half of the systems. This peak is well described by a Gaussian with $μ= 8.2_{-0.5}^{+0.5}\\rm M_\\odot$ and $σ=2.6_{-0.4}^{+0.5}\\rm M_\\odot$. Below $5\\rm M_\\odot$, the BH mass distribution declines smoothly and shows no evidence for a sharp NS-BH mass gap. Instead, we observe a dearth of BHs, populated by several systems, agreeing with GW observations. At higher masses, the distribution decreases gradually and hints at a secondary high-mass component dominated by BHs from sub-solar metallicity stars; however, the current sample is too small to constrain its shape. Simple functional forms, like power-law or Gaussian functions, struggle to reproduce the main BH component and the low- and high-mass tails simultaneously. BH mass measurements from EM observations are challenging, and the total number of BHs from EM observations remains rather small, making any conclusions inherently uncertain. As our analysis considers present-day, not birth, masses of BHs, future studies need to disentangle metallicity, spin, and evolutionary channels to constrain the birth mass distribution of BHs.",
+    "lay_summary": "",
+    "scientific_summary": "",
+    "caveat": "",
+    "reference": "Aina S. Nambena, Fabian R. N. Schneider, Eva Laplace et al. (2026), arXiv:2611.36596."
+  },
+  {
+    "id": "2611.35199",
+    "title": "Testing X-ray reprocessing through optical continuum reverberation mapping of the X-ray weak AGN Mrk 304",
+    "authors": [
+      "Marcin Marculewicz",
+      "Edward M. Cackett",
+      "Russell W. Carroll"
+    ],
+    "published": "2026-11-25",
+    "updated": "2026-11-25",
+    "category": "astro-ph.HE",
+    "categories": [
+      "astro-ph.HE",
+      "astro-ph.GA"
+    ],
+    "topic": "agn",
+    "tags": [
+      "active galactic",
+      "agn",
+      "reverberation"
+    ],
+    "score": 22,
+    "status": "Preprint / verify journal status",
+    "version": 1,
+    "review_status": "metadata_only",
+    "evidence_level": "arXiv abstract (unreviewed)",
+    "link": "https://arxiv.org/abs/2611.35199",
+    "abstract": "We investigate the origin of optical variability in the X-ray weak active galactic nucleus (AGN) Mrk~304, in order to test the viability of the standard X-ray reprocessing model. We present the results of a multi-wavelength monitoring campaign, including simultaneous $u, g, r, i, z$ photometry from the Zowada Observatory and archival \\textit{NuSTAR} X-ray data. Using time-series analysis with both \\texttt{PyCCF} and \\texttt{JAVELIN}, we measure inter-band time lags that increase with wavelength. While the lag-wavelength spectrum is broadly consistent with the standard thin disk model ($τ\\propto λ^{4/3}$), we identify a significant excess lag in the $i$-band, which we attribute to contamination from the H$α$ emission line, and a similar excess in the $u$-band. We confirm that the source is energetically X-ray weak, estimating a broad-band (0.03--200 keV) X-ray to variable optical/UV disk luminosity ratio of $L_{\\text{X}} / L_{\\text{disk}} \\approx 0.19$. This low ratio demonstrates that the X-ray corona is energetically insufficient to power the observed optical/UV variability through reprocessing alone. Frequency-resolved lag analysis reveals that the observed lags are strongly timescale-dependent, becoming consistent with zero at frequencies higher than 0.03 day$^{-1}$ (i.e., timescales shorter than approximately 30 days). This suggests that the reprocessing region extends beyond 30 light-days. Taken together, our results collectively challenge the standard X-ray disk-reprocessing model for this object, suggesting either EUV irradiation of the BLR/wind producing diffuse continuum emission, or a different origin for the reverberation signal.",
+    "lay_summary": "",
+    "scientific_summary": "",
+    "caveat": "",
+    "reference": "Marcin Marculewicz, Edward M. Cackett, Russell W. Carroll (2026), arXiv:2611.35199."
+  },
+  {
     "id": "2611.33798",
     "title": "Less massive black holes in faint hosts: SED fitting of Little Red Dots within the Black Hole Star scenario",
     "authors": [
@@ -63,6 +671,37 @@
     "scientific_summary": "",
     "caveat": "",
     "reference": "V. A. Makeev, A. B. Pushkarev, Y. Y. Kovalev (2026), arXiv:2611.34496."
+  },
+  {
+    "id": "2611.35301",
+    "title": "Towards Analytical Description of Dust Alignment and Disruption by Mechanical Torques",
+    "authors": [
+      "A. Lazarian"
+    ],
+    "published": "2026-11-25",
+    "updated": "2026-11-25",
+    "category": "astro-ph.GA",
+    "categories": [
+      "astro-ph.GA",
+      "astro-ph.CO",
+      "astro-ph.SR"
+    ],
+    "topic": "agn",
+    "tags": [
+      "agn",
+      "accretion disk"
+    ],
+    "score": 9,
+    "status": "Preprint / verify journal status",
+    "version": 1,
+    "review_status": "metadata_only",
+    "evidence_level": "arXiv abstract (unreviewed)",
+    "link": "https://arxiv.org/abs/2611.35301",
+    "abstract": "We consider the alignment of irregular dust grains by mechanical torques (METs) that arise through dust-gas drift. We explore the possibility of analytically describing the statistical properties of METs to provide a reliable way to describe their alignment efficiency for different astrophysical settings. We employ a statistical ensemble for 180 generated compact convex irregular grains. In analogy to radiative torque (RATs) studies, we focus on the alignment of grains with stable high-$J$ attractors. Unlike RATs, METs of individual demonstrate significant variations in the functional depencences of torques calculated in the grain coordinates. However, the torques averaged over the grain ensemble demonstrate similarity to RAT torques, opening a way for an analytical description of MET alignment. We consider MET alignment with and without magnetic dissipation for different values of grain drift through the thermal gas. Similarly to the case of RATs, magnetic dissipation, which can be paramagnetic for silicate grains and super-paramagnetic/ferromagnetic for grains with inclusions, increases the degree of grain alignment. We illustrate the METs effects considering grain alignment in a few astrophysical settings including dark clouds and circumstellar accretion disks. Ambipolar diffusion and turbulence can drive METs in the environments where RATs are not efficient. Our estimates of rotational disruption in turbulent interstellar medium demostrate that METs can significantly affect the interstellar dust size distribution. METs has a potential for explaining polarization features of circumstellar accretion disks.",
+    "lay_summary": "",
+    "scientific_summary": "",
+    "caveat": "",
+    "reference": "A. Lazarian (2026), arXiv:2611.35301."
   },
   {
     "id": "2611.34592",
