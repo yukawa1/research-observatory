@@ -1,5 +1,537 @@
 [
   {
+    "id": "2612.10659",
+    "title": "Survival of Binary Black Hole Minidisks During Late Inspiral: Spiral Wave Driven Accretion and Tidal Expulsion",
+    "authors": [
+      "Marcus J. Hatton",
+      "Troy Hesse",
+      "Jonathan Zrake"
+    ],
+    "published": "2026-12-07",
+    "updated": "2026-12-07",
+    "category": "astro-ph.HE",
+    "categories": [
+      "astro-ph.HE",
+      "astro-ph.GA",
+      "gr-qc"
+    ],
+    "topic": "agn",
+    "tags": [
+      "agn",
+      "accretion disk"
+    ],
+    "score": 9,
+    "status": "Preprint / verify journal status",
+    "version": 1,
+    "review_status": "metadata_only",
+    "evidence_level": "arXiv abstract (unreviewed)",
+    "link": "https://arxiv.org/abs/2612.10659",
+    "abstract": "We present a systematic numerical study to determine under what conditions the circum-component accretion disks (``minidisks'') in a black hole binary survive the late stages of inspiral until merger. This study is motivated by two types of systems: massive black hole binaries that have viscously decoupled from a circumbinary gas disk, and stellar-mass binaries where one component has retained a fossil gas disk from an earlier phase of mass transfer. We perform high-resolution, grid-based hydrodynamics simulations of black hole binaries surrounded solely by their minidisks, focusing on the rate at which gas either drains into the component black holes or leaks across the outer Lagrange points and enters circumbinary orbits. We find that spiral waves launched by the tidal field of the companion act as an $α$-viscosity in the disks and can dominate the accretion process, especially toward the end of the inspiral. The effective $α$-parameter associated with spiral waves increases radially outward in the minidisks, such that the accretion rate increases with the effective radius of the accretor (its innermost stable circular orbit), a dependence captured in an analytic model that we derive. The mass remaining in the minidisks at the time of the merger is thus sensitive to black hole spin, and may reach $\\sim 10^{-4} M_\\odot$ for maximally spinning black holes in a $10^7 M_\\odot$ binary. A significant fraction of this gas is tidally ejected by the merger, very similar to the tidal tails forming at the end of a binary neutron star inspiral. However, the tidally expelled material loses kinetic energy by internal shocks and ultimately remains in orbit around, and subsequently accretes onto, the black hole merger remnant. From these outcomes, we predict a number of potential electromagnetic signals relevant to both stellar-mass and supermassive binary coalescences.",
+    "lay_summary": "",
+    "scientific_summary": "",
+    "caveat": "",
+    "reference": "Marcus J. Hatton, Troy Hesse, Jonathan Zrake (2026), arXiv:2612.10659."
+  },
+  {
+    "id": "2612.10467",
+    "title": "The SNU-Penn Collaboration I: How Sensitive Are Reverberation-Mapping Lags to Continuum and Transfer-Function Assumptions?",
+    "authors": [
+      "Hyungsuk Tak",
+      "Jong-Hak Woo",
+      "Yasaman Homayouni",
+      "Sungho Jung",
+      "Junhee Myong"
+    ],
+    "published": "2026-12-07",
+    "updated": "2026-12-07",
+    "category": "stat.ME",
+    "categories": [
+      "stat.ME",
+      "astro-ph.GA",
+      "stat.AP"
+    ],
+    "topic": "agn",
+    "tags": [
+      "reverberation"
+    ],
+    "score": 8,
+    "status": "Preprint / verify journal status",
+    "version": 1,
+    "review_status": "metadata_only",
+    "evidence_level": "arXiv abstract (unreviewed)",
+    "link": "https://arxiv.org/abs/2612.10467",
+    "abstract": "Reverberation-mapping lag estimates can vary substantially across existing methods, making it difficult to identify the sources of disagreement. Differences in continuum and transfer-function assumptions among parametric methods may contribute to such disagreement, but their effects are difficult to isolate because these methods may also differ in detrending, prior specifications, and model-fitting procedures. To address this challenge, we introduce a unified Bayesian framework combining continuous-time autoregressive moving-average (CARMA) continuum models with Dirac delta, top-hat, Gaussian, and right-skewed Gaussian-mixture transfer functions. The Python package SNUPENN enables evidence-guided lag estimation and controlled comparisons of continuum and transfer-function assumptions. Our simulation study shows that Bayesian evidence can guide accurate lag estimation even when the generating model combination is not recovered or lag estimates are highly sensitive to modeling assumptions. Well-sampled, high-quality light curves can also help distinguish symmetric from right-skewed transfer functions, providing information about the temporal response beyond a single lag estimate. Analyses of four real data sets illustrate robustness to both modeling assumptions, sensitivity to either assumption alone, and sensitivity to both. One example demonstrates how changing the continuum assumption can reproduce previously discrepant lag estimates and how Bayesian evidence can help reconcile them. In two examples, evidence-supported right-skewed transfer functions suggest that previously reported discrepant lags may reflect different characteristic delays of the same temporal response.",
+    "lay_summary": "",
+    "scientific_summary": "",
+    "caveat": "",
+    "reference": "Hyungsuk Tak, Jong-Hak Woo, Yasaman Homayouni et al. (2026), arXiv:2612.10467."
+  },
+  {
+    "id": "2612.11293",
+    "title": "Precessing thermal jets dilute scattered light in SS 433: IXPE upper limits on core polarisation",
+    "authors": [
+      "Navya Raj",
+      "Sayantan Bhattacharya",
+      "Sudip Bhattacharyya"
+    ],
+    "published": "2026-12-07",
+    "updated": "2026-12-07",
+    "category": "astro-ph.HE",
+    "categories": [
+      "astro-ph.HE"
+    ],
+    "topic": "agn",
+    "tags": [
+      "quasar"
+    ],
+    "score": 7,
+    "status": "Preprint / verify journal status",
+    "version": 1,
+    "review_status": "metadata_only",
+    "evidence_level": "arXiv abstract (unreviewed)",
+    "link": "https://arxiv.org/abs/2612.11293",
+    "abstract": "SS 433 is a microquasar with precessing jets, and the Imaging X-ray Polarimetry Explorer (IXPE) has detected strongly polarised synchrotron X-rays from its eastern lobe. The X-rays from the core, where the jets are launched, could instead be unpolarised thermal emission from the jets, or polarised light from a hidden central engine scattered by a funnel in the wind. We report the first search for X-ray polarisation from the core, using 387 ks of IXPE data with NuSTAR and Swift spectra. A pointing error shifts the IXPE image by 17 arcsec and gives an artificial polarisation of 19 per cent in a small region at the catalogue position, which centred regions avoid. The core is not polarised: the polarisation degree is 0.9 +/- 1.7 per cent in 2-8 keV (99 per cent upper limit 3.9 per cent). The spectrum supports a thermal origin: the emission lines are Fe XXV and Ni XXVII Doppler shifted by both jets, and their shifts give a precession phase within 0.04 cycles of the standard ephemeris. Unpolarised jets dilute any scattered light: for a funnel of half-angle 10-30 degrees, single scattering gives a polarisation of 55-95 per cent, so scattered light can supply only 4-7 per cent of the 2-8 keV flux, less than the 14-31 per cent in the hard excess. The excess must be depolarised, arise in a wide funnel, or not be scattered light. The core is dominated by thermal emission from the precessing jets, unlike Cygnus X-3, and the limits test funnel models of super-critical accretion.",
+    "lay_summary": "",
+    "scientific_summary": "",
+    "caveat": "",
+    "reference": "Navya Raj, Sayantan Bhattacharya, Sudip Bhattacharyya (2026), arXiv:2612.11293."
+  },
+  {
+    "id": "2612.11632",
+    "title": "PILOT: Physically-Informed Line identificatiOn Tool. A physically motivated classifier for metal lines in quasar spectra",
+    "authors": [
+      "Francesco Pistis",
+      "Michele Fumagalli",
+      "Matteo Fossati",
+      "Elena S. Mangola",
+      "Trystyn Berg",
+      "Rajeshwari Dutta",
+      "Ignasi Pérez-Ráfols",
+      "Matthew Pieri",
+      "Margherita Grespan",
+      "Luke R. Holden",
+      "Angela Iovino",
+      "Katarzyna Małek",
+      "William J. Pearson",
+      "Daniela Vergani",
+      "Emanuel Gafton"
+    ],
+    "published": "2026-12-07",
+    "updated": "2026-12-07",
+    "category": "astro-ph.GA",
+    "categories": [
+      "astro-ph.GA",
+      "astro-ph.IM"
+    ],
+    "topic": "agn",
+    "tags": [
+      "quasar"
+    ],
+    "score": 6,
+    "status": "Preprint / verify journal status",
+    "version": 1,
+    "review_status": "metadata_only",
+    "evidence_level": "arXiv abstract (unreviewed)",
+    "link": "https://arxiv.org/abs/2612.11632",
+    "abstract": "We aim to develop a physically motivated, automated, and scalable method to classify metal absorption lines in quasar spectra, suitable for current and forthcoming wide-field spectroscopic surveys such as WEAVE and the currently active DESI. We present a rule-based classification algorithm that exploits the physical wavelength separations of atomic transitions within a given ion, together with curve-of-growth limits on their equivalent-width ratios. The method operates on the output of continuum fitting and line-detection algorithms and identifies absorption systems by matching multiplets within a velocity tolerance. The pipeline is developed and validated using a large set of realistic WEAVE-like mock spectra, and subsequently applied to DESI DR1 quasar observations. Completeness and purity are quantified on the mocks using confusion matrices and, for DESI, by injecting mock absorbers into the observed spectra; the physical validity of the classification is assessed through measurements of the \\ion{C}{iv} equivalent-width distribution function. On mock spectra, \\texttt{PILOT} recovers ${\\sim80\\%}$ of the detected lines of the strong transitions of \\ion{C}{iv}, \\ion{Mg}{ii}, \\ion{Fe}{ii}, and \\ion{Si}{iv} (up to ${90\\%}$ at ${\\mathrm{S}/\\mathrm{N}_\\The research focuses on developing an automated method for classifying metal absorption lines in quasar spectra, tailored for extensive spectroscopic surveys like WEAVE and DESI. It introduces a rule-based algorithm that utilizes the physical wavelength separations of atomic transitions and equivalent-width ratio limits to identify absorption systems. This method processes continuum-fitted and line-detected outputs, matching multiplets within a velocity tolerance.",
+    "lay_summary": "",
+    "scientific_summary": "",
+    "caveat": "",
+    "reference": "Francesco Pistis, Michele Fumagalli, Matteo Fossati et al. (2026), arXiv:2612.11632."
+  },
+  {
+    "id": "2612.10755",
+    "title": "Dissecting the Gaia HR diagram III. The distribution of initial stellar rotational velocities in the Solar Neighbourhood",
+    "authors": [
+      "Leo Girardi",
+      "Alessandro Mazzi",
+      "Guglielmo Costa",
+      "Alessandro Bressan",
+      "Yang Chen",
+      "Chi Thanh Nguyen",
+      "Giada Pastorelli",
+      "Michele Trabucchi",
+      "Guglielmo Volpato",
+      "Simone Zaggia"
+    ],
+    "published": "2026-12-07",
+    "updated": "2026-12-07",
+    "category": "astro-ph.SR",
+    "categories": [
+      "astro-ph.SR",
+      "astro-ph.GA"
+    ],
+    "topic": "agn",
+    "tags": [
+      "agn"
+    ],
+    "score": 6,
+    "status": "Preprint / verify journal status",
+    "version": 1,
+    "review_status": "metadata_only",
+    "evidence_level": "arXiv abstract (unreviewed)",
+    "link": "https://arxiv.org/abs/2612.10755",
+    "abstract": "Gaia Data Release 3 recently provided measurements of line broadening, vbroad, for more than 3.5 million nearby stars, which were soon shown to be indicative of their spectroscopic projected rotational velocities, Vsini. In this work, we simultaneously fit the colour-absolute magnitude diagram from Gaia and its observed distribution of vbroad, for samples in the Solar vicinity covering several vertical slices at different heights from the Galactic Plane. The fitted models are based on the rotating star models from the PARSEC v2.0 suite. The method produces the best-fit distribution of initial rotational velocities, together with the star formation history of each vertical slice. Despite the many approximations involved and the limitations of the present vbroad data, our models indicate that the field population is largely dominated by slowly-rotating stars, with initial rotational velocities smaller than 0.3 times their break-up velocities. This finding, together with results from the recent literature, suggests that rapidly-rotating stars are less frequent in the general field of the Galaxy than in its star clusters. If this result is confirmed, it should prompt a re-discussion of present methods to calibrate the stellar models, which have so far indistinctly compared the same models to field stars and star clusters.",
+    "lay_summary": "",
+    "scientific_summary": "",
+    "caveat": "",
+    "reference": "Leo Girardi, Alessandro Mazzi, Guglielmo Costa et al. (2026), arXiv:2612.10755."
+  },
+  {
+    "id": "2612.09452",
+    "title": "Lepton Loading and Radio Loudness of Active Galactic Nucleus Jets",
+    "authors": [
+      "Rin Oikawa",
+      "Kenji Toma",
+      "Shigeo S. Kimura"
+    ],
+    "published": "2026-12-06",
+    "updated": "2026-12-06",
+    "category": "astro-ph.HE",
+    "categories": [
+      "astro-ph.HE"
+    ],
+    "topic": "agn",
+    "tags": [
+      "active galactic",
+      "agn"
+    ],
+    "score": 10,
+    "status": "Preprint / verify journal status",
+    "version": 1,
+    "review_status": "metadata_only",
+    "evidence_level": "arXiv abstract (unreviewed)",
+    "link": "https://arxiv.org/abs/2612.09452",
+    "abstract": "The origin of radio-emitting leptons in active galactic nucleus (AGN) jets remains uncertain. Magnetic reconnection near the black hole can generate high-energy photons that interact to produce electron--positron pairs. In our previous work, general relativistic ray-tracing calculations showed that this mechanism can supply sufficient leptons to explain the radio emission of M87 jet in a magnetically arrested disk (MAD). In this Letter, we perform a systematic parameter survey and develop a semi-analytic model that reproduces the numerical results. Our model predicts a strong dependence of the jet radio luminosity on the mass accretion rate and the magnetic flux threading the horizon. We find that the observed radio luminosities of radio-loud AGNs with spatially resolved jets are consistent with the MAD state, whereas the weak radio emission from AGNs without spatially resolved jets can be explained by the standard and normal evolution (SANE) state. For Sgr A*, the extremely low accretion rate leads to inefficient pair loading even in the MAD, consistent with the nondetection of a persistent radio jet. Future high-resolution VLBI observations, combined with simultaneous observations from X-rays to TeV gamma rays, could help identify the origin of leptons in black hole jets.",
+    "lay_summary": "",
+    "scientific_summary": "",
+    "caveat": "",
+    "reference": "Rin Oikawa, Kenji Toma, Shigeo S. Kimura (2026), arXiv:2612.09452."
+  },
+  {
+    "id": "2612.09829",
+    "title": "Constraining the Geometry of Little Red Dots from their Scattering-Broadened Emission Lines",
+    "authors": [
+      "Elisha Modelevsky",
+      "Re'em Sari",
+      "Eliot Quataert"
+    ],
+    "published": "2026-12-06",
+    "updated": "2026-12-06",
+    "category": "astro-ph.GA",
+    "categories": [
+      "astro-ph.GA",
+      "astro-ph.HE"
+    ],
+    "topic": "agn",
+    "tags": [
+      "balmer"
+    ],
+    "score": 9,
+    "status": "Preprint / verify journal status",
+    "version": 1,
+    "review_status": "metadata_only",
+    "evidence_level": "arXiv abstract (unreviewed)",
+    "link": "https://arxiv.org/abs/2612.09829",
+    "abstract": "The broad Balmer emission lines (\\(\\text{FWHM} \\sim 1000\\text{--}3000\\;{\\rm km\\;s^{-1}}\\)) of JWST's ``Little Red Dots'' (LRDs) are widely attributed to thermal electron (Thomson) scattering in dense gas envelopes around accreting black holes. We systematically compare three basic scattering geometries---backlit, reflection, and intrinsic formation---and show that each exhibits distinct spectral signatures and observational challenges. \\textbf{(1)}~Backlit: a narrow line, transmitted through an external scattering screen, acquires an exponential profile \\(e^{-|v|/w}\\) with a width \\(w\\sim0.8τv_e\\) (where \\(v_e\\) is the electron thermal speed and \\(τ\\) is the scattering optical depth); matching observed LRD widths requires fine-tuning the optical depth to \\( 1 \\lesssim τ\\lesssim 3 \\). \\textbf{(2)}~Reflection off an optically thick scattering medium avoids the fine-tuning of \\(τ\\), producing FWHMs of \\(\\sim 3 v_e\\) with \\(v^{-2}\\) wings, and potentially imprinting strong, frequency-dependent linear polarization. In both extrinsic geometries (backlit and reflection), the source must be intrinsically X-ray weak, identical profiles are predicted across all hydrogen transitions (at odds with some observations), and wing symmetry is hard to reconcile with observed outflow velocities. \\textbf{(3)}~Intrinsic line formation within an optically thick photosphere produces FWHMs of a few \\(v_e\\) in a broken power-law profile rather than an exponential, naturally preserves wing symmetry in outflows, allows transition-dependent line shapes, and completely obscures internal X-rays. Thus, current observations which find a limited range of line widths, wing symmetry, profile differences across hydrogen transitions in the same LRD, and X-ray non-detections favor the geometry of intrinsic line formation.",
+    "lay_summary": "",
+    "scientific_summary": "",
+    "caveat": "",
+    "reference": "Elisha Modelevsky, Re'em Sari, Eliot Quataert (2026), arXiv:2612.09829."
+  },
+  {
+    "id": "2612.08796",
+    "title": "Balmer Degeneracies and Paschen Diagnostics in Little Red Dots",
+    "authors": [
+      "Haoyu Wang"
+    ],
+    "published": "2026-12-05",
+    "updated": "2026-12-05",
+    "category": "astro-ph.GA",
+    "categories": [
+      "astro-ph.GA"
+    ],
+    "topic": "agn",
+    "tags": [
+      "agn",
+      "balmer"
+    ],
+    "score": 10,
+    "status": "Preprint / verify journal status",
+    "version": 1,
+    "review_status": "metadata_only",
+    "evidence_level": "arXiv abstract (unreviewed)",
+    "link": "https://arxiv.org/abs/2612.08796",
+    "abstract": "Broad Balmer lines in high-redshift JWST \"little red dots\" (LRDs) imply overmassive black holes if broadened by orbital motion, or lighter black holes if broadened by thermal electron scattering. Optical spectra rarely separate these scenarios because ionized cocoons, stratified virial funnels, and detached Balmer-cascade screens all produce broad wings with outwardly flattening H$α$/H$β$ decrements. Using 3D radiative transfer, multilevel hydrogen transport, and native-pixel forward modeling of 40 JWST/NIRSpec LRDs, we test these models and derive conditional Paschen diagnostics. Clumping cannot lower $4π$-averaged core escape at fixed mean optical depth, while tested off-axis cavities trade Rayleigh polarization against excessive thermal widths. Co-spatial $n=2$ H$α$ trapping broadens H$α$ past H$β$ unless the cascade screen is decoupled from the scattering core. Population width-equivalent-width statistics reject cocoons driven solely by optical-depth and temperature scatter at fixed intrinsic line-to-continuum ratio ($p=0.0002$). Viable cocoons require an independent equivalent-width parameter and restrict conditional $τ_{\\rm es}$ scatter to $\\le 0.07$ dex for pure-$τ_{\\rm es}$ variation, or $\\le 0.12$ dex with compensating $T_e$ scatter. Once regulated, ionized cocoons and virial funnels fit Balmer wings equally well at the family level. Near-infrared Paschen lines break this degeneracy: continuum-dominated ionized H I cocoons predict narrow, attenuated Pa$α$ with Pa$α$/H$α$ width ratios $\\simeq 0.7$-$0.8$ (largely censored in the free-free limit), whereas centrally stratified virial funnels yield unattenuated ratios near $1.1$ and single-pass screens give unity ratios with boosted flux. We also quantify shifts from outer-weighted virial emission, cool H$^-$ opacity, and repeated screen resonance.",
+    "lay_summary": "",
+    "scientific_summary": "",
+    "caveat": "",
+    "reference": "Haoyu Wang (2026), arXiv:2612.08796."
+  },
+  {
+    "id": "2612.09128",
+    "title": "Subgrid Invariant Simulation Inference of Lyman Continuum Escape Utilizing Nebular Diagnostics",
+    "authors": [
+      "Larrance Xing",
+      "Nicholas Choustikov",
+      "Harley Katz",
+      "Taysun Kimm",
+      "Oscar Agertz",
+      "Kosei Matsumoto",
+      "Francisco Rodriguez Montero",
+      "Martin P. Rey",
+      "Richard Stiskalek"
+    ],
+    "published": "2026-12-05",
+    "updated": "2026-12-05",
+    "category": "astro-ph.GA",
+    "categories": [
+      "astro-ph.GA"
+    ],
+    "topic": "agn",
+    "tags": [
+      "agn"
+    ],
+    "score": 9,
+    "status": "Preprint / verify journal status",
+    "version": 1,
+    "review_status": "metadata_only",
+    "evidence_level": "arXiv abstract (unreviewed)",
+    "link": "https://arxiv.org/abs/2612.09128",
+    "abstract": "Inferring the Lyman Continuum (LyC) escape fraction ($f_\\mathrm{esc}$) of high-redshift galaxies is crucial for identifying the sources of reionization. Because direct measurements of $f_\\mathrm{esc}$ are impossible at high redshift due to intervening neutral hydrogen in the intergalactic medium (IGM), numerous diagnostics have instead been proposed to infer $f_\\mathrm{esc}$ indirectly. Many such diagnostics have been developed using numerical simulations of galaxy formation; however, it remains unknown whether these theoretically-motivated calibrations are invariant to subgrid physics. Using MEGATRON, a suite of cosmological radiation hydrodynamics simulations of high-redshift galaxies, we aim to develop theoretical models for inferring $f_\\mathrm{esc}$ that remain invariant to the range of subgrid choices implemented in the simulation suite. Experimenting with nebular diagnostics, we find that while electron densities inferred using the [O II] 3728/3726, [S III] 33/18, and [O III] 88/52 electron density diagnostics correlate with $f_{\\rm esc}$, the relations exhibit substantial scatter. For this reason we derive non-linear multivariate models with either UV, optical, mid-infrared, or far-infrared emission lines. While these perform better, none of the models for quantitatively inferring $f_{\\rm esc}$ are robust to variations in star formation and feedback physics that vary across subgrid prescriptions. In contrast, we find that classification models separating leakers ($f_\\mathrm{esc} \\geq 0.1$) from non-leakers can be robust. Finally, we apply our classifier to 19281 galaxy spectra from the DESI survey, and find that $\\lesssim 3 \\%$ of galaxies have $f_\\mathrm{esc} \\geq 0.1$. The DESI galaxies classified as leakers tend to be low-mass, dust- and metal-poor dwarf galaxies, which motivates targeted follow-up spectroscopy to directly detect LyC leakage.",
+    "lay_summary": "",
+    "scientific_summary": "",
+    "caveat": "",
+    "reference": "Larrance Xing, Nicholas Choustikov, Harley Katz et al. (2026), arXiv:2612.09128."
+  },
+  {
+    "id": "2612.09153",
+    "title": "XSPECT View of Spectral Variability and State Transition in Cygnus X-1",
+    "authors": [
+      "J. Anandh",
+      "V. Jithesh"
+    ],
+    "published": "2026-12-05",
+    "updated": "2026-12-05",
+    "category": "astro-ph.HE",
+    "categories": [
+      "astro-ph.HE"
+    ],
+    "topic": "agn",
+    "tags": [
+      "AGN"
+    ],
+    "score": 6,
+    "status": "Preprint / verify journal status",
+    "version": 1,
+    "review_status": "metadata_only",
+    "evidence_level": "arXiv abstract (unreviewed)",
+    "link": "https://arxiv.org/abs/2612.09153",
+    "abstract": "We analysed X-ray spectra of Cygnus X-1 collected with the X-ray Spectroscopy and Timing (XSPECT) payload onboard India's first X-ray Polarimetry Satellite (XPoSat) from June 2024 to October 2025, comprising 109 observations. The spectral analysis using the model combination of multicolour disc blackbody, thermal Comptonisation, and Gaussian emission line components revealed two spectral states during the XSPECT observations: the hard and intermediate states. The source spends most of its time in the hard state, exhibits X-ray flares, then transitions to the intermediate state but fails to proceed to the soft state. Our study indicates that the observed 'failed' state transition may be due to an insufficient mass accretion rate and dominant Comptonised emission, which prevent a complete transition to the soft state. The source luminosity varied by at least a factor of 9 across these observations, with the Comptonisation component being the primary contributor at lower flux levels, whereas the disc contribution becomes prominent at higher flux levels. We also explored the long-term variability properties of the source using parameter correlations and observed statistically significant correlations among the best-fit spectral parameters. The spectral parameters exhibit distinct and statistically significant correlations in the intermediate state and hard state, indicating different accretion regimes - a corona-dominated hard state and a transitional intermediate state with evolving disc-corona coupling.",
+    "lay_summary": "",
+    "scientific_summary": "",
+    "caveat": "",
+    "reference": "J. Anandh, V. Jithesh (2026), arXiv:2612.09153."
+  },
+  {
+    "id": "2612.08602",
+    "title": "Anisotropy of the Galaxy/Lyman-$α$ Forest Cross-Correlation Near the End of Reionization",
+    "authors": [
+      "Matthew Lugatiman",
+      "Anson D'Aloisio",
+      "Christopher Cain",
+      "Garett Lopez",
+      "Yongda Zhu",
+      "George D. Becker"
+    ],
+    "published": "2026-12-05",
+    "updated": "2026-12-05",
+    "category": "astro-ph.GA",
+    "categories": [
+      "astro-ph.GA",
+      "astro-ph.CO"
+    ],
+    "topic": "agn",
+    "tags": [
+      "quasar"
+    ],
+    "score": 6,
+    "status": "Preprint / verify journal status",
+    "version": 1,
+    "review_status": "metadata_only",
+    "evidence_level": "arXiv abstract (unreviewed)",
+    "link": "https://arxiv.org/abs/2612.08602",
+    "abstract": "JWST's ability to map high-$z$ galaxies, combined with ground-based quasar spectroscopy, has opened a new window into the connection between reionization-era galaxies and their intergalactic environments. Recently, Zhu et al. (2026) reported the first measurement of the galaxy/Ly$α$ forest two-dimensional cross-correlation function (2D CCF) based on a JWST survey around two of the most transmissive $z\\sim5.7$ forest sightlines known to date. Their 2D CCF exhibits an elongated feature of enhanced transmission at transverse separation of $Δr \\approx 0.8$ times the mean free path of ionizing photons. Their preliminary analysis suggested that this feature could be in tension with current reionization models, and possible evidence for anisotropic ionizing photon escape from galaxies in a line-of-sight filament offset from the quasar. We examine this interpretation in detail using radiative transfer simulations of reionization, including a scenario where ionizing radiation escapes from galaxies only in directions perpendicular to filaments. In mock surveys with galaxy counts and mean forest transmissions similar to those in Zhu et al. (2026), we find that the 2D CCF is broadly insensitive to the clustering of ionizing sources as well as their anisotropy. We argue that the feature instead reflects a combination of sightline selection, galaxy binning, and noise from low sightline and galaxy counts. In our fiducial model, we find features qualitatively similar to the one reported by Zhu et al. (2026) in 24% of our mock 2D CCFs, making them substantially less rare than initially suggested. Our results highlight the importance of detailed forward-modeling when interpreting the galaxy/Ly$α$ forest CCF.",
+    "lay_summary": "",
+    "scientific_summary": "",
+    "caveat": "",
+    "reference": "Matthew Lugatiman, Anson D'Aloisio, Christopher Cain et al. (2026), arXiv:2612.08602."
+  },
+  {
+    "id": "2612.10943",
+    "title": "Nitrogen at the Heart: Extreme Multi-Density Structure and Steep Abundance Gradients at z=10.6 in GN-z11",
+    "authors": [
+      "Maria Koller",
+      "Roberto Maiolino",
+      "Yuki Isobe",
+      "Francesco D'Eugenio",
+      "Hannah Übler",
+      "Mingyu Li",
+      "Michele Perna",
+      "Xihan Ji",
+      "Jan Scholtz",
+      "Andrew J. Bunker",
+      "Giovanni Cresci",
+      "Mirko Curti",
+      "Alessandro Marconi",
+      "Urvi Thakurdesai",
+      "Sandra Zamora"
+    ],
+    "published": "2026-12-04",
+    "updated": "2026-12-04",
+    "category": "astro-ph.GA",
+    "categories": [
+      "astro-ph.GA"
+    ],
+    "topic": "agn",
+    "tags": [
+      "agn",
+      "broad line"
+    ],
+    "score": 9,
+    "status": "Preprint / verify journal status",
+    "version": 1,
+    "review_status": "metadata_only",
+    "evidence_level": "arXiv abstract (unreviewed)",
+    "link": "https://arxiv.org/abs/2612.10943",
+    "abstract": "JWST has revealed a population of compact, ultraviolet-luminous, nitrogen-enhanced galaxies at $z>5$, of which GN-z11 is one of the best-studied and most distant examples ($z=10.6$). Using deep JWST/NIRSpec IFU and MSA observations, we combine global and spatially resolved measurements to jointly characterise the chemical enrichment and density structure of GN-z11. We derive electron densities using a suite of UV and optical diagnostics, which reveal densities spanning several orders of magnitude, from $n_e\\sim10^{3}$--$10^{5}\\,\\rm cm^{-3}$ traced by CIII], SiIII], OIII], and [OII], and up to $n_e\\sim10^{6}$--$10^{10}\\,\\rm cm^{-3}$, traced by the nitrogen transitions NIV] and NIII]. The highest densities revealed by the nitrogen lines ($\\sim 10^{10}\\,\\rm cm^{-3}$) are consistent with the Broad Line Region of an AGN. We also measure the radial N/O, C/O, and C/O abundance gradients. We find that N/O declines steeply with radius, from highly super-solar values in the centre ($<$100~pc) to near-solar in the outskirts ($\\sim$600~pc), while C/O and O/H remain approximately constant. We conclude that GN-z11 has a highly stratified ISM, with gas spanning several orders of magnitude in density. Nitrogen emission is more compact than carbon and oxygen emission, and N/O is highest in the core and associated with the highest densities. These results are consistent with scenarios in which nitrogen enhancement is associated with proto-star clusters forming out of very dense gas in the cores of galaxies, where the same dense environment may also favour the formation and growth of an accreting black hole.",
+    "lay_summary": "",
+    "scientific_summary": "",
+    "caveat": "",
+    "reference": "Maria Koller, Roberto Maiolino, Yuki Isobe et al. (2026), arXiv:2612.10943."
+  },
+  {
+    "id": "2612.08338",
+    "title": "Searching for the origin of the runaway star HD 254577 in the supernova remnant IC 443",
+    "authors": [
+      "Sai Nathin Aruna Ravi",
+      "Baha Dinçel",
+      "Ralph Neuhäuser",
+      "Markus Mugrauer",
+      "Sinan K. Yerli",
+      "Aşkın Ankay",
+      "Kai-Uwe Michel",
+      "Günay Paylı",
+      "Mariya Jory",
+      "Sirja Dorn"
+    ],
+    "published": "2026-12-04",
+    "updated": "2026-12-04",
+    "category": "astro-ph.SR",
+    "categories": [
+      "astro-ph.SR",
+      "astro-ph.GA",
+      "astro-ph.HE"
+    ],
+    "topic": "agn",
+    "tags": [
+      "agn"
+    ],
+    "score": 6,
+    "status": "Preprint / verify journal status",
+    "version": 1,
+    "review_status": "metadata_only",
+    "evidence_level": "arXiv abstract (unreviewed)",
+    "link": "https://arxiv.org/abs/2612.08338",
+    "abstract": "Runaway stars originate through dynamical ejection from a dense cluster (Dynamical Ejection Scenario, DES) or binary disruption by a Supernova (Binary Supernova Scenario, BSS). HD 254577 is a massive runaway star (B0.5II) on the eastern rim of IC 443, proposed as the pre-supernova (SN) binary companion to the progenitor of the remnant and the neutron star (NS) CXOU J061705.3+222127. We systematically test both scenarios for HD 254577 to identify its ejection mechanism, constrain the explosion site of IC 443, and derive independent estimates of the progenitor and runaway star masses. We performed Monte Carlo traceback simulations of HD 254577 against 60 Gaia-based open cluster candidates. We derived ages for kinematically plausible candidates via isochrone fitting on color-magnitude diagrams (CMDs) and spectroscopy of their members. We also performed separate tracebacks for the HD 254577--NS pair and for the NS relative to the geometric center of IC 443. We determined the age of the stellar group at the inferred explosion site through isochrone fitting on CMDs, and we derived a current mass estimate for HD 254577 from multi-band photometry. Only the stellar open cluster OC 0310 is found to be eligible for a close encounter, yet its age of $\\sim$16 Myr and its short flight-time rule out a DES origin. The HD 254577--NS pair is consistent with BSS and flight-times of 10--30 kyr match the age of IC 443, while the NS does not trace back to the geometric center. The stellar group at the explosion site has an age of 10--16 Myr, suggesting a zero-age main-sequence progenitor mass of 13.6--19.3 $M_{\\odot}$. The current mass of HD 254577 is found to be 6.0--14.4 $M_{\\odot}$. A DES origin for HD 254577 appears unlikely. The BSS tracebacks, the off-centered NS trajectory, and the stellar group age together strongly support a BSS origin in IC 443.",
+    "lay_summary": "",
+    "scientific_summary": "",
+    "caveat": "",
+    "reference": "Sai Nathin Aruna Ravi, Baha Dinçel, Ralph Neuhäuser et al. (2026), arXiv:2612.08338."
+  },
+  {
+    "id": "2612.08307",
+    "title": "ALMA reveals 200 pc-scale variations in the dense gas fraction and dense gas star formation efficiency in NGC 1365",
+    "authors": [
+      "Blake Ledger",
+      "Vreda Kensy",
+      "Sara L. Ellison",
+      "Christine D. Wilson",
+      "Sophia Stuber",
+      "Mallory Thorp",
+      "Toshiki Saito",
+      "Ashley Bemis",
+      "Osvald Klimi"
+    ],
+    "published": "2026-12-04",
+    "updated": "2026-12-04",
+    "category": "astro-ph.GA",
+    "categories": [
+      "astro-ph.GA"
+    ],
+    "topic": "agn",
+    "tags": [
+      "active galactic"
+    ],
+    "score": 6,
+    "status": "Preprint / verify journal status",
+    "version": 1,
+    "review_status": "metadata_only",
+    "evidence_level": "arXiv abstract (unreviewed)",
+    "link": "https://arxiv.org/abs/2612.08307",
+    "abstract": "We investigate whether the dense gas fraction (fdense) or the star formation efficiency of dense molecular gas (SFEdense) is the primary driver of the enhanced star formation rate (SFR) found in pockets along the circumnuclear ring of NGC 1365. We use 200 pc resolution observations from the Atacama Large Millimeter/Submillimeter Array of four tracers of dense molecular gas, HCN (1-0), HCO+ (1-0), HNC (1-0), and CN (1-0), one tracer of bulk molecular gas, CO (1-0), and a tracer of SFR, the 93 GHz radio continuum. We obtain the surface densities of molecular gas (Σmol), dense molecular gas (Σdense), and SFR (ΣSFR), and combine them to measure fdense=Σdense/Σmol and SFEdense=ΣSFR/Σdense. We find strong variations in both fdense and SFEdense, overlapping with significant peaks in ΣSFR along the circumnuclear ring. We conclude that both increased fdense and SFEdense contribute to enhanced star formation. We find that we miss key information regarding the peak fdense and SFEdense values when we degrade the 200 pc data to 800 pc resolution; with only 800 pc resolution, we underestimate peak fdense and SFEdense by factors of 1.8 and 2, respectively. Lastly, we compare the additional dense gas tracers with HCN to gain insight into the physical and chemical conditions of the interstellar medium (ISM). The HCO+/HCN intensity ratio is smooth within the centre and, at these scales, does not allow us to completely separate the ring and active galactic nuclei. We find that the HNC/HCN intensity ratio is mostly smooth and correlates with Σdense and ΣSFR, while the CN/HCN intensity ratio varies, anti-correlates with Σdense, and has no correlation with ΣSFR. Together, these results demonstrate that the additional dense gas tracers provide complementary probes of the physical and chemical conditions of the ISM.",
+    "lay_summary": "",
+    "scientific_summary": "",
+    "caveat": "",
+    "reference": "Blake Ledger, Vreda Kensy, Sara L. Ellison et al. (2026), arXiv:2612.08307."
+  },
+  {
+    "id": "2612.08205",
+    "title": "The KMOS+ALMA Observations of Sub-mm Sources (KAOSS) Survey: Testing the link between high redshift submillimetre galaxies and local massive early-types",
+    "authors": [
+      "D. J. Taylor",
+      "A. M. Swinbank",
+      "Ian Smail",
+      "U. Dudzeviciute",
+      "J. E. Birkin",
+      "Fang Xia An",
+      "Scott C. Chapman",
+      "Chian-Chou Chen",
+      "C. J. Conselice",
+      "J. S. Dunlop",
+      "D. Farrah",
+      "B. Gullberg",
+      "J. A. Hodge",
+      "Zefeng Li",
+      "Y. Matsuda",
+      "A. Puglisi",
+      "E. Schinnerer",
+      "Kai Wang",
+      "P. P. van der Werf"
+    ],
+    "published": "2026-12-04",
+    "updated": "2026-12-04",
+    "category": "astro-ph.GA",
+    "categories": [
+      "astro-ph.GA"
+    ],
+    "topic": "agn",
+    "tags": [
+      "agn"
+    ],
+    "score": 6,
+    "status": "Preprint / verify journal status",
+    "version": 1,
+    "review_status": "metadata_only",
+    "evidence_level": "arXiv abstract (unreviewed)",
+    "link": "https://arxiv.org/abs/2612.08205",
+    "abstract": "We present near-infrared spectroscopy from VLT/KMOS of 88 ALMA-identified submillimetre galaxies. These lie at a median redshift of z=2.2+/-0.1 and multi-wavelength spectral energy distribution fitting indicates median star-formation rates and stellar masses of 215+/-17 Mo/yr and 10^(11.1+/-0.1) Mo, placing them at the massive end of the star-forming main sequence. Their ionised gas has a median FWHM of 480+/30 km/s, confirming these are massive star-forming systems which exhibit a diverse range of rest-frame H-band morphologies as seen in a subset with JWST imaging. Multi-wavelength diagnostics indicate that ~20 per cent of this emission-line-selected sample show evidence for hosting an AGN. Among the star-formation-dominated sources, the [NII]/Halpha strong-line diagnostic yields a median metallicity of 12+log(O/H)=8.66+/-0.02 (~0.9 Zo), indicating chemically mature systems that lie firmly within the ISM grain-growth regime, in agreement with their dust-to-gas ratios. The trends of metallicity with gas fraction (estimated from both CO and dust mass) are in agreement with models including moderate feedback in high-mass halos. Combining the stellar masses with their dynamics, the submillimetre galaxies lie on the local Faber-Jackson relation for massive early-type galaxies, while their near-solar metallicities are also consistent with those of this chemically enriched local population. These results indicate that submillimetre galaxies possess the properties expected of local early-type progenitors, with a volume density at z~2 sufficient to account for the entire local population of massive early-type galaxies.",
+    "lay_summary": "",
+    "scientific_summary": "",
+    "caveat": "",
+    "reference": "D. J. Taylor, A. M. Swinbank, Ian Smail et al. (2026), arXiv:2612.08205."
+  },
+  {
     "id": "2612.05249",
     "title": "Millimeter Synchrotron Emission from Radially Structured AGN Coronae: a Magnetic-Field Profile for IC 4329A",
     "authors": [
