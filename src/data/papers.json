@@ -1,5 +1,184 @@
 [
   {
+    "id": "2612.15471",
+    "title": "Optical spectropolarimetry of two $γ$-ray-emitting narrow-line Seyfert 1 galaxies: A probe of broad-line region geometry",
+    "authors": [
+      "Bhoomika Rajput",
+      "Walter Max-Moerbeck",
+      "Roberto J. Assef",
+      "Paolo Goldoni",
+      "C. S. Stalin"
+    ],
+    "published": "2026-12-09",
+    "updated": "2026-12-09",
+    "category": "astro-ph.GA",
+    "categories": [
+      "astro-ph.GA"
+    ],
+    "topic": "agn",
+    "tags": [
+      "agn",
+      "seyfert",
+      "broad-line"
+    ],
+    "score": 17,
+    "status": "Preprint / verify journal status",
+    "version": 1,
+    "review_status": "metadata_only",
+    "evidence_level": "arXiv abstract (unreviewed)",
+    "link": "https://arxiv.org/abs/2612.15471",
+    "abstract": "The discovery of $γ$-ray-emitting narrow-line Seyfert 1 ($γ$-NLSy1) galaxies by Fermi challenged the conventional picture of relativistic jet formation in AGN. A key unresolved issue is whether their comparatively low virial black hole masses are intrinsic or affected by broad-line region (BLR) geometry and orientation. In this work, we present optical spectropolarimetric observations of two $γ$-NLSy1 galaxies, FBQS J1644+2619 and TXS 2116$-$077, obtained with FORS2 mounted on the ESO Very Large Telescope, to investigate their BLR geometry and the impact of orientation on virial black hole mass estimates. Polarized broad H$α$ emission is detected in both sources at $>4σ$, with continuum-corrected polarization degrees of $(0.221\\pm0.048)%$ and $(0.363\\pm0.089)%$, respectively. In FBQS J1644+2619, the broad H$α$ FWHM is comparable in total and polarized flux, measuring $1423\\pm33$ km s$^{-1}$ and $1526^{+451}_{-339}$ km s$^{-1}$, respectively, yielding statistically consistent black-hole mass estimates of $\\log(M_{\\rm BH}/M_\\odot)=7.06^{+0.08}_{-0.09}$ and $7.12^{+0.25}_{-0.24}$. In TXS 2116$-$077, the polarized H$α$ profile is broader: its FWHM increases from $2165\\pm71$ to $5385^{+2179}_{-1557}$ km s$^{-1}$, corresponding to black hole mass estimates of $\\log(M_{\\rm BH}/M_\\odot)=7.26^{+0.09}_{-0.09}$ and $8.07^{+0.33}_{-0.33}$ in total and polarized flux, respectively. The polarization position angle rotates by approximately $60^\\circ$ and $16^\\circ$ across H$α$ in FBQS J1644+2619 and TXS 2116$-$077, respectively, with structure also seen in the $q$-$u$ plane. These features are qualitatively reminiscent of equatorial-scattering model predictions. Our results reveal diverse polarized broad-line properties and highlight the potential of spectropolarimetry to probe BLR kinematics and scattering environments in $γ$-ray-emitting NLSy1 galaxies.",
+    "lay_summary": "",
+    "scientific_summary": "",
+    "caveat": "",
+    "reference": "Bhoomika Rajput, Walter Max-Moerbeck, Roberto J. Assef et al. (2026), arXiv:2612.15471."
+  },
+  {
+    "id": "2612.15003",
+    "title": "Nuclear X-ray--Balmer coupling and parsec-scale radio decoupling in local little red dot analogs",
+    "authors": [
+      "Tao An",
+      "Shi-Jiang Chen"
+    ],
+    "published": "2026-12-09",
+    "updated": "2026-12-09",
+    "category": "astro-ph.HE",
+    "categories": [
+      "astro-ph.HE",
+      "astro-ph.CO",
+      "astro-ph.GA"
+    ],
+    "topic": "agn",
+    "tags": [
+      "agn",
+      "broad-line",
+      "balmer"
+    ],
+    "score": 15,
+    "status": "Preprint / verify journal status",
+    "version": 1,
+    "review_status": "metadata_only",
+    "evidence_level": "arXiv abstract (unreviewed)",
+    "link": "https://arxiv.org/abs/2612.15003",
+    "abstract": "Little red dots (LRDs) discovered by the James Webb Space Telescope may trace early black hole growth shrouded by dense gas, yet most remain undetected in X-rays and radio. Using 44 local analogs, nine with pointed X-ray observations, we probe nuclear gas and outflows from the $10^{-5}$ pc corona and $10^{-2}$ pc broad-line region (BLR) to $>1$ pc radio plasma. Across seven analogs with broad-line Balmer decrement constraints, rest-frame 2--10 keV output relative to expectation drops from a 0.33 dex excess to a $\\ge 2.28$ dex deficit as the decrement rises, matching the Balmer-break trend. Radio efficiency shows no monotonic trend with Balmer diagnostics or X-ray weakness. Instead, the moderately obscured, X-ray-weak J0923+4157 and J1200+3312 are the most radio-efficient of eight detections, consistent with compact free--free absorption, parsec-scale breakout, and fading. Their rest-frame 190 MHz emitters exceed 1 pc in radius, persist for decades in J0923+4157, and carry minimum leptonic energies of $(1\\text{--}7)\\times 10^{51}$ erg, comparable to or exceeding BLR gas binding energy. These sizes, lifetimes, and energies require either non-spherical or patchy covering (leaving an escape path away from the X-ray sight line), or continual rebuilding of a closed shell on dynamical timescales, implying super-Eddington mass supply in J0923+4157 and either circulating flows or 1--2 dex revisions to nominal $L_{\\rm bol}$ or $M_{\\rm BH}$ in sub-Eddington J1200+3312. Radio-undetected analogs remain compatible with envelope confinement.",
+    "lay_summary": "",
+    "scientific_summary": "",
+    "caveat": "",
+    "reference": "Tao An, Shi-Jiang Chen (2026), arXiv:2612.15003."
+  },
+  {
+    "id": "2612.15322",
+    "title": "Extracting Host Dark Matter Halos of Quasars at Intermediate Redshifts: A Combined Clustering and Luminosity Function Based Approach",
+    "authors": [
+      "Anirban Chowdhary",
+      "Suchetana Chatterjee",
+      "Dweepsa Das"
+    ],
+    "published": "2026-12-09",
+    "updated": "2026-12-09",
+    "category": "astro-ph.CO",
+    "categories": [
+      "astro-ph.CO",
+      "astro-ph.GA"
+    ],
+    "topic": "agn",
+    "tags": [
+      "active galactic",
+      "agn",
+      "quasar"
+    ],
+    "score": 14,
+    "status": "Preprint / verify journal status",
+    "version": 1,
+    "review_status": "metadata_only",
+    "evidence_level": "arXiv abstract (unreviewed)",
+    "link": "https://arxiv.org/abs/2612.15322",
+    "abstract": "The halo occupation distribution (HOD) has been widely used as a framework for understanding the co-evolution of active galactic nuclei (AGN) and their host dark matter halos, but collapsing the accretion state of a halo's black hole population into a single occupation number above a luminosity threshold discards physically important information about duty cycles and fueling modes. We use a new definition of the conditional luminosity function (CLF) of AGN, a generalization of the AGN HOD, and measure it directly from the IllustrisTNG simulation over $0.1 \\le z \\le 3$. We show that a two-component model consisting of a Schechter function plus a constrained lognormal term provides a good description of the CLF across the halo mass and redshift range, with the lognormal component required to capture a bright-end excess. Using a joint Markov Chain Monte Carlo analysis of the global AGN luminosity function and real-space two-point correlation function, we investigate which components of the CLF can be identified from these complementary observables. With a simple analytic prescription for redshift evolution, the model reproduces the non-monotonic halo-mass dependence of the AGN occupation and the large-scale clustering to $z\\sim2$. This demonstrates that complete inference of the halo--AGN connection requires multiple observables with complementary sensitivity to luminosity abundance, halo environment, satellite occupation, and intra-halo spatial structure, and that physical reconstruction requires an optimal combination of observables.",
+    "lay_summary": "",
+    "scientific_summary": "",
+    "caveat": "",
+    "reference": "Anirban Chowdhary, Suchetana Chatterjee, Dweepsa Das (2026), arXiv:2612.15322."
+  },
+  {
+    "id": "2612.15183",
+    "title": "The 1.4 μm Absorption Feature in X-ray-selected AGN and LRDs: Establishing a Stellar-population Baseline",
+    "authors": [
+      "Yixiao Liu",
+      "Roberto Maiolino",
+      "Y. Sophia Dai",
+      "Pierluigi Rinaldi",
+      "L. G. Dahmer-Hahn",
+      "Claudia Maraston",
+      "Qiao Duan",
+      "Jia-Sheng Huang"
+    ],
+    "published": "2026-12-09",
+    "updated": "2026-12-09",
+    "category": "astro-ph.GA",
+    "categories": [
+      "astro-ph.GA"
+    ],
+    "topic": "agn",
+    "tags": [
+      "active galactic",
+      "agn"
+    ],
+    "score": 10,
+    "status": "Preprint / verify journal status",
+    "version": 1,
+    "review_status": "metadata_only",
+    "evidence_level": "arXiv abstract (unreviewed)",
+    "link": "https://arxiv.org/abs/2612.15183",
+    "abstract": "We search for the broad rest-frame 1.4 μm absorption feature, ascribed to water, CN, and other molecular transitions, in a JWST/NIRSpec PRISM sample of 126 X-ray-selected Active Galactic Nucleus (AGN) at 0.3 < z < 2.3. The measured Equivalent Widths (EWs) span a broad range (-20 < W1.4 < 90Å) and correlate strongly with Dn4000, with a median EW reaching W1.4 ~ 60--70 Å among sources with the strongest optical breaks. Simple stellar-population (SSP) models are sufficient to reproduce both the characteristic absorption strength and the broad spectral profile observed in the X-ray-selected sample. We further compare the X-ray-selected sample with a set of quiescent galaxies. These stellar-dominated systems exhibit similar absorption strengths and spectral shapes, supporting a predominant stellar origin for the feature and establishing an empirical characteristic value of W1.4 ~ 60--70 Å. We apply the same measurement to five published intermediate redshift Little Red Dots (LRDs) with rest-frame coverage of the 1.4 μm feature. Three of them show no significant absorption feature. The remaining two LRDs appear affected by instrumental artifacts or systematics from data reduction. Based on the X-ray AGN, SSP, and quiescent galaxies, we conclude that the 1.4 μm absorption is a feature predominantly associated with evolved stellar populations in X-ray AGN hosts, providing insights into the evolutionary stage of these AGN. Current LRD spectra do not provide robust evidence for absorption that requires an additional exceptionally cool envelope, beyond ordinary stellar populations or a standard AGN continuum.",
+    "lay_summary": "",
+    "scientific_summary": "",
+    "caveat": "",
+    "reference": "Yixiao Liu, Roberto Maiolino, Y. Sophia Dai et al. (2026), arXiv:2612.15183."
+  },
+  {
+    "id": "2612.15447",
+    "title": "The environment and nature of MWC 656 in Gaia DR4",
+    "authors": [
+      "P. Gandhi",
+      "C. S. Stalin",
+      "S. Muneer",
+      "D. Stern",
+      "C. Knigge",
+      "Y. Zhao",
+      "K. Burdge",
+      "P. Charles",
+      "J. Casares",
+      "I. Negueruela",
+      "T. J. Maccarone",
+      "J. Müller-Horn",
+      "C. Dashwood Brown",
+      "J. R. G. Thompson",
+      "P. Nuchvanichakul"
+    ],
+    "published": "2026-12-09",
+    "updated": "2026-12-09",
+    "category": "astro-ph.HE",
+    "categories": [
+      "astro-ph.HE",
+      "astro-ph.SR"
+    ],
+    "topic": "agn",
+    "tags": [
+      "agn"
+    ],
+    "score": 6,
+    "status": "Preprint / verify journal status",
+    "version": 1,
+    "review_status": "metadata_only",
+    "evidence_level": "arXiv abstract (unreviewed)",
+    "link": "https://arxiv.org/abs/2612.15447",
+    "abstract": "During an investigation of the nature of the X-ray-emitting post-interaction Be binary MWC 656, we serendipitously identified a candidate tertiary star at an angular separation of $\\approx$18 arcsec with very similar parallax as well as proper-motion magnitude and direction. Spectroscopic follow-up classifies this as a likely A0V star with a spectroscopic distance and mean radial velocity compatible with MWC 656. The catalogue parallaxes differ by $2.6σ$, but calibration against a sample of known visual binaries shows this tolerance to be within astrometric systematic uncertainties. Field densities give a chance-alignment probability of up to $9\\times10^{-5}$ for a similarly bright astrometric match within 18 arcsec, and only two of 1002 displaced search positions yield an equally good match for fainter candidates. These facts together favour a physical association. At a common distance of 1.98 kpc, the projected separation is $3.5\\times10^4$ au and the relative transverse speed is $0.49\\pm0.05$ km s$^{-1}$ (formal error). For the adopted mass and measured transverse speed, binding requires an absolute radial-velocity difference below 0.57 km s$^{-1}$, beyond the precision of current spectra. We find some evidence for a wide and sparse co-moving population around MWC 656. For the inner binary, the 95 per cent upper limit on the photocentre orbit is 0.061 mas at the 59-d period, consistent with a stripped companion. In an alternative black-hole companion scenario, the predicted 0.120-mas orbit of the representative model exceeds the upper limit of the astrometric-orbit fits.",
+    "lay_summary": "",
+    "scientific_summary": "",
+    "caveat": "",
+    "reference": "P. Gandhi, C. S. Stalin, S. Muneer et al. (2026), arXiv:2612.15447."
+  },
+  {
     "id": "2612.13414",
     "title": "A radio-quiet Seyfert 2 galaxy as a possible counterpart to IceCube-220303A",
     "authors": [
@@ -66,6 +245,98 @@
     "scientific_summary": "",
     "caveat": "",
     "reference": "Cyann Plard, Sami Caroff (2026), arXiv:2612.13063."
+  },
+  {
+    "id": "2612.13863",
+    "title": "GLIMPSE-D: Both internal and environmental processes form the \"Bazaar\" Proto-BCG at $z=3.74$",
+    "authors": [
+      "Richard Pan",
+      "Danilo Marchesini",
+      "John Chisholm",
+      "Hakim Atek",
+      "Seiji Fujimoto",
+      "Rohan P. Naidu",
+      "Gabriel Brammer",
+      "Vasily Kokorev",
+      "Lukas J. Furtak",
+      "Tiger Yu-Yang Hsiao",
+      "Gourav Khullar",
+      "Damien Korber"
+    ],
+    "published": "2026-12-08",
+    "updated": "2026-12-08",
+    "category": "astro-ph.GA",
+    "categories": [
+      "astro-ph.GA"
+    ],
+    "topic": "agn",
+    "tags": [
+      "agn",
+      "broad-line"
+    ],
+    "score": 11,
+    "status": "Preprint / verify journal status",
+    "version": 1,
+    "review_status": "metadata_only",
+    "evidence_level": "arXiv abstract (unreviewed)",
+    "link": "https://arxiv.org/abs/2612.13863",
+    "abstract": "Brightest cluster galaxies (BCGs) are thought to form most of their stars at $z>3$ in separate, gas-rich progenitors that later merge, yet few observations capture this short phase. We present \"The Bazaar\", a serendipitously discovered progenitor BCG at $z=3.74$ behind the cluster Abell S1063, observed with GLIMPSE NIRCam imaging and GLIMPSE-D NIRSpec spectroscopy. Five galaxies lie within $\\approx4''$ ($\\approx30$ kpc), and the three spectroscopically confirmed neighbors of the central galaxy lie well within the escape velocity of its halo. Prospector SED modeling gives a total stellar mass of $\\log M_\\star/M_\\odot=11.18^{+0.19}_{-0.15}$ and a halo mass of $\\log M_{\\rm h}/M_\\odot\\gtrsim12.4$, on the median track of simulated progenitor BCGs. Each member shows a different process. GLIMPSE-12654 is a compact, dusty galaxy that has recently quenched from the inside out, with AGN-like line ratios and tentative redshifted Na I D absorption that may trace inflowing gas. GLIMPSE-12657 is a merging, gas-rich neighbor that hosts a broad-line AGN with $\\log M_{\\rm BH}/M_\\odot=7.26\\pm0.06$, on the local scaling relations, and broad, blueshifted He I $\\lambda10830$ emission and tentative absorption. GLIMPSE-12645 is a low-mass satellite with a possible tidal tail that is being stripped, GLIMPSE-12656 is another low-mass satellite that is quenched, and gas 4.8 kpc from the central galaxy, GLIMPSE-12658, shows line ratios typical of shocks, which may trace a hot halo. Such short-lived phases are unlikely to coincide by chance. Instead, the compact merger synchronizes them and causally connects the internal quenching of the massive members with the environmental quenching of the low-mass satellites, within a single halo only $\\approx1.7$ Gyr after the Big Bang.",
+    "lay_summary": "",
+    "scientific_summary": "",
+    "caveat": "",
+    "reference": "Richard Pan, Danilo Marchesini, John Chisholm et al. (2026), arXiv:2612.13863."
+  },
+  {
+    "id": "2612.13832",
+    "title": "AT 2026lck: A New Galactic Recurrent Nova",
+    "authors": [
+      "Danielle Frostig",
+      "Viraj R. Karambelkar",
+      "Kishalay De",
+      "Tanishk Mohan",
+      "Laura Chomiuk",
+      "Yuyang Chen",
+      "Yize Dong",
+      "S. Karthik Yadavalli",
+      "Geoffrey Mo",
+      "Robert Stein",
+      "Salma Ibrahim",
+      "Kevin Burdge",
+      "F. -J. Hambsch",
+      "Mansi M. Kasliwal",
+      "Nathan P. Lourie",
+      "Gustav Pettersson",
+      "Josiah Purdum",
+      "David Schiminovich",
+      "Robert A. Simcoe",
+      "Meghna Sitaram",
+      "Ming to Suen",
+      "V. Ashley Villar"
+    ],
+    "published": "2026-12-08",
+    "updated": "2026-12-08",
+    "category": "astro-ph.SR",
+    "categories": [
+      "astro-ph.SR",
+      "astro-ph.GA",
+      "astro-ph.HE"
+    ],
+    "topic": "agn",
+    "tags": [
+      "agn",
+      "accretion disk"
+    ],
+    "score": 11,
+    "status": "Preprint / verify journal status",
+    "version": 1,
+    "review_status": "metadata_only",
+    "evidence_level": "arXiv abstract (unreviewed)",
+    "link": "https://arxiv.org/abs/2612.13832",
+    "abstract": "We present the discovery of AT 2026lck, a new Galactic recurrent nova with eruptions in 2026 and 2017, and the first discovered solely in modern time-domain surveys. AT 2026lck is the eleventh observationally confirmed Galactic recurrent nova and the most extinguished, with E(B-V) ~ 2, but extinction and gaps in coverage likely hide more. We found the 2026 eruption in a search for large-amplitude Galactic outbursts in Zwicky Transient Facility data and classified it as a nova with spectroscopy. The 2026 eruption brightened by ~7 mag to r = 13.6 and declined by three magnitudes in 53 d, slow for a recurrent nova. Its spectra show P Cygni profiles and emission extending to ~2200 km/s. Archival ASAS-SN, ATLAS, NEOWISE, and Gaia data record the decline of a 2017 eruption that closely matches the 2026 event. The two eruptions give a 9.3-yr recurrence time, one of the shortest known for Galactic recurrent novae. At the estimated distance of 4-14 kpc, AT 2026lck in quiescence is fainter in the near-infrared than recurrent novae with red-giant companions. Its quiescent photometry fits either a subgiant or lower red-giant-branch companion with an accretion disk, or a single warmer source that may be a luminous accretion disk, as in T Pyx. Distinguishing between them requires observations in confirmed quiescence. Continued time-domain surveys should find more systems like AT 2026lck, which may erupt again around 2035.",
+    "lay_summary": "",
+    "scientific_summary": "",
+    "caveat": "",
+    "reference": "Danielle Frostig, Viraj R. Karambelkar, Kishalay De et al. (2026), arXiv:2612.13832."
   },
   {
     "id": "2612.13465",
