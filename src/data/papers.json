@@ -1,5 +1,289 @@
 [
   {
+    "id": "2612.18884",
+    "title": "The QUBRICS Collection of the most luminous quasars at $2.5<z\\leq5$",
+    "authors": [
+      "S. Cristiani",
+      "K. Boutsia",
+      "G. Calderone",
+      "F. Chiti Tegli",
+      "F. Guarneri",
+      "A. Grazian",
+      "M. Porru",
+      "K. Aroonrueang",
+      "G. Cupani",
+      "C. Feruglio",
+      "F. Fontanot",
+      "R. Pallikkara",
+      "A. Travascio",
+      "A. Trost",
+      "V. D'Odorico"
+    ],
+    "published": "2026-12-11",
+    "updated": "2026-12-11",
+    "category": "astro-ph.CO",
+    "categories": [
+      "astro-ph.CO",
+      "astro-ph.GA"
+    ],
+    "topic": "agn",
+    "tags": [
+      "agn",
+      "quasar"
+    ],
+    "score": 10,
+    "status": "Preprint / verify journal status",
+    "version": 1,
+    "review_status": "metadata_only",
+    "evidence_level": "arXiv abstract (unreviewed)",
+    "link": "https://arxiv.org/abs/2612.18884",
+    "abstract": "The most luminous quasars provide constraints on supermassive black hole growth and the evolution of the quasar luminosity function. Their study requires large-area samples with well-characterized completeness and multiwavelength information. We present the QUBRICS Collection of luminous quasars at $2.5<z\\leq5.0$ and use it to measure the bright end of the quasar luminosity function, the incidence of strong gravitational lensing, and the radio and X-ray properties of the sample. We compiled 1054 catalog entries representing 1053 spectroscopically confirmed quasars with $M_{1450}\\leq-27.7$ and $|b|>30$ deg. Absolute magnitudes were derived using survey-dependent passbands, and lensed systems were corrected for macro-magnification. The bright-end luminosity function was fitted directly to the unbinned $(M_{1450},z)$ distribution with an inhomogeneous Poisson likelihood. Radio properties combine RACS-mid and VLASS measurements; X-ray properties were derived from eRASS:3 detections and upper limits with censored statistics. The bright end is well described by a single slope $β=-3.84\\pm0.09$ over $2.5<z\\leq5.0$, with no significant evolution. The global fit gives $\\log_{10}Φ(M_{1450}=-28.1,z=3.5)=-8.715\\pm0.014$ ($Φ$ in Mpc$^{-3}$ mag$^{-1}$), declining by a factor of about 3.3 from $z\\simeq2.75$ to $z\\simeq4.5$, with mild evolution up to $z\\simeq3.5$ followed by a sharper decline. Nine strongly lensed systems are identified (raw fraction 0.85%). The radio-loud fraction is 7.37%, with no significant dependence on redshift, optical luminosity, or hemisphere. For radio-quiet quasars, the X-ray-UV relation has slope 0.61 and effective intrinsic dispersion of 0.25 dex. Radio-loud quasars are about three times stronger in X-rays at fixed UV luminosity. The QUBRICS Collection provides a reference sample of rare, luminous quasars at $2.5<z\\leq5.0$.",
+    "lay_summary": "",
+    "scientific_summary": "",
+    "caveat": "",
+    "reference": "S. Cristiani, K. Boutsia, G. Calderone et al. (2026), arXiv:2612.18884."
+  },
+  {
+    "id": "2612.18864",
+    "title": "Radio Properties of BBQSORS: an Object in Advanced Transition from Little Red Dot to Quasar",
+    "authors": [
+      "Luis F. Rodriguez",
+      "I. Felix Mirabel"
+    ],
+    "published": "2026-12-11",
+    "updated": "2026-12-11",
+    "category": "astro-ph.GA",
+    "categories": [
+      "astro-ph.GA"
+    ],
+    "topic": "agn",
+    "tags": [
+      "agn",
+      "quasar"
+    ],
+    "score": 8,
+    "status": "Preprint / verify journal status",
+    "version": 1,
+    "review_status": "metadata_only",
+    "evidence_level": "arXiv abstract (unreviewed)",
+    "link": "https://arxiv.org/abs/2612.18864",
+    "abstract": "We present an analysis of the radio emission of the source BBQSORS from 0.144 to 3.0 GHz. The source has a radio luminosity orders of magnitude larger than that inferred from the upper limits to the cosmological Little Red Dots. In the evolutionary sequence Little Red Dot - (U)LIRG - ordinary unobscured quasar, BBQSORS represents a more advanced stage than the source J2048. The radio spectrum shows a turnover at 0.188 GHz that cannot be accounted in terms of synchrotron self- absorption or free-free absorption.",
+    "lay_summary": "",
+    "scientific_summary": "",
+    "caveat": "",
+    "reference": "Luis F. Rodriguez, I. Felix Mirabel (2026), arXiv:2612.18864."
+  },
+  {
+    "id": "2612.18935",
+    "title": "J-PAS Archaeology with narrow-band photometry: the photometric sensitivity to elemental abundances in stars",
+    "authors": [
+      "P. R. T. Coelho",
+      "A. Ederoclite",
+      "P. Cruz",
+      "C. López-Sanjuan",
+      "V. M. Placco",
+      "F. Jiménez-Esteban",
+      "H. Yuan",
+      "A. L. Chies-Santos",
+      "S. Daflon",
+      "E. Machado-Pereira",
+      "T. A. Pacheco",
+      "G. M. Nascimento",
+      "B. Anguiano",
+      "A. del Pino",
+      "J. A. Alzate-Trujillo",
+      "D. R. Gonçalves",
+      "L. A. Díaz-García",
+      "I. Breda",
+      "R. Abramo",
+      "J. Alcaniz",
+      "N. Benitez",
+      "S. Bonoli",
+      "S. Carneiro",
+      "J. Cenarro",
+      "D. Cristóbal-Hornillos",
+      "R. Dupke",
+      "R. González Delgado",
+      "A. Hernán-Caballero",
+      "C. Hernández-Monteagudo",
+      "J. Liu",
+      "A. Marín-Franch",
+      "C. Mendes de Oliveira",
+      "M. Moles",
+      "F. Roig",
+      "L. Sodré",
+      "K. Taylor",
+      "J. Varela",
+      "H. Vázquez Ramió",
+      "J. Vilchez",
+      "J. Zaragoza-Cardiel"
+    ],
+    "published": "2026-12-11",
+    "updated": "2026-12-11",
+    "category": "astro-ph.SR",
+    "categories": [
+      "astro-ph.SR",
+      "astro-ph.GA"
+    ],
+    "topic": "agn",
+    "tags": [
+      "agn"
+    ],
+    "score": 6,
+    "status": "Preprint / verify journal status",
+    "version": 1,
+    "review_status": "metadata_only",
+    "evidence_level": "arXiv abstract (unreviewed)",
+    "link": "https://arxiv.org/abs/2612.18935",
+    "abstract": "Archaeological studies exploit measurements of chemical abundances to infer the past evolution of galaxies, including our own. To date, most of these studies have been performed with spectroscopic observations. Yet, the Javalambre Physics of the Accelerating Universe Astrophysical Survey (J-PAS) filter collection provides spectral energy distributions that function as low-resolution spectra at photometric efficiency for a large number of galactic and extragalactic objects. To what extent can this filter system encode the signal of photospheric chemical abundances? We present a grid of 4268 synthetic stellar spectra computed with ATLAS12 and SYNTHE, spanning Teff = 4000-50000 K, log g = 0.5-4.5 and [Fe/H] = -4.0 to +0.25, in which the abundances of helium, carbon, nitrogen, oxygen, sodium, magnesium, and calcium are varied independently. We use the grid as a forward model to ask which J-PAS filters respond to which elements, and by how much. The model predictions establish clear detectability tiers of chemical elements: carbon and calcium show robust photometric signatures ($Δm_{\\mathrm{AB}} \\geq 0.1$) across most evolutionary phases; nitrogen, oxygen, and magnesium are detectable in red evolved stars; sodium and helium remain below the detectability threshold. These trends agree qualitatively with previous studies in other photometric systems. Chemical signals are concentrated in the bluest J-PAS filters, creating degeneracies that will be relevant to future inference studies. By varying each element independently, the grid shows which chemical information is encoded in J-PAS photometry, enabling future applications to chemically diverse populations, including carbon-enhanced metal-poor stars and accreted halo stars with non-solar-neighborhood abundance patterns. The spectral grid is made publicly available, tabulated in 1 Angstrom steps, for use with other photometric systems.",
+    "lay_summary": "",
+    "scientific_summary": "",
+    "caveat": "",
+    "reference": "P. R. T. Coelho, A. Ederoclite, P. Cruz et al. (2026), arXiv:2612.18935."
+  },
+  {
+    "id": "2612.18367",
+    "title": "Wide Area VISTA Extragalactic Survey (WAVES): photometric redshift catalogue and target selection for spectroscopy",
+    "authors": [
+      "L. E. Suelves",
+      "G. Kaur",
+      "I. Baldry",
+      "S. Bellstedt",
+      "M. Bilicki",
+      "B. Deshev",
+      "S. P. Driver",
+      "K. J. Duncan",
+      "W. A. Hellwing",
+      "M. Jarvis",
+      "Z. R. Jones",
+      "J. Laur",
+      "J. Loveday",
+      "D. Pandey",
+      "S. Philipsborn",
+      "A. S. G. Robotham",
+      "E. N. Taylor",
+      "L. Tortorelli",
+      "T. Tuvikene",
+      "E. Tempel"
+    ],
+    "published": "2026-12-11",
+    "updated": "2026-12-11",
+    "category": "astro-ph.GA",
+    "categories": [
+      "astro-ph.GA"
+    ],
+    "topic": "agn",
+    "tags": [
+      "agn"
+    ],
+    "score": 6,
+    "status": "Preprint / verify journal status",
+    "version": 1,
+    "review_status": "metadata_only",
+    "evidence_level": "arXiv abstract (unreviewed)",
+    "link": "https://arxiv.org/abs/2612.18367",
+    "abstract": "Aims. The 4MOST WAVES survey will obtain a detailed and highly complete view of the Cosmic Web by delivering $\\sim$2M galaxy spectra. The galaxies to be observed have to be pre-selected from a target catalogue. We produce the photometric redshift catalogue for WAVES and outline how the photometric redshifts were used for WAVES target selection. Methods. Based on the WAVES ugriZYJHK_s photometry, we derived photometric redshifts using four different methods: Scaled Flux Matching (SFM), Gaussian Processes (GPz), template fitting (TOPz) and Machine Learning based on XGBoost. We combined the output posteriors of these methods using logarithmic pooling. Results. We validate the photometric redshift (photo-z) measurements through DESI DR1 spectroscopic redshifts (spec-zs) within the WAVES magnitude limits. We show how the photo-zs have comparable quality in calibration/training and validation, and determine the combined method to be the most adequate for the target selection due to its lowest outlier fraction and scatter relative to the spec-zs. We describe the quality of the target selection in the validation data, obtaining a completeness of more than 98% in the Wide and Deep survey regions. The combination of photometric redshift posteriors allows the mitigation of systematic biases in individual methods and produces more accurate photometric redshift estimates than each individual method.",
+    "lay_summary": "",
+    "scientific_summary": "",
+    "caveat": "",
+    "reference": "L. E. Suelves, G. Kaur, I. Baldry et al. (2026), arXiv:2612.18367."
+  },
+  {
+    "id": "2612.17577",
+    "title": "The shape of broad Balmer lines in quasars: accretion, inclination, and everything in between",
+    "authors": [
+      "Bartolomeo Trefoloni",
+      "Stefano Carniani",
+      "Roberto Maiolino",
+      "Francesco D'Eugenio",
+      "Xihan Ji",
+      "Alessandro Marconi",
+      "Cosimo Marconcini",
+      "Giovanni Mazzolari",
+      "Eleonora Parlanti",
+      "Guido Risaliti",
+      "Andrea Sacchi",
+      "Jan Scholtz",
+      "Matilde Signorini",
+      "Sandra Zamora"
+    ],
+    "published": "2026-12-10",
+    "updated": "2026-12-10",
+    "category": "astro-ph.GA",
+    "categories": [
+      "astro-ph.GA"
+    ],
+    "topic": "agn",
+    "tags": [
+      "quasar",
+      "broad line",
+      "balmer"
+    ],
+    "score": 20,
+    "status": "Preprint / verify journal status",
+    "version": 1,
+    "review_status": "metadata_only",
+    "evidence_level": "arXiv abstract (unreviewed)",
+    "link": "https://arxiv.org/abs/2612.17577",
+    "abstract": "The shape of broad emission lines encodes the kinematics of the broad line region (BLR), yet single-epoch profiles are routinely reduced to simple analytical forms whose physical meaning is rarely tested. We present a systematic study of broad H$α$ and H$β$ profiles in $\\sim$1000 high signal-to-noise spectra of quasars from SDSS at $z<0.35$, which we fit with Gaussian, Lorentzian, Voigt, double-Gaussian, and Gaussian$\\ast$Exponential profiles. Gaussian and Lorentzian profiles are preferred respectively at the high and low ends of the FWHM distribution, while the other profiles cluster at intermediate widths, with little dependence on luminosity. A more robust, model-independent descriptor is the ratio of FWHM to line dispersion, FWHM/$σ$. Narrower lines have lower FWHM/$σ$, suggesting that isotropic motions carry more weight relative to rotation. While this trend could align with decreasing black hole masses (i.e. higher Eddington ratios at fixed luminosity), a simple projection argument shows that inclination alone can reproduce a similar trend. Quasars with high [OIII] equivalent widths, preferentially observed at higher inclinations, show higher FWHM/$σ$ (at $\\sim4\\,σ$): this supports the inclination interpretation, but an Eddington-ratio origin of this trend cannot be excluded. Finally, the exponential profile, recently invoked as a signature of electron scattering in the \\textit{JWST}-discovered `little red dots' (LRDs), is statistically preferred in $\\sim$20\\% of our quasars, although the exact fraction depends on the details of the spectral decomposition. Yet, sources where an exponential profile is statistically preferred across all our fitting runs show blue continua, weak Balmer breaks, no Balmer absorption, and normal X-ray emission. Altogether, these results caution against over-interpreting the physical meaning of simple analytical line profiles.",
+    "lay_summary": "",
+    "scientific_summary": "",
+    "caveat": "",
+    "reference": "Bartolomeo Trefoloni, Stefano Carniani, Roberto Maiolino et al. (2026), arXiv:2612.17577."
+  },
+  {
+    "id": "2612.17552",
+    "title": "MIDIS: Probing Little Red Dots at the Highest Redshifts",
+    "authors": [
+      "Gaurav Senthil Kumar",
+      "Jens Melinder",
+      "Soumil Maulick",
+      "Göran Östlin",
+      "Monish A. Poojar",
+      "Pierluigi Rinaldi",
+      "Pablo G. Pérez-González",
+      "Victoria Bollo",
+      "Mahmoud Hamed",
+      "Kaj Grimstrup",
+      "Laura Belling Fuglsang",
+      "Luis Colina",
+      "Almudena Alonso-Herrero",
+      "Santosh Harish",
+      "J. Álvarez-Márquez",
+      "Aayush Arya",
+      "Arjan Bik",
+      "Karina I. Caputi",
+      "Alejandro Crespo Gómez",
+      "Anjasha Gangopadhyay",
+      "Avinash Singh",
+      "Paul P. van der Werf",
+      "Fabian Walter"
+    ],
+    "published": "2026-12-10",
+    "updated": "2026-12-10",
+    "category": "astro-ph.GA",
+    "categories": [
+      "astro-ph.GA"
+    ],
+    "topic": "agn",
+    "tags": [
+      "active galactic",
+      "agn",
+      "broad-line"
+    ],
+    "score": 17,
+    "status": "Preprint / verify journal status",
+    "version": 1,
+    "review_status": "metadata_only",
+    "evidence_level": "arXiv abstract (unreviewed)",
+    "link": "https://arxiv.org/abs/2612.17552",
+    "abstract": "JWST has revealed a population of compact sources in the early universe known as Little Red Dots (LRDs). Their V-shaped continua show features common to both active galactic nuclei (AGN) and non-AGN sources. The observed number density of LRDs declines sharply beyond $z=7$. Whether this decline is intrinsic or reflects limitations of NIRCam colour selection remains unclear. This work develops three redshift-optimised NIRCam-MIRI colour and compactness cuts to select LRDs at $z>6$ across 7.6 square arcminutes of JADES and MIDIS/MIDIS-Red imaging. Three continuum models are fitted to the photometry using Prospector, representing star formation (SF), a dust-obscured AGN (DOA), and a gas-obscured AGN (GOA). The selection yields six LRDs at $6.3\\leq z\\leq8.5$. The adopted LRD templates satisfy the colour cuts out to $z=12$. Model comparison disfavours the SF model relative to the best-fitting AGN model for all six sources ($Δ\\mathrm{BIC}>9$). Four sources favour GOA over DOA, while the two models are degenerate for the remaining two. The UV luminosity function is flat across $-19\\leq M_{\\mathrm{UV}}\\leq-17$ and is consistent with the UV-integrated number density. The number density integrated above the optical luminosity threshold shows little or no evolution over $6<z<10$ compared with NIRCam-only studies, reflecting MIRI's ability to recover LRDs. For all six sources, the GOA black hole mass estimates are 1-2 dex lower than both the DOA estimates and published single-epoch virial estimates. The GOA masses are consistent with electron-scattering-corrected estimates of $10^5$ to $10^7\\,M_\\odot$. The inferred cocoon radii are comparable to the characteristic sizes of broad-line regions in local AGN.",
+    "lay_summary": "",
+    "scientific_summary": "",
+    "caveat": "",
+    "reference": "Gaurav Senthil Kumar, Jens Melinder, Soumil Maulick et al. (2026), arXiv:2612.17552."
+  },
+  {
     "id": "2612.16922",
     "title": "Embers of Active Galactic Nuclei: Ubiquitous Luminous Infrared Echoes from Tidal Disruption Events with Quasiperiodic Eruptions",
     "authors": [
@@ -65,6 +349,40 @@
     "scientific_summary": "",
     "caveat": "",
     "reference": "Matteo Bonato, Marcella Massardi, Fabrizia Guglielmetti et al. (2026), arXiv:2612.16428."
+  },
+  {
+    "id": "2612.17538",
+    "title": "The ALMaQUEST Survey XVIII. A tight link between Balmer-decrement-derived optical depth and molecular gas: The role of a variable $α_{CO}$",
+    "authors": [
+      "Alice Concas",
+      "Sara L. Ellison",
+      "Lihwai Lin",
+      "Hsi-An Pan",
+      "Simone Bianchi",
+      "Edvige Corbelli",
+      "Leslie Hunt"
+    ],
+    "published": "2026-12-10",
+    "updated": "2026-12-10",
+    "category": "astro-ph.GA",
+    "categories": [
+      "astro-ph.GA"
+    ],
+    "topic": "agn",
+    "tags": [
+      "balmer"
+    ],
+    "score": 8,
+    "status": "Preprint / verify journal status",
+    "version": 1,
+    "review_status": "metadata_only",
+    "evidence_level": "arXiv abstract (unreviewed)",
+    "link": "https://arxiv.org/abs/2612.17538",
+    "abstract": "The Balmer decrement is a widely available tracer of dust extinction that correlates with molecular gas surface density on kpc scales. However, molecular gas estimates from CO observations depend on the uncertain CO-to-H$_2$ conversion factor, $α_{CO}$, which varies with local physical conditions. We investigate whether adopting a spatially varying $α_{CO}$ strengthens the relation between Balmer-decrement-derived effective V-band optical depth ($τ_V^{eff}$) and molecular gas surface density ($Σ_{mol}$) and whether this relation provides a more accurate empirical calibration for estimating molecular gas surface densities from optical spectroscopy alone on kpc scales. Using the ALMaQUEST survey, we derived $τ_V^{eff}$ from the Balmer decrement and inferred $Σ_{mol}$ from CO(1-0) observations, using a spatially varying $α_{CO}$ that depends on the local gas-phase metallicity and stellar surface density. We compared the resulting $τ_V^{eff}$-$Σ_{mol}$ relation with that obtained assuming a constant Milky Way $α_{CO}$. Adopting a variable $α_{CO}$ yields a tighter $τ_V^{eff}$-$Σ_{mol}$ relation, reducing the rms scatter from $0.30$ to $0.22$ dex. We derived a new resolved empirical calibration relating $τ_V^{eff}$ to $Σ_{mol}$ and validated it using the independent EDGE-CALIFA survey, where it recovers $Σ_{mol}$ with a scatter of {$\\sim0.18$} dex. $τ_V^{eff}$ inferred from the Balmer decrement provides an accurate predictor of $Σ_{mol}$. Once calibrated, the resulting relation implicitly accounts for environmental variations in $α_{CO}$ and provides $Σ_{mol}$ estimates without requiring metallicity or stellar surface density as additional inputs. It provides a practical empirical method for estimating spatially resolved $Σ_{mol}$ from optical spectroscopy, without requiring direct CO observations.",
+    "lay_summary": "",
+    "scientific_summary": "",
+    "caveat": "",
+    "reference": "Alice Concas, Sara L. Ellison, Lihwai Lin et al. (2026), arXiv:2612.17538."
   },
   {
     "id": "2612.17300",
@@ -156,6 +474,38 @@
     "scientific_summary": "",
     "caveat": "",
     "reference": "G. Valle, M. Dell'Omodarme, P. G. Prada Moroni et al. (2026), arXiv:2612.16297."
+  },
+  {
+    "id": "2612.17526",
+    "title": "The Cluster Evolutionary Reference Ensemble at Low-$z$ (CEREAL) Sample of Galaxy Clusters II: Thermodynamic Profiles and Cool Core Properties",
+    "authors": [
+      "Laurel White",
+      "Michael McDonald",
+      "Julie Hlavacek-Larrondo",
+      "Taweewat Somboonpanyakul"
+    ],
+    "published": "2026-12-10",
+    "updated": "2026-12-10",
+    "category": "astro-ph.CO",
+    "categories": [
+      "astro-ph.CO",
+      "astro-ph.GA"
+    ],
+    "topic": "agn",
+    "tags": [
+      "agn"
+    ],
+    "score": 6,
+    "status": "Preprint / verify journal status",
+    "version": 1,
+    "review_status": "metadata_only",
+    "evidence_level": "arXiv abstract (unreviewed)",
+    "link": "https://arxiv.org/abs/2612.17526",
+    "abstract": "Following a recent morphological study of the Cluster Evolutionary Reference Ensemble At Low-z (CEREAL) sample, we conduct a comprehensive thermodynamic analysis of galaxy clusters in the local Universe. CEREAL comprises 168 low-redshift ($z\\sim0.15$) Planck-selected clusters observed by Chandra. The well-understood selection function identifies the descendants of high-$z$ progenitors discovered using contemporary Sunyaev-Zel'dovich surveys, allowing CEREAL to anchor evolutionary studies of cluster properties. Here, we use spatially-resolved spectroscopy from Chandra to model radially-dependent density and temperature profiles for all CEREAL clusters. From these, we derive entropy and pressure profiles. We calculate robust cool-core fractions using a central entropy cut of $K_0<30$ keV cm$^2$, finding values of $0.12^{+0.03}_{-0.03}$ for high-mass (4.5-10$\\times 10^{14} M_\\odot$) clusters and $0.20^{+0.06}_{-0.05}$ for low-mass (2-4.5$\\times 10^{14} M_\\odot$) clusters. We find no evidence for a trend in the cool-core fraction with mass, in contrast to simulations like Magneticum and IllustrisTNG, which find more cool-cores in group-mass halos than in clusters. We compare various metrics used to delineate cool-core systems, providing a framework for converting between several different cool-core indicators. We present ''universal'' cluster temperature and pressure profiles for a well-selected cluster population. We find average profiles that largely agree between the low-mass and high-mass systems as well as with those published previously, with the caveat that the median CEREAL system has an isothermal core, rather than a cool core (as is often found in X-ray-selected samples). Finally, we test the pressure profiles for self-similar mass dependence, finding that self-similarity is violated at intermediate radii, consistent with previous works.",
+    "lay_summary": "",
+    "scientific_summary": "",
+    "caveat": "",
+    "reference": "Laurel White, Michael McDonald, Julie Hlavacek-Larrondo et al. (2026), arXiv:2612.17526."
   },
   {
     "id": "2612.15471",
