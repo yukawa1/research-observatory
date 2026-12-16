@@ -1,5 +1,275 @@
 [
   {
+    "id": "2612.25090",
+    "title": "Learning AGN Properties from Redshift to Black Hole Mass with Low-Resolution Gaia XP Spectra",
+    "authors": [
+      "Paul Gontard",
+      "Kate Storey-Fisher",
+      "Risa H. Wechsler",
+      "Andjelka Kovačević",
+      "Dragana Ilić",
+      "Nandita Das"
+    ],
+    "published": "2026-12-15",
+    "updated": "2026-12-15",
+    "category": "astro-ph.GA",
+    "categories": [
+      "astro-ph.GA"
+    ],
+    "topic": "agn",
+    "tags": [
+      "active galactic",
+      "agn",
+      "quasar",
+      "reverberation"
+    ],
+    "score": 24,
+    "status": "Preprint / verify journal status",
+    "version": 1,
+    "review_status": "metadata_only",
+    "evidence_level": "arXiv abstract (unreviewed)",
+    "link": "https://arxiv.org/abs/2612.25090",
+    "abstract": "Large samples of property measurements for active galactic nuclei (AGN) are critical for studies of AGN astrophysics and cosmology. Such measurements typically rely on higher-resolution spectra, but low-resolution spectra also encode AGN properties. We investigate the information content of the low-resolution Gaia XP spectra of AGN, using $\\sim$115,000 sources with spectra released in Gaia DR3 identified in the Quaia quasar catalog. Using transformer-based networks, we train models to predict redshifts, line properties, luminosities, and black hole masses, based on $\\sim$35,000 quasars with property estimates from SDSS single-epoch spectra. We find that our redshift estimates reduce the fraction of catastrophic outliers ($|Δz|>0.1$) compared to Gaia redshifts by $\\sim$3.5$\\times$. The model accurately predicts continuum luminosities, with redshift information allowing for significant improvements over photometry alone; for line properties, the spectrum encodes some information beyond redshifts, most notably for $Hα$ and $Hβ$, but with more limited accuracy. We predict black hole masses with a scatter of 0.26 dex compared to SDSS single-epoch estimates, reduced from 0.32 dex with photometry alone and 0.29 dex when incorporating the redshift, demonstrating that some mass information is encoded in the spectra. Against 16 reverberation-mapping masses, our predictions show 0.36 dex RMSE and a +0.34 dex median offset, similar to the SDSS single-epoch masses themselves (+0.26 dex) for the same objects. The XP spectra thus carry robust redshift, luminosity, and line-strength information, and limited but usable width information for some lines, setting expectations for AGN demographics from Gaia DR4 and other low-resolution surveys.",
+    "lay_summary": "",
+    "scientific_summary": "",
+    "caveat": "",
+    "reference": "Paul Gontard, Kate Storey-Fisher, Risa H. Wechsler et al. (2026), arXiv:2612.25090."
+  },
+  {
+    "id": "2612.24506",
+    "title": "The exceptional properties of the changing-look AGN SDSS J160339.42+142047.7: runaway supermassive black hole, binary, or warped-disk instability?",
+    "authors": [
+      "Zhu-Heng Yao",
+      "Wei-Jian Guo",
+      "Yuchang Li",
+      "S. Komossa",
+      "Yue-Chang Peng",
+      "Shuo Zhai",
+      "Cheng Cheng",
+      "Antonios Katsianis",
+      "Jing Wang",
+      "Da-Wei Xu",
+      "Jian-Yan Wei"
+    ],
+    "published": "2026-12-15",
+    "updated": "2026-12-15",
+    "category": "astro-ph.GA",
+    "categories": [
+      "astro-ph.GA"
+    ],
+    "topic": "agn",
+    "tags": [
+      "agn",
+      "broad-line",
+      "balmer",
+      "changing-look"
+    ],
+    "score": 23,
+    "status": "Preprint / verify journal status",
+    "version": 1,
+    "review_status": "metadata_only",
+    "evidence_level": "arXiv abstract (unreviewed)",
+    "link": "https://arxiv.org/abs/2612.24506",
+    "abstract": "We investigate SDSS J160339.42+142047.7 (J1603) at z = 0.206, a newly identified changing-look AGN that transitioned from type 1 to type 1.9, accompanied by fading of the broad Balmer emission and the optical and mid-infrared continuum. We decomposed the SDSS and DESI spectra and constructed high-minus-low difference spectra to isolate the variable broad-line emission. In the SDSS high state, the blue components of broad H-beta and H-alpha have velocity offsets of -1739 +/- 84 and -1294 +/- 44 km/s, respectively, whereas the [O III] wing shows a much smaller velocity offset of approximately -250 km/s despite a comparable line width to the blue component of broad H-beta. In the DESI low state, broad H-beta is not significantly detected, while broad H-alpha remains blueshifted by 884 +/- 89 km/s. The difference spectra further recover blueshifted variable H-beta and H-alpha emission, confirming that the large velocity offset is associated with the variable BLR. At the adopted black-hole mass and minimum kick speed, the estimated bound radius of 115 light-days exceeds the characteristic BLR radius of 21 light-days, so the blueshifted BLR could remain bound to an ejected SMBH. An instability in a warped accretion disc offers the most natural explanation for both the double-peaked Balmer line profile and the changing-look event.",
+    "lay_summary": "",
+    "scientific_summary": "",
+    "caveat": "",
+    "reference": "Zhu-Heng Yao, Wei-Jian Guo, Yuchang Li et al. (2026), arXiv:2612.24506."
+  },
+  {
+    "id": "2612.25067",
+    "title": "Optical Emission-Line Monitoring of the CGCG 077-102 Pair: Gas Dynamics and the AGN Spectral Imprint of NED02",
+    "authors": [
+      "J. T. Harry",
+      "M. P. Ulmer",
+      "C. Adami"
+    ],
+    "published": "2026-12-15",
+    "updated": "2026-12-15",
+    "category": "astro-ph.GA",
+    "categories": [
+      "astro-ph.GA"
+    ],
+    "topic": "agn",
+    "tags": [
+      "agn",
+      "seyfert",
+      "broad-line"
+    ],
+    "score": 18,
+    "status": "Preprint / verify journal status",
+    "version": 1,
+    "review_status": "metadata_only",
+    "evidence_level": "arXiv abstract (unreviewed)",
+    "link": "https://arxiv.org/abs/2612.25067",
+    "abstract": "CGCG 077-102 NED02 is a Seyfert 1.5 galaxy near the core of the Abell 2063 cluster, 10.5 kpc in projection from the passive galaxy NED01 and offset by 650 km s$^{-1}$ in line-of-sight velocity. We analyze an archival DESI spectrum of NED02 alongside 13 nights of MISTRAL spectroscopy from the Observatoire de Haute-Provence spanning 147 days in 2024. In the DESI spectrum, each narrow line has a core blueshifted by 35 km s$^{-1}$ relative to the stars and a second component blueshifted by 220 km s$^{-1}$. Relative to the stars, [O III] $λ$5007 has a median velocity of $-$115 km s$^{-1}$ and a width $W_{80}\\approx$ 470-490 km s$^{-1}$. Both components fall in the Seyfert region of all three BPT diagrams. Compared to the core, the blueshifted gas is more reddened ($E(B-V)=0.55\\pm0.16$ vs. $0.18\\pm0.06$), more highly ionized ($\\log U\\approx-2.7$ vs. $-3.3$) and less dense ($n_e\\approx100$ vs. 650 cm$^{-3}$). Its fiducial ionized mass outflow rate is $\\approx$2 $M_\\odot$ yr$^{-1}$ (0.06-12 $M_\\odot$ yr$^{-1}$ across plausible radii, densities and velocities). Broad H$α$ in the DESI spectrum yields a virial black-hole mass of $\\log(M_{\\rm BH}/M_\\odot)=6.86\\pm0.5$ and an Eddington ratio of $0.05^{+0.12}_{-0.04}$ (6.50 and $0.12^{+0.27}_{-0.08}$ with an older calibration). Because a night-to-night factor affects the MISTRAL line fluxes but not NED01's continuum, we normalize each line flux by [O III] $λ$5007 in the same NED02 spectrum. Broad H$α$/[O III] then scatters by 23% rms, matching narrow-line ratios that cannot vary (23-24%). We detect no broad-line variability (95% upper limit of 32% on the intrinsic rms), and our sampling cannot measure the $\\approx$7 light-day lag predicted by the radius-luminosity relation.",
+    "lay_summary": "",
+    "scientific_summary": "",
+    "caveat": "",
+    "reference": "J. T. Harry, M. P. Ulmer, C. Adami (2026), arXiv:2612.25067."
+  },
+  {
+    "id": "2612.25143",
+    "title": "A new era in strong gravitational lensing -- The first cluster lens model from Roman imaging and spectroscopy",
+    "authors": [
+      "Lukas J. Furtak",
+      "Vasily Kokorev",
+      "Pierluigi Rinaldi",
+      "John Chisholm",
+      "Joseph F. V. Allingham",
+      "Adi Zitrin",
+      "Miriam Golubchik",
+      "Steven L. Finkelstein"
+    ],
+    "published": "2026-12-15",
+    "updated": "2026-12-15",
+    "category": "astro-ph.GA",
+    "categories": [
+      "astro-ph.GA",
+      "astro-ph.CO"
+    ],
+    "topic": "agn",
+    "tags": [
+      "agn",
+      "quasar"
+    ],
+    "score": 10,
+    "status": "Preprint / verify journal status",
+    "version": 1,
+    "review_status": "metadata_only",
+    "evidence_level": "arXiv abstract (unreviewed)",
+    "link": "https://arxiv.org/abs/2612.25143",
+    "abstract": "We present the first strong lensing (SL) mass model of a galaxy cluster constructed from Nancy Grace Roman Space Telescope (Roman) wide-field imaging and grism spectroscopy. The lens, ACT-CL J0330-5227 (ACTCL0330; $z_{\\mathrm{d}}=0.44$), lies behind the Roman commissioning target Abell 3128 ($z=0.06$). Where ground-based observations identified a single arc, the Roman imaging resolves 11 multiple images of three distinct background galaxies. The Roman grism spectroscopy independently measures the redshift of the previously known arc at $z=1.454\\pm0.004$. We show that the Roman data enable an end-to-end SL model that reproduces the image positions with an RMS of $Δ_{\\mathrm{RMS}}=0.19''$. We measure an Einstein radius of $θ_{\\mathrm{E}}=7.6''\\pm0.8''$ for a source at $z_{\\mathrm{s}}=2$ ($θ_{\\mathrm{E}}=12''\\pm1''$ at $z_{\\mathrm{s}}=10$) and a total mass of $M(<200 \\mathrm{kpc}) = (1.2\\pm0.2)\\times10^{14} M_\\odot$. Our results prove that Roman imaging and slitless spectroscopy are of sufficient quality to perform accurate SL mass modeling. We predict that the full Roman footprint planned for the next five years will cover $\\sim$370 massive galaxy clusters, meaning that Roman will potentially uncover a total of area of $\\sim$0.5 deg$^2$ magnified $μ>3$ for a source at $z_{\\mathrm{s}}=10$. These planned wide-area surveys with Roman therefore hold the potential to assemble an unparalleled sample of well-characterized SL systems, enabling systematic searches for intrinsically faint galaxies, quasars, multiply-imaged supernovae, and even individual stars out to the Cosmic Dawn.",
+    "lay_summary": "",
+    "scientific_summary": "",
+    "caveat": "",
+    "reference": "Lukas J. Furtak, Vasily Kokorev, Pierluigi Rinaldi et al. (2026), arXiv:2612.25143."
+  },
+  {
+    "id": "2612.24926",
+    "title": "SN2024kth, a fast-evolving suspected Type Ib/Ibn supernova",
+    "authors": [
+      "Zoë McGrath",
+      "Daniel A. Perley",
+      "Anna Y. Q. Ho",
+      "Anjasha Gangopadhyay",
+      "Jesper Sollerman",
+      "Aleksandra Bochenek",
+      "Tracy X. Chen",
+      "Michael W. Coughlin",
+      "Steven L. Groom",
+      "K-Ryan Hinds",
+      "Mansi Kasliwal",
+      "Hanindyo Kuncarayakti",
+      "Keiichi Maeda",
+      "Ashish A. Mahabal",
+      "Reed Riddle",
+      "Jacob L. Wise"
+    ],
+    "published": "2026-12-15",
+    "updated": "2026-12-15",
+    "category": "astro-ph.HE",
+    "categories": [
+      "astro-ph.HE"
+    ],
+    "topic": "agn",
+    "tags": [
+      "agn"
+    ],
+    "score": 6,
+    "status": "Preprint / verify journal status",
+    "version": 1,
+    "review_status": "metadata_only",
+    "evidence_level": "arXiv abstract (unreviewed)",
+    "link": "https://arxiv.org/abs/2612.24926",
+    "abstract": "We report on follow-up observations of SN2024kth, a fast-evolving transient identified in the Zwicky Transient Facility (ZTF) data stream. We find its redshift to be $z = 0.0672$, and its peak $g$-band absolute magnitude to be $M_g \\simeq -19.0$ mag. It rose to peak and faded to half maximum in $\\sim 6$ days, and was blue at peak ($g-r \\sim -0.3$ mag) but quickly became redder post-peak. Spectroscopic follow-up revealed a P-Cygni HeI$λ$5876 feature. We conclude that it is either a fast Type Ib or Type Ibn supernova. This event highlights the importance of rapid spectral follow-up to eliminate false positives which could contaminate LFBOT samples and affect rate calculations.",
+    "lay_summary": "",
+    "scientific_summary": "",
+    "caveat": "",
+    "reference": "Zoë McGrath, Daniel A. Perley, Anna Y. Q. Ho et al. (2026), arXiv:2612.24926."
+  },
+  {
+    "id": "2612.24892",
+    "title": "Stellar Rotation in Open Clusters: Exploring Rotational Properties in 20 Clusters with Different Ages and Metallicities",
+    "authors": [
+      "Ahmet Usta",
+      "Cenk Kayhan",
+      "Inci Akkaya-Oralhan"
+    ],
+    "published": "2026-12-15",
+    "updated": "2026-12-15",
+    "category": "astro-ph.SR",
+    "categories": [
+      "astro-ph.SR",
+      "astro-ph.GA"
+    ],
+    "topic": "agn",
+    "tags": [
+      "agn"
+    ],
+    "score": 6,
+    "status": "Preprint / verify journal status",
+    "version": 1,
+    "review_status": "metadata_only",
+    "evidence_level": "arXiv abstract (unreviewed)",
+    "link": "https://arxiv.org/abs/2612.24892",
+    "abstract": "Open clusters (OCs) provide powerful benchmarks for investigating stellar rotation and its dependence on both age and chemical composition. In this study, we present a systematic analysis of the rotational properties of 20 OCs spanning a wide range of ages (~4 Myr to 2.5 Gyr) and metallicities ($-0.47 \\le \\mathrm{[Fe/H]} \\le +0.14$ dex). This analysis combines spectroscopic projected rotational velocities ($v \\sin i$; Gold Group, 834 stars) with equatorial velocities ($V_{\\mathrm{eq}}$; Silver Group, 993 stars) derived from photometric rotation periods ($P_{\\mathrm{rot}}$). Cross-validation against four benchmark clusters having both diagnostics (Blanco 1, the Hyades, the Pleiades, and Praesepe) confirms that the photometric $V_{\\mathrm{eq}}$ scale is statistically consistent with spectroscopic $v \\sin i$ measurements once geometric $\\sin i$ projection ($\\langle \\sin i \\rangle = π/4$) and observational uncertainties are accounted for. Across the sample, stellar age is the dominant parameter governing rotational evolution: the broad velocity dispersion observed in young clusters (~5-20 Myr) progressively converges onto tight, mass-dependent slow-rotator sequences by intermediate and older ages (~0.1-2.5 Gyr). Using a fixed-color regression and Monte Carlo uncertainty analysis of F/G dwarfs ($0.75 \\le (G_{\\mathrm{BP}} - G_{\\mathrm{RP}})_0 \\le 1.05$ mag), we find no dependence of the observed stellar rotational properties on metallicity within the uncertainties. Thus, within the metallicity baseline and ~0.1 dex abundance uncertainties of the current cluster sample, age-dependent magnetic braking and structural transitions across the Kraft break dominate over any detectable secondary metallicity trend.",
+    "lay_summary": "",
+    "scientific_summary": "",
+    "caveat": "",
+    "reference": "Ahmet Usta, Cenk Kayhan, Inci Akkaya-Oralhan (2026), arXiv:2612.24892."
+  },
+  {
+    "id": "2612.24079",
+    "title": "Globular Clusters in the Times of the JWST. III. NIRISS data plus omega Centauri: new insights into stellar populations",
+    "authors": [
+      "V. Altomonte",
+      "A. P. Milone",
+      "P. Benotto",
+      "A. F. Marino",
+      "G. Cordoni",
+      "M. V. Legnardi",
+      "E. Dondoglio",
+      "F. Muratore",
+      "T. Ziliotto",
+      "Y. Cavecchi",
+      "F. D'Antona",
+      "L. N. Gorza",
+      "S. Jang",
+      "A. Mastrobuono-Battisti",
+      "J. Qi",
+      "A. Renzini",
+      "K. Shah",
+      "H. Stinshoff",
+      "D. Szecsi",
+      "C. Ventura",
+      "P. Ventura",
+      "B. Vulcani"
+    ],
+    "published": "2026-12-15",
+    "updated": "2026-12-15",
+    "category": "astro-ph.GA",
+    "categories": [
+      "astro-ph.GA",
+      "astro-ph.SR"
+    ],
+    "topic": "agn",
+    "tags": [
+      "agn"
+    ],
+    "score": 6,
+    "status": "Preprint / verify journal status",
+    "version": 1,
+    "review_status": "metadata_only",
+    "evidence_level": "arXiv abstract (unreviewed)",
+    "link": "https://arxiv.org/abs/2612.24079",
+    "abstract": "Globular clusters (GCs) are complex systems whose stellar populations trace their formation and evolution. Studying their properties across stellar masses sheds light on the physical processes shaping them. We present new observations of six Galactic GCs (NGC 288, NGC 1851, NGC 2808, NGC 6553, NGC 6656, and NGC 6723) obtained with the Near Infrared Imager and Slitless Spectrograph (NIRISS) aboard the James Webb Space Telescope (JWST) as part of the JWST GCs survey GO-8960, combined with archival NIRCam and NIRISS data for omega Centauri. Colour-magnitude diagrams reveal multiple-population (MP) signatures down to 0.1 solar masses. Alongside presenting this dataset, we highlight some scientific results. Incorporating Paper I NIRCam photometry, we investigate F115W-F200W colour sensitivity to chemical variations and quantify the MS broadening above and below the MS knee, tracing internal helium and oxygen spreads, respectively. Both broadenings correlate positively with present-day and initial cluster mass, corroborating that MP complexity increases with GC mass, while lower-MS broadening correlates with spectroscopic oxygen spreads as an effective photometric tracer. Substantial scatter among metal-rich bulge clusters suggests environmental effects, whereas Terzan 5's old populations follow classical GC mass-dependent trends, indicating similar MP formation mechanisms. In omega Centauri, we identify the Jao gap along the main sequence (MS) and find that central fast-moving stars belong to both helium-rich and helium-poor populations. Finally, in NGC 2808, all three second- population (2P) groups are more centrally concentrated than first-population (1P) stars. We provide the first radial distribution of the chemically intermediate, 'Syrphid-like' 2PA population, which shares the mildly anisotropic kinematics of 1P stars despite its central concentration.",
+    "lay_summary": "",
+    "scientific_summary": "",
+    "caveat": "",
+    "reference": "V. Altomonte, A. P. Milone, P. Benotto et al. (2026), arXiv:2612.24079."
+  },
+  {
     "id": "2612.22241",
     "title": "X-ray disc reverberation modelling of the timing and spectral properties of NGC 4151",
     "authors": [
