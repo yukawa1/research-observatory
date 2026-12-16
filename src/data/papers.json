@@ -1,5 +1,813 @@
 [
   {
+    "id": "2612.22241",
+    "title": "X-ray disc reverberation modelling of the timing and spectral properties of NGC 4151",
+    "authors": [
+      "M. Papoutsis",
+      "I. E. Papadakis",
+      "S. H. Ezhikode",
+      "E. Kammoun",
+      "C. Panagiotou",
+      "M. Dovciak"
+    ],
+    "published": "2026-12-14",
+    "updated": "2026-12-14",
+    "category": "astro-ph.HE",
+    "categories": [
+      "astro-ph.HE"
+    ],
+    "topic": "agn",
+    "tags": [
+      "active galactic",
+      "agn",
+      "broad line",
+      "reverberation"
+    ],
+    "score": 27,
+    "status": "Preprint / verify journal status",
+    "version": 1,
+    "review_status": "metadata_only",
+    "evidence_level": "arXiv abstract (unreviewed)",
+    "link": "https://arxiv.org/abs/2612.22241",
+    "abstract": "Multiwavelength monitoring campaigns of active galactic nuclei (AGN) have revealed correlated variability across the X-ray, UV, and optical bands. Physical modelling of this variability can place constraints on the geometry and energetics of the accretion flow and the X-ray corona. One physical framework for obtaining such constraints is X-ray disc reverberation, in which the variable coronal X-rays are reprocessed by the accretion disc, leading to variable UV/optical emission. NGC 4151 has been the target of well-monitored reverberation campaigns and is the brightest AGN in X-rays, making it a well-suited source for testing the model. We apply the X-ray disc reverberation framework to multiwavelength observations to investigate whether it can simultaneously reproduce the spectral and timing properties of the source, as probed by its mean spectral energy distribution (SED), UV/optical power spectral densities (PSDs), and interband time lags. We used multiwavelength data from the intensive 2016 Swift monitoring campaign to construct the mean X-ray/UV/optical SED and derive UV/optical PSDs. We first estimated the contributions of the host galaxy and emission lines to the Swift/UVOT broadband filters. We then modelled the average SED using KYNSED, a physical model for X-ray illuminated accretion discs in the lamp-post geometry. The best-fit parameter space obtained from the SED analysis was subsequently used to model the UV/optical PSDs. Finally, we tested whether the observed interband time lags are consistent with the model predictions of the parameter space that reproduces both the SED and PSDs. We find that X-ray illumination of a standard accretion disc can simultaneously explain the spectral and timing properties of NGC 4151. We also show that including the contribution from the broad line region to the observed lags improves the agreement between the model predictions and the data.",
+    "lay_summary": "",
+    "scientific_summary": "",
+    "caveat": "",
+    "reference": "M. Papoutsis, I. E. Papadakis, S. H. Ezhikode et al. (2026), arXiv:2612.22241."
+  },
+  {
+    "id": "2612.23282",
+    "title": "Skyfire: An Extreme Balmer-break Little Red Dot at $z = 3.72$ with Dense-gas Absorption and Near-infrared Dust Emission",
+    "authors": [
+      "Jingsong Guo",
+      "Kohei Inayoshi",
+      "Masafusa Onoue",
+      "Dale D. Kocevski",
+      "Seiji Fujimoto",
+      "Anthony J. Taylor",
+      "Steven L. Finkelstein",
+      "Allison Kirkpatrick",
+      "Bren E. Backhaus",
+      "Guillermo Barro",
+      "Kelcey Davis",
+      "Norman A. Grogin",
+      "Nimish P. Hathi",
+      "Jeyhan S. Kartaltepe"
+    ],
+    "published": "2026-12-14",
+    "updated": "2026-12-14",
+    "category": "astro-ph.GA",
+    "categories": [
+      "astro-ph.GA"
+    ],
+    "topic": "agn",
+    "tags": [
+      "active galactic",
+      "broad-line",
+      "balmer"
+    ],
+    "score": 24,
+    "status": "Preprint / verify journal status",
+    "version": 1,
+    "review_status": "metadata_only",
+    "evidence_level": "arXiv abstract (unreviewed)",
+    "link": "https://arxiv.org/abs/2612.23282",
+    "abstract": "We present a panchromatic JWST study of the Red Cliff, a little red dot (LRD) at $z_{\\mathrm{spec}} = 3.721$ in the CEERS field, using HST and JWST/NIRCam and MIRI photometry (rest-frame 0.1-4.5 $μ$m) and JWST/NIRSpec G235M and G395M spectroscopy (0.37-1.1 $μ$m). Its photometry shows a strong Balmer break characterized by $f_{ν,\\mathrm{F200W}}/f_{ν,\\mathrm{F150W}} = 5.09 \\pm 0.73$, and a rest-frame NIR excess detected by MIRI. We model the spectral energy distribution with a nearly flat UV component, a blackbody component at $T_{\\mathrm{opt}} \\simeq 4150$ K modified by the Balmer break, and warm dust emission at $T_{\\mathrm{NIR}} \\simeq 590$ K. The NIR component carries a subdominant portion (28%) of the observed luminosity integrated from rest-frame UV to NIR bands. Broad H$α$, H$β$, and Pa$γ$ emission lines yield consistent single-epoch virial estimates of the black hole mass, $M_{\\mathrm{BH}} \\simeq 10^{7.7 \\pm 0.3}\\,M_\\odot$. The strong Balmer break and enhanced Balmer decrements of broad H$α$/H$β$ constrain the column and volume densities of the broad-line region gas to $N_{\\mathrm{H}} \\simeq 10^{24}\\,\\mathrm{cm}^{-2}$ and $n_{\\mathrm{H}} \\simeq 10^{10}\\,\\mathrm{cm}^{-3}$. Its H$α$ line absorption with a modest width and redshifted absorption center further suggests the presence of dense absorbers kinematically decoupled from the nuclear region. The Red Cliff thus offers a unique view of an LRD with typical rest-frame UV-to-optical spectral features but an additional NIR excess, potentially representing a transitional stage toward obscured active galactic nuclei with warm dust emission on $\\sim 0.1$ pc scales.",
+    "lay_summary": "",
+    "scientific_summary": "",
+    "caveat": "",
+    "reference": "Jingsong Guo, Kohei Inayoshi, Masafusa Onoue et al. (2026), arXiv:2612.23282."
+  },
+  {
+    "id": "2612.21884",
+    "title": "Are \"Changing-look\" Active Galactic Nuclei Special in the Coevolution of Supermassive Black Holes and their Hosts? III. Statistics of a Large Sample",
+    "authors": [
+      "S. Jin",
+      "J. Wang",
+      "Zhu-Heng Yao",
+      "D. W. Xu",
+      "J. Y. Wei"
+    ],
+    "published": "2026-12-14",
+    "updated": "2026-12-14",
+    "category": "astro-ph.GA",
+    "categories": [
+      "astro-ph.GA"
+    ],
+    "topic": "agn",
+    "tags": [
+      "active galactic",
+      "agn",
+      "changing-look"
+    ],
+    "score": 18,
+    "status": "Preprint / verify journal status",
+    "version": 1,
+    "review_status": "metadata_only",
+    "evidence_level": "arXiv abstract (unreviewed)",
+    "link": "https://arxiv.org/abs/2612.21884",
+    "abstract": "The attractive ``changing-look'' (CL) phenomenon in active galactic nuclei (AGNs), characterized by spectral-type transitions within years to decades, is still poorly understood at present. It remains an open issue whether CL-AGNs are special in their host galaxies compared with non-CL-AGNs, mainly due to the limited sample size. To address this issue, we compiled a sample of 153 local CL-AGNs from the literature. For these objects, we used their turn-off spectra to measure starlight emission, after removing the underlying AGN's continuum by different methods. Based on this largest sample to date, and by reinforcing and confirming our previous results, subsequent spectral analysis reveals that the CL-AGNs tend to be associated with circumnuclear stellar populations with intermediate age, as suggested by a concentration of the widely used 4000Å break Lick index of $D_n(4000) = 1.4$--$1.8$. After examining several potential selection effects on the CL-AGNs, the associated special stellar populations imply an evolutionary role of CL-AGNs, in which CL-AGNs are likely in a key transitional phase where the central supermassive black holes shift from a gas-rich, steadily accreting ``feast'' mode to a gas-depleted, unstable ``famine'' mode.",
+    "lay_summary": "",
+    "scientific_summary": "",
+    "caveat": "",
+    "reference": "S. Jin, J. Wang, Zhu-Heng Yao et al. (2026), arXiv:2612.21884."
+  },
+  {
+    "id": "2612.21361",
+    "title": "Low Angular Momentum Envelope Accretion of Black Holes in Accretion Disks of Active Galactic Nuclei",
+    "authors": [
+      "Ken Chen",
+      "Zi-Gao Dai"
+    ],
+    "published": "2026-12-14",
+    "updated": "2026-12-14",
+    "category": "astro-ph.HE",
+    "categories": [
+      "astro-ph.HE"
+    ],
+    "topic": "agn",
+    "tags": [
+      "active galactic",
+      "agn",
+      "accretion disk"
+    ],
+    "score": 17,
+    "status": "Preprint / verify journal status",
+    "version": 1,
+    "review_status": "metadata_only",
+    "evidence_level": "arXiv abstract (unreviewed)",
+    "link": "https://arxiv.org/abs/2612.21361",
+    "abstract": "Active galactic nucleus (AGN) disks fuel embedded stellar-mass black holes (sBHs) at hyperEddington rates; yet the actual mass growth of these objects remains highly uncertain. In this paper,we investigate low-angular-momentum envelope accretion onto sBHs using the ZEro BeRnoulli Accretion (ZEBRA) formalism and develop a coevolution framework for the sBH and its envelope, revealing three distinct phases: a brief hyper-Eddington growth burst, a self-regulated plateau, and a later cyclic state. This evolutionary path substantially suppresses the time-averaged accretion rate. We further demonstrate that the accretion flow towards the sBH embedded in an AGN disk bifurcates into envelope and disk modes depending on the density and specific angular momentum of the captured ambient gas. Both modes typically yield modest sBH mass growth; yet in favorable environments, envelope accretion can drive sBHs to intermediate-mass black hole masses. Jets launched during the early hyper-Eddington phase may produce detectable transients, establishing the envelope as a key player in both the growth and observability of sBHs in AGN disks.",
+    "lay_summary": "",
+    "scientific_summary": "",
+    "caveat": "",
+    "reference": "Ken Chen, Zi-Gao Dai (2026), arXiv:2612.21361."
+  },
+  {
+    "id": "2612.23169",
+    "title": "Little Red Dots and Other Overmassive Black Holes from Primordial Black Hole Seeds: A Two-Stage Model for Structure Formation",
+    "authors": [
+      "Martin G. Haehnelt"
+    ],
+    "published": "2026-12-14",
+    "updated": "2026-12-14",
+    "category": "astro-ph.GA",
+    "categories": [
+      "astro-ph.GA",
+      "astro-ph.CO",
+      "hep-ph"
+    ],
+    "topic": "agn",
+    "tags": [
+      "active galactic",
+      "agn",
+      "broad-line"
+    ],
+    "score": 15,
+    "status": "Preprint / verify journal status",
+    "version": 1,
+    "review_status": "metadata_only",
+    "evidence_level": "arXiv abstract (unreviewed)",
+    "link": "https://arxiv.org/abs/2612.23169",
+    "abstract": "JWST has revealed a population of compact, red sources at $z \\sim 4$-$10$, the Little Red Dots (LRDs), many hosting broad-line active galactic nuclei with black holes overmassive relative to their stellar hosts. Other JWST broad-line AGN, including Little Blue Dots and GN-z11, host similarly overmassive black holes, while compact stellar systems of comparable baryonic mass show little evidence of an overmassive central black hole. We propose that this dichotomy arises from two-stage structure formation seeded by primordial black holes (PBHs). In Stage I, PBHs of $10^3$-$10^4\\,M_\\odot$ accrete dark matter linearly during matter domination, forming minihaloes in which gas can collapse onto the PBH at $z \\gtrsim 20$, hundreds of Myr before typical $Λ$CDM haloes of the same final baryon mass assemble. This head start, combined with the high seed mass, allows Eddington-limited growth, if sustained, to produce overmassive black holes by $z \\sim 6$-$10$. The disappearance of LRDs below $z \\sim 4$ would reflect the growth of their hosts in Stage II, which disrupts the compact accretion environment that sustains the LRD phase, while inhomogeneous reionization impedes the entry of late-joining seeds. The model offers a common origin for overmassive black holes, compact stellar systems and the most massive black holes of the first billion years.",
+    "lay_summary": "",
+    "scientific_summary": "",
+    "caveat": "",
+    "reference": "Martin G. Haehnelt (2026), arXiv:2612.23169."
+  },
+  {
+    "id": "2612.23225",
+    "title": "Late-time JWST Observations of the Shock Breakout Event EP260321a/SN 2026gzf: Detection of He~I Emission and a Low-Metallicity Star Forming Region",
+    "authors": [
+      "Huei Sears",
+      "Manisha Shrestha",
+      "Lindsey A. Kwok",
+      "Ryan Chornock",
+      "Or Graur",
+      "Saarah Hall",
+      "Saurabh W. Jha",
+      "Natalie LeBaron",
+      "Andrew Levan",
+      "Raffaella Margutti",
+      "Jillian Rastinejad",
+      "David J. Sand",
+      "Peter Scicluna",
+      "Nathan Smith",
+      "Moira Andrews",
+      "Hajar Aziz",
+      "Stan Barmentloo",
+      "Elinor L. Gates",
+      "Griffin Hosseinzadeh",
+      "Brian Hsu",
+      "Luca Izzo",
+      "Anders Jerkstrand",
+      "Theresa C. Marlin",
+      "Antonio Martin-Carrillo",
+      "Anjali Moore",
+      "Bernhard Müller",
+      "Jeniveve Pearson",
+      "Gaurav Pundir",
+      "Tamojeet Roychowdhury",
+      "Bhagya M. Subrayan",
+      "Christina C. Thöne",
+      "Sergiy S. Vasylyev",
+      "József Vinkó",
+      "Toe Oo Wai Yan"
+    ],
+    "published": "2026-12-14",
+    "updated": "2026-12-14",
+    "category": "astro-ph.HE",
+    "categories": [
+      "astro-ph.HE",
+      "astro-ph.SR"
+    ],
+    "topic": "agn",
+    "tags": [
+      "broad-line"
+    ],
+    "score": 10,
+    "status": "Preprint / verify journal status",
+    "version": 1,
+    "review_status": "metadata_only",
+    "evidence_level": "arXiv abstract (unreviewed)",
+    "link": "https://arxiv.org/abs/2612.23225",
+    "abstract": "We present optical (Lick and SOAR) and JWST/NIRSpec+MIRI spectroscopic observations of EP260321a/SN 2026gzf, a broad-lined Type Ic supernova (SN Ic-BL) associated with X-ray SN shock breakout (SBO) emission, at a phase of 58 d post-explosion. The MIRI observations are dominated by emission from a coincident star-forming region that shows continuum and emission lines similar to 30 Doradus. The star-forming region associated with SN~2026gzf, however, does not show PAH emission, which suggests a lower metallicity than 30 Dor. The NIRSpec observations show broad similarity to those at a similar phase of SN 2024abup, a normal SN Ic-BL with no detected high-energy counterpart. By contrast, we identify He I emission at 2.058 mu m and 4.295 mu m. Strong He I absorption was detected in SN 2008D, the only other SN Ib/c with an observed SBO, and weak He I absorption has been tentatively suggested in spectral modeling of other SNe Ic-BL. This could indicate common progenitor pathways for explosions that produce X-ray SBO through a dense circumstellar medium. We also tentatively identify the carbon monoxide (CO) fundamental ro-vibrational mode at ~ 4.6 mu m. This would be the second such discovery in a SN Ic-BL (after SN 2024abup) and could imply that this SN subclass produces dust. SN 2026gzf shows additional spectroscopic differences compared to SN 2024abup, including features at the locations of predicted rapid neutron capture process emission lines, but these features can also be explained with standard SN nucleosynthesis.",
+    "lay_summary": "",
+    "scientific_summary": "",
+    "caveat": "",
+    "reference": "Huei Sears, Manisha Shrestha, Lindsey A. Kwok et al. (2026), arXiv:2612.23225."
+  },
+  {
+    "id": "2612.22344",
+    "title": "Coupled Nucleon Transport and Normalization-Dependent Multimessenger Emission in Compact Seyfert Coronae",
+    "authors": [
+      "Peng-Fei Yin"
+    ],
+    "published": "2026-12-14",
+    "updated": "2026-12-14",
+    "category": "astro-ph.HE",
+    "categories": [
+      "astro-ph.HE"
+    ],
+    "topic": "agn",
+    "tags": [
+      "agn",
+      "seyfert"
+    ],
+    "score": 10,
+    "status": "Preprint / verify journal status",
+    "version": 1,
+    "review_status": "metadata_only",
+    "evidence_level": "arXiv abstract (unreviewed)",
+    "link": "https://arxiv.org/abs/2612.22344",
+    "abstract": "Photomeson interactions in compact coronae of Seyfert galaxies can efficiently convert accelerated protons into neutrons, which may escape before returning to the charged population. We investigate how neutron escape affects neutrino and cascade photon emission from NGC 1068 by comparing coupled nucleon transport with the continuous-energy-loss (CEL) approximation. In both calculations, we solve for the particle distributions and the electromagnetic cascade self-consistently. Separate controlled tests with a fixed photon field identify neutron escape as the main cause of charged nucleon depletion near the spectral peak in the fiducial model. At fixed seed injection, the full transport calculation yields 1.5-15 TeV neutrino and 0.1-100 MeV cascade photon energy fluxes of 0.11 and 0.09 times the CEL predictions, respectively. Matching the pressure of the charged nucleons to the CEL value requires an enhancement factor of 10.8 in the seed injection rate and brings the flux ratios to 1.2 and 0.9. Matching the charged pressure also generally improves agreement with CEL across the other coronal models and Seyfert galaxies considered, although the residual differences depend on the source and energy band. Our results therefore indicate that CEL can provide useful estimates of neutrino and cascade photon emission at matched charged pressure in the models considered. We also find that feedback from cascade photons may substantially modify both the proton and neutrino spectra when external soft photons are scarce at the relevant energies.",
+    "lay_summary": "",
+    "scientific_summary": "",
+    "caveat": "",
+    "reference": "Peng-Fei Yin (2026), arXiv:2612.22344."
+  },
+  {
+    "id": "2612.22183",
+    "title": "Constraining the radio spectral energy distribution of active and star-forming galaxies in the COSMOS field",
+    "authors": [
+      "Loukas Doukas",
+      "Eleni Vardoulaki",
+      "Timothy Shimwell",
+      "Shuowen Jin",
+      "Krešimir Tisanić",
+      "Mark T. Sargent",
+      "Leah K. Morabito",
+      "Frank Bertoldi",
+      "Rafael C. Arango Toro",
+      "Andreas L. Faisst",
+      "Alexis Finoguenov",
+      "Ghassem Gozaliasl",
+      "Anton M. Koekemoer",
+      "Katarzyna Małek",
+      "Ezequiel Treister",
+      "Wuji Wang"
+    ],
+    "published": "2026-12-14",
+    "updated": "2026-12-14",
+    "category": "astro-ph.GA",
+    "categories": [
+      "astro-ph.GA"
+    ],
+    "topic": "agn",
+    "tags": [
+      "active galactic",
+      "agn"
+    ],
+    "score": 10,
+    "status": "Preprint / verify journal status",
+    "version": 1,
+    "review_status": "metadata_only",
+    "evidence_level": "arXiv abstract (unreviewed)",
+    "link": "https://arxiv.org/abs/2612.22183",
+    "abstract": "We construct the average radio spectral energy distribution (RSED) for active galactic nuclei (AGN) and star-forming galaxies (SFGs) in the COSMOS field, using new LOFAR observations at 144 MHz (rms ~100 uJy/beam, resolution 15\" x 6\"), together with GMRT 325/610 MHz and VLA-COSMOS 1.4/3 GHz data. The AGN sample comprises radio-excess AGN (RxAGN, 0<=z<=4, 24<=log10(L_1.4GHz [W/Hz])<=26), while the SFG sample consists of highly star-forming galaxies (HSFGs, SFR>=100 Msun/yr, 0.3<=z<=4). We build a value-added 144 MHz source catalogue and normalise flux densities at fixed rest-frame frequencies (5.4 GHz for RxAGN, 5.7 GHz for HSFGs) via interpolation between the 1.4 and 3 GHz data. The normalised flux densities (S_nu ~ nu^-alpha) are fitted with a broken power-law (BPL) model, with break frequencies nu_b = 4.0(+0.5/-0.5) GHz and 3.6(+1.1/-0.6) GHz for RxAGN and HSFGs. We measure alpha1 = 0.24+/-0.15 and alpha2 = 1.14+/-0.22 for RxAGN, and alpha1 = 0.49+/-0.07 and alpha2 = 0.90+/-0.13 for HSFGs, below and above nu_b. The BPL model better describes the radio SEDs than a single power-law (SPL; alpha_SPL = 0.62+/-0.04 for HSFGs, 0.75+/-0.09 for RxAGN). For HSFGs, we investigate the infrared-radio correlation (IRRC) at rest-frame 1.4 GHz, deriving q_TIR(z) = q0(1+z)^-beta with q0 = 2.62+/-0.04 and beta = 0.24+/-0.03. These results highlight the importance of low-frequency radio data for disentangling synchrotron curvature from absorption effects and for distinguishing AGN-driven from SF-related radio emission. Future circular-beam corrections, 60 MHz data and facilities such as the SKA will further improve the accuracy of derived radio SEDs.",
+    "lay_summary": "",
+    "scientific_summary": "",
+    "caveat": "",
+    "reference": "Loukas Doukas, Eleni Vardoulaki, Timothy Shimwell et al. (2026), arXiv:2612.22183."
+  },
+  {
+    "id": "2612.22805",
+    "title": "Hydrogen-rich Superluminous Supernovae from Accretion-induced Collapse of White Dwarfs Powered by a Magnetar-Star Binary Engine",
+    "authors": [
+      "Jin-Ping Zhu",
+      "Ilya Mandel"
+    ],
+    "published": "2026-12-14",
+    "updated": "2026-12-14",
+    "category": "astro-ph.HE",
+    "categories": [
+      "astro-ph.HE",
+      "astro-ph.SR"
+    ],
+    "topic": "agn",
+    "tags": [
+      "agn",
+      "broad-line"
+    ],
+    "score": 9,
+    "status": "Preprint / verify journal status",
+    "version": 1,
+    "review_status": "metadata_only",
+    "evidence_level": "arXiv abstract (unreviewed)",
+    "link": "https://arxiv.org/abs/2612.22805",
+    "abstract": "White dwarfs that exceed the Chandrasekhar limit through mass accretion or merger may undergo accretion-induced collapse (AIC), potentially forming fast-spinning, highly-magnetized neutron stars, known as ``magnetars.'' In this Letter, we propose that the wind from a newborn magnetar formed via an AIC event in a binary with a main-sequence companion may completely evaporate its companion. Magnetar energy injection can subsequently accelerate and heat the evaporated stellar material, powering a hydrogen-rich superluminous supernova (SLSN II) characterized by broad, but not narrow, H$α$ emission features. The peak luminosities of these broad-lined SLSNe II span from $\\sim10^{43}\\,{\\rm{erg}}\\,{\\rm{s}}^{-1}$ for magnetars with initial spin periods of $P_{\\rm{i}}\\sim10\\,{\\rm{ms}}$ to $\\sim10^{45}\\,{\\rm{erg}}\\,{\\rm{s}}^{-1}$ for those with $P_{\\rm{i}}\\sim1\\,{\\rm{ms}}$, with peak times typically ranging from several days to several tens of days. These anticipated lightcurve properties are broadly consistent with those of observed broad-lined SLSNe II potentially powered by magnetars. The AIC ejecta, with lower masses and higher velocities than the evaporated stellar material, can be heated by both radioactive decay and the magnetar, producing transients with optical peak luminosities of $\\lesssim10^{43}\\,{\\rm{erg}}\\,{\\rm{s}}^{-1}$ and peak times $\\sim1\\,{\\rm{day}}$. These AIC transients may appear as early-time bumps preceding the main SLSNe II emission but are challenging to detect with survey projects. This ``magnetar-star binary engine'' provides a possible AIC-based origin for broad-lined SLSNe II, whose progenitors and energy sources are still under active debate. With an inferred rate density of $\\sim100\\,{\\rm{Gpc}}^{-3}\\,{\\rm{yr}}^{-1}$, AIC events with main-sequence companions could explain broad-lined SLSNe II rate density if $\\sim14-60\\%$ produce magnetars.",
+    "lay_summary": "",
+    "scientific_summary": "",
+    "caveat": "",
+    "reference": "Jin-Ping Zhu, Ilya Mandel (2026), arXiv:2612.22805."
+  },
+  {
+    "id": "2612.22595",
+    "title": "Spin Signatures in Polarized Black Hole Images from Horizon- and Disk-Threading Magnetic Fields",
+    "authors": [
+      "Kayla Carmical",
+      "Andrew Chael"
+    ],
+    "published": "2026-12-14",
+    "updated": "2026-12-14",
+    "category": "astro-ph.HE",
+    "categories": [
+      "astro-ph.HE"
+    ],
+    "topic": "agn",
+    "tags": [
+      "agn",
+      "accretion disk"
+    ],
+    "score": 9,
+    "status": "Preprint / verify journal status",
+    "version": 1,
+    "review_status": "metadata_only",
+    "evidence_level": "arXiv abstract (unreviewed)",
+    "link": "https://arxiv.org/abs/2612.22595",
+    "abstract": "Synchrotron images from general relativistic magnetohydrodynamic (GRMHD) simulations of low-luminosity accretion flows show clear trends in their total intensity and polarized image features with black hole spin $a_*$, but most semi-analytic models used to interpret these trends adopt either uniform or monopolar magnetic fields. We implement a general parameterized magnetic field and thermal synchrotron emission in the ray-tracing code kgeo that interpolates between field lines anchored in the horizon and in the inner accretion disk. Our field model is described by two parameters: an index $p$ that interpolates between monopolar ($p=0$) and paraboloidal ($p=1$) poloidal field lines, and an index $n_I$ that sets the radial falloff of the current that generates the toroidal field. We normalize the current by the Znajek condition at the horizon and enforce continuity into the disk, so spin sets the toroidal field even on disk-threading field lines. We produce polarized 230 GHz images of M87$^*$ across a range of $p$, $n_I$, and $a_*$ while holding the plasma velocity, temperature, and density power-law index fixed. Increasing $p$ shifts the emission outward and increases the ring diameter, while increasing $n_I$ suppresses field winding at large radii, slowing the evolution of the polarimetric phase $\\angleβ_2$ toward zero with spin. $\\angleβ_2$ shifts by $\\approx180^\\circ$ from $a_*\\approx0$ to $a_*\\approx1$ in the horizon-threading monopolar model ($p=0$, $n_I=0$), but only shifts by $\\approx30^\\circ$ in the disk-threading model with Keplerian-motivated current ($p=1$, $n_I=1/2$). Accurate spin inferences from Event Horizon Telescope (EHT) measurements of $\\angleβ_2$ and other horizon-scale image observables require exploring a broad range of magnetic field configurations in models fit to the observed data.",
+    "lay_summary": "",
+    "scientific_summary": "",
+    "caveat": "",
+    "reference": "Kayla Carmical, Andrew Chael (2026), arXiv:2612.22595."
+  },
+  {
+    "id": "2612.23124",
+    "title": "Little Red Dots in the Mid-Infrared: Diversity and Clues to Their Physical Origins",
+    "authors": [
+      "Zhiyuan Ji",
+      "Mauro Giavalisco",
+      "Fabrizio Gentile",
+      "George H. Rieke",
+      "Christina C. Williams",
+      "Stacey Alberts",
+      "Yang Sun",
+      "Emanuele Daddi",
+      "David Elbaz",
+      "Kelcey Davis",
+      "Jianwei Lyu",
+      "Marcia Rieke"
+    ],
+    "published": "2026-12-14",
+    "updated": "2026-12-14",
+    "category": "astro-ph.GA",
+    "categories": [
+      "astro-ph.GA"
+    ],
+    "topic": "agn",
+    "tags": [
+      "balmer"
+    ],
+    "score": 8,
+    "status": "Preprint / verify journal status",
+    "version": 1,
+    "review_status": "metadata_only",
+    "evidence_level": "arXiv abstract (unreviewed)",
+    "link": "https://arxiv.org/abs/2612.23124",
+    "abstract": "We present a systematic study of the rest-frame near- and mid-infrared (MIR) emission of individual Little Red Dots (LRDs), assembling all publicly available JWST/MIRI imaging covering 87 spectroscopically confirmed LRDs from A. de Graaff et al. 2026 across seven extragalactic fields. The median spectral energy distribution (SED) in $νFν$ declines slightly from rest-frame 1 $μ$m to 1.5 $μ$m and remains approximately flat to $\\sim4$ $μ$m, but substantial variations are observed across the sample. LRDs with larger EW([OIII]), bluer UV continua, weaker Balmer breaks, and lower $L_{5100}$ exhibit stronger MIR emission relative to optical light, with little dependence on EW(H$α$). Partial-correlation analyses identify EW([OIII]) as the strongest independent correlate of the MIR-to-optical ratio. Subtraction of the continua estimated using four different prescriptions, including a model-independent one, reveals an additional emission component rising from $\\sim1.5$ $μ$m toward $\\sim5$ $μ$m that also correlates with EW([OIII]). Its spectral shape is consistent with both $\\sim1000$ K thermal dust emission and free-free emission from a dense envelope at $\\sim6000$-$8000$ K, whereas a star-formation-dominated origin is disfavored by ALMA constraints and comparisons with [OIII]-matched non-LRD galaxies. Decomposition of H$α$ for a subsample with NIRSpec grating spectroscopy reveals that [OIII] closely follows the narrow rather than the broad H$α$ component, with the narrow-line luminosities following the same scaling relation as non-LRD galaxies. The MIR excess and [OIII] emission likely arise on markedly different physical scales. Their strong correlation may reflect a connection between the material surrounding the LRD central engine and the physical conditions on its host scales.",
+    "lay_summary": "",
+    "scientific_summary": "",
+    "caveat": "",
+    "reference": "Zhiyuan Ji, Mauro Giavalisco, Fabrizio Gentile et al. (2026), arXiv:2612.23124."
+  },
+  {
+    "id": "2612.22560",
+    "title": "Optical IFU spectroscopy of the galaxy NGC 5408: Another case study for the nebular He\\,{\\sc ii}$λ$4686 problem",
+    "authors": [
+      "Andrés Gúrpide",
+      "Roberto Soria",
+      "Daniel Schaerer",
+      "Olivier Godet",
+      "Noel Castro-Segura"
+    ],
+    "published": "2026-12-14",
+    "updated": "2026-12-14",
+    "category": "astro-ph.GA",
+    "categories": [
+      "astro-ph.GA",
+      "astro-ph.HE"
+    ],
+    "topic": "agn",
+    "tags": [
+      "agn"
+    ],
+    "score": 6,
+    "status": "Preprint / verify journal status",
+    "version": 1,
+    "review_status": "metadata_only",
+    "evidence_level": "arXiv abstract (unreviewed)",
+    "link": "https://arxiv.org/abs/2612.22560",
+    "abstract": "(Abridged) The presence of high-excitation nebular lines such as He {\\sc ii}$λ$4686 or [Ne\\,{\\sc v}] $λ$3426 in the spectra of metal-poor, star-forming galaxies (SFGs) indicates high-energy sources still play an important role in their ionization budget. Shocks, Wolf-Rayet (WR) stars or populations of Ultraluminous X-ray sources (ULXs) and/or X-ray binaries have all been proposed as this missing high-energy source, but no consensus has yet been reached. The nearby, metal-poor ($\\sim20$\\%$Z_\\odot$), blue compact dwarf galaxy NGC 5408 hosts one of the most well-studied ULXs while undergoing vigorous star formation, providing an ideal testbed to examine the so-called nebular He {\\sc ii} problem. We present MUSE IFU observations of NGC 5408 in order to investigate the main sources of ionization responsible for its He {\\sc ii}$λ$4686 emission. Through spatially-resolved diagnostics, we disentangle and quantify the various contributions to the nebular He {\\sc ii}$λ$4686 due to a variety of high-energy sources. The bulk of the nebular He {\\sc ii}$λ$4686 ($\\sim$40\\%) is spatially coincident with WR stars. The ULX itself powers an HeIII region extending $\\sim$30 pc, but contributing only $\\sim$2\\% to the total nebular He {\\sc ii}$λ$4686. We also identify two supernova remnants, but their contribution to the total He\\,{\\sc ii}$λ$4686 is $\\lesssim3$\\%; their shock velocities are lower than the limits necessary to produce substantial He {\\sc ii}$λ$4686. We also discover an intriguing faint X-ray source (X--2), which, partially aided by WR stars, contributes a remarkable $\\sim$25--27\\% to the total He {\\sc ii}$λ$4686 emission, even more than the bona fide ULX. We also find that in NGC 5408, the X-rays are not correlated with the He {\\sc ii}$λ$4686 nebular emission.",
+    "lay_summary": "",
+    "scientific_summary": "",
+    "caveat": "",
+    "reference": "Andrés Gúrpide, Roberto Soria, Daniel Schaerer et al. (2026), arXiv:2612.22560."
+  },
+  {
+    "id": "2612.22222",
+    "title": "Testing the Limits of a Magnetic Dipole: Cross-Wavelength Predictions for a Rapidly Rotating Massive White Dwarf",
+    "authors": [
+      "Tao Xiang",
+      "Tianwen Wei"
+    ],
+    "published": "2026-12-14",
+    "updated": "2026-12-14",
+    "category": "astro-ph.SR",
+    "categories": [
+      "astro-ph.SR",
+      "astro-ph.HE"
+    ],
+    "topic": "agn",
+    "tags": [
+      "agn"
+    ],
+    "score": 6,
+    "status": "Preprint / verify journal status",
+    "version": 1,
+    "review_status": "metadata_only",
+    "evidence_level": "arXiv abstract (unreviewed)",
+    "link": "https://arxiv.org/abs/2612.22222",
+    "abstract": "A physical model that fits one spectral region does not necessarily predict another. In $\\sim 10^2$ MG white dwarfs, field strength, viewing geometry, and radiative transfer are tightly coupled, making cross-wavelength tests especially diagnostic. We identify such a testbed in GALEX J052449.7-302020, a rapidly rotating massive white dwarf with a 13.2-minute period recovered across twelve years of multi-survey photometry. Phase-resolved archival VLT/X-shooter spectroscopy confirms Zeeman-shifted hydrogen lines varying coherently on this period in both visible and ultraviolet-blue arms, supporting a single-star rotation interpretation. Fitting oblique dipoles solely to one visible feature and freezing all parameters, we evaluate exploratory predictions on three ultraviolet-blue lines excluded from fitting, although the blue spectra guided window and model selection. The preferred dipole partially reproduces the strongest blue line, yet fails on the other two amplitudes and on an observed single-night $+0.057\\pm0.020$-cycle ($2.9σ$) inter-arm phase lag. Under explicit mirror-symmetry assumptions, this failure is physically informative--disfavoring symmetric field-and-atmosphere configurations and pointing toward missing physics such as non-axisymmetric fields, atmospheric inhomogeneity, or unmodeled radiative transfer. Conducted within the human-directed JouleBeat closed-loop workflow, this study extends automated discovery into formulating, freezing, and stress-testing physical models.",
+    "lay_summary": "",
+    "scientific_summary": "",
+    "caveat": "",
+    "reference": "Tao Xiang, Tianwen Wei (2026), arXiv:2612.22222."
+  },
+  {
+    "id": "2612.22021",
+    "title": "Gamma-ray period stability and pulsar timing array limits on supermassive binary black hole candidates in blazars",
+    "authors": [
+      "Alberto Domínguez",
+      "Adithiya Dinesh",
+      "Juan García-Bellido"
+    ],
+    "published": "2026-12-14",
+    "updated": "2026-12-14",
+    "category": "astro-ph.HE",
+    "categories": [
+      "astro-ph.HE",
+      "astro-ph.GA",
+      "gr-qc"
+    ],
+    "topic": "agn",
+    "tags": [
+      "agn"
+    ],
+    "score": 6,
+    "status": "Preprint / verify journal status",
+    "version": 1,
+    "review_status": "metadata_only",
+    "evidence_level": "arXiv abstract (unreviewed)",
+    "link": "https://arxiv.org/abs/2612.22021",
+    "abstract": "Supermassive binary black holes (SMBBHs) are the leading candidate sources of the nanohertz gravitational-wave (GW) background reported by pulsar timing arrays (PTAs), but no individual continuous-wave (CW) source has been identified. A morphological analysis of 18.1 yr of Fermi-LAT blazar light curves has separated year-scale quasi-periodic oscillations with stable and evolving periods. We convert the period stability into limits on putative binaries, compare them with the NANOGrav 15 yr limits at each sky position and frequency, and test whether the measured drifts can be GW-driven. Assuming that the gamma-ray period is the orbital period of a circular, GW-driven binary, we map the fractional drift rate onto a maximum CW strain, independent of the chirp mass at leading order. We apply this relation to nine blazars: eight with stable periods, six of which have periods long enough that the 18.1 yr light curves contain fewer than three cycles, and Mkn 501 as a special case. We also test six blazars with evolving periods. For four distant sources, all with fewer than three observed cycles, the gamma-ray bound is tighter than the PTA limit (strain ratios 0.24-0.68); for the other five, including Mkn 501, the PTA limit is. No target is testable at its catalog black hole mass. Mkn 501 comes closest, but the scatter of the $M_{\\rm BH}$-$σ_*$ relation spreads its strain ratio over 0.094-1.1. The PTA non-detection excludes GW-driven decay at the measured rate in PKS 0537-441 and B2 1215+30. The GW background excludes no individual source. If their gamma-ray periods are orbital, which the data do not establish, these blazars are candidates for targeted CW searches with sky position and frequency fixed electromagnetically. For stable periods the gamma-ray data already compete with public PTA limits; for evolving periods, PTA data discriminate between orbital decay and other drivers.",
+    "lay_summary": "",
+    "scientific_summary": "",
+    "caveat": "",
+    "reference": "Alberto Domínguez, Adithiya Dinesh, Juan García-Bellido (2026), arXiv:2612.22021."
+  },
+  {
+    "id": "2612.21868",
+    "title": "The inner gas-disc dispersal timescale in Orion",
+    "authors": [
+      "G. Beccari",
+      "H. M. J. Boffin",
+      "C. F. Manara",
+      "L. Piscarreta",
+      "T. Jerabkova"
+    ],
+    "published": "2026-12-14",
+    "updated": "2026-12-14",
+    "category": "astro-ph.SR",
+    "categories": [
+      "astro-ph.SR",
+      "astro-ph.EP",
+      "astro-ph.GA"
+    ],
+    "topic": "agn",
+    "tags": [
+      "agn"
+    ],
+    "score": 6,
+    "status": "Preprint / verify journal status",
+    "version": 1,
+    "review_status": "metadata_only",
+    "evidence_level": "arXiv abstract (unreviewed)",
+    "link": "https://arxiv.org/abs/2612.21868",
+    "abstract": "The rate at which pre-main-sequence (PMS) stars stop accreting gas from their protoplanetary discs sets the timescale available for giant-planet formation. Most of the studies published so far of this timescale rely on heterogeneous compilations of clusters observed with different instruments, disc diagnostics, and age scales, and have recently been questioned as being biased by distance-dependent selection effects. We measured the gas-disc dispersal timescale homogeneously across a single star-forming complex, Orion~A and B, using the H$α$ photometry from VST/OmegaCAM as accretion diagnostic, while membership was assigned by applying the OPTICS clustering algorithm to the Gaia DR3 astrometric parameters. We isolated 25 kinematically coherent sub-populations, hosting more than 6000 members, and we identified 692 bona fide accretors from their H$α$ excess. The decline of the accretor fraction with the sub-population age is consistent with an exponential decline with $τ_{\\rm acc}=2.10^{+0.13}_{-0.14}$~Myr, in full agreement with the previous spectroscopic benchmark, here established homogeneously within a single complex and on one age scale. The timescale is a factor of $\\sim2$ shorter than the one measured for the inner dust disc, as expected if accretion ceases before the dust is cleared, and it cannot be ascribed to a distance-dependent selection bias affecting heterogeneous compilations. Towards the centre of the Orion Nebula Cluster, where we complemented our data with HST/WFPC2 photometry, the radial decline of the accretor fraction is fully accounted for by the local median age of the population, leaving no residual signature of the environment on the survival of the inner discs.",
+    "lay_summary": "",
+    "scientific_summary": "",
+    "caveat": "",
+    "reference": "G. Beccari, H. M. J. Boffin, C. F. Manara et al. (2026), arXiv:2612.21868."
+  },
+  {
+    "id": "2612.20790",
+    "title": "Long-term Multiwavelength Variability of the Luminous Radio-quiet Quasar PG 1416-129",
+    "authors": [
+      "Cheng Gao",
+      "Alexei V. Filippenko",
+      "Su Yao",
+      "WeiKang Zheng",
+      "Thomas G. Brink",
+      "Liangjun Chen",
+      "Dawei Xu",
+      "Jing Wang"
+    ],
+    "published": "2026-12-13",
+    "updated": "2026-12-13",
+    "category": "astro-ph.HE",
+    "categories": [
+      "astro-ph.HE",
+      "astro-ph.GA"
+    ],
+    "topic": "agn",
+    "tags": [
+      "active galactic",
+      "agn",
+      "quasar",
+      "broad-line",
+      "changing-look"
+    ],
+    "score": 30,
+    "status": "Preprint / verify journal status",
+    "version": 1,
+    "review_status": "metadata_only",
+    "evidence_level": "arXiv abstract (unreviewed)",
+    "link": "https://arxiv.org/abs/2612.20790",
+    "abstract": "The origin of the compact broad-line region (BLR) of active galactic nuclei (AGNs) is still an open question. To address the issue, we investigate the long-term variability of the radio-quiet quasar PG~1416$-$129 using archival multiwavelength data together with our new spectroscopic and photometric monitoring observations from 2020 to 2025. Our spectral analysis enables us to reinforce the existence of an inner optically thin BLR with full width at half-maximum intensity $\\mathrm{(FWHM) \\approx 10^4\\ \\mathrm{km\\ s^{-1}}}$, along with an outer optically thick classical BLR ($\\mathrm{FWHM\\approx 10^3\\ \\mathrm{km\\ s^{-1}}}$) that is sensitive to the continuum from the ultraviolet to the X-rays over the past $\\sim$ 30 yr. PG~1416$-$129 is found to be distinct from the identified changing-look AGNs in the $Γ-{\\rm log}(L_{\\mathrm{X}}/L_{\\mathrm{Edd}})$ diagram, owing to its quite hard X-ray spectra in the high state. Explaining the hard X-ray spectra by additional disk reflection proposed by previous studies implies that the classical BLR in this system is generated in a zone partially photonionized by the hard X-ray photons emitted from the reflection.",
+    "lay_summary": "",
+    "scientific_summary": "",
+    "caveat": "",
+    "reference": "Cheng Gao, Alexei V. Filippenko, Su Yao et al. (2026), arXiv:2612.20790."
+  },
+  {
+    "id": "2612.20660",
+    "title": "Frequency-resolved Lags in Continuum Reverberation Mapping of the Dwarf Seyfert galaxy NGC 4395",
+    "authors": [
+      "Samuzal Barua",
+      "Hengxiao Guo",
+      "Federico Vincentelli",
+      "Edward M. Cackett",
+      "Mouyuan Sun",
+      "Minfeng Gu",
+      "Wenwen Zuo",
+      "Jingbo Sun",
+      "Shu Wang",
+      "Jie Chen"
+    ],
+    "published": "2026-12-13",
+    "updated": "2026-12-13",
+    "category": "astro-ph.HE",
+    "categories": [
+      "astro-ph.HE"
+    ],
+    "topic": "agn",
+    "tags": [
+      "seyfert",
+      "broad-line",
+      "reverberation"
+    ],
+    "score": 19,
+    "status": "Preprint / verify journal status",
+    "version": 1,
+    "review_status": "metadata_only",
+    "evidence_level": "arXiv abstract (unreviewed)",
+    "link": "https://arxiv.org/abs/2612.20660",
+    "abstract": "Recent work has focused on X-ray to UV/Optical reverberation mapping of supermassive black holes (SMBHs) and measured the delay between these emission bands as a function of temporal frequency. The traditional cross-correlation method has been used to recover a single lag---the lag centroid. The Fourier-based method, however, has the ability to improve on the cross-correlation method by computing frequency-resolved lags, thereby separating the lags from different sized regions, for instance, reprocessing from a disk or continuum from the broad-line region (BLR). We report frequency-resolved lags for the intermediate-mass black hole (IMBH) candidate NGC\\,4395 using a maximum-likelihood approach. The observed lags follow a decreasing trend with increasing frequency, which cannot be described by the disk reprocessing model alone and requires an additional component at low frequencies. The cross-correlation lags previously reported are recovered in the lag-frequency spectra at frequencies below \\(0.1~\\mathrm{day^{-1}}\\) in the \\textit{Swift} UVW2, \\textit{U}, \\textit{B} and \\textit{V} bands. Furthermore, from simultaneous photometric monitoring, we find lags at frequencies below \\(50~\\mathrm{day^{-1}}\\) from HiPERCAM on the GTC in the \\(u_s, g_s, r_s, i_s, z_s\\) bands, and at frequencies below \\(7.32~\\mathrm{day^{-1}}\\) from the MuSCAT3 \\(griz\\) bands. The longer lags at low frequencies can be attributed to an additional reprocessor consistent with the BLR.",
+    "lay_summary": "",
+    "scientific_summary": "",
+    "caveat": "",
+    "reference": "Samuzal Barua, Hengxiao Guo, Federico Vincentelli et al. (2026), arXiv:2612.20660."
+  },
+  {
+    "id": "2612.21071",
+    "title": "Probing very-light axion-like particles using the X-ray transparency of galaxy clusters with $NewAthena$/X-IFU",
+    "authors": [
+      "Júlia M. Sisk-Reynés",
+      "Henry Hiscocks",
+      "Paola Domínguez-Fernández",
+      "John ZuHone",
+      "Thong T. Q. Nguyen",
+      "Ralf M. Konietzka",
+      "Christopher S. Reynolds",
+      "Toby Wallage",
+      "Alessandro Pecca",
+      "Florian Pacaud"
+    ],
+    "published": "2026-12-13",
+    "updated": "2026-12-13",
+    "category": "astro-ph.HE",
+    "categories": [
+      "astro-ph.HE",
+      "astro-ph.CO",
+      "hep-ph"
+    ],
+    "topic": "agn",
+    "tags": [
+      "active galactic",
+      "agn"
+    ],
+    "score": 10,
+    "status": "Preprint / verify journal status",
+    "version": 1,
+    "review_status": "metadata_only",
+    "evidence_level": "arXiv abstract (unreviewed)",
+    "link": "https://arxiv.org/abs/2612.21071",
+    "abstract": "Axion-like particles (ALPs) are hypothetical pseudoscalar particles with potentially important implications for fundamental physics and dark matter (DM). Photon-ALP interactions can induce spectral modulations as X-rays propagate through the magnetized intracluster medium (ICM). The absence of such distortions in deep $Chandra$/Grating observations of bright cluster-hosted active galactic nuclei (AGN) has set the current tightest constraints on the photon-ALP coupling $g_\\mathrm{aγ}$ for very-light ALPs (masses $m_\\mathrm{a}<{10}^{-12} \\ \\mathrm{eV}$). With its improved collecting area and spectral resolution, $NewAthena$ is positioned to extend searches for ALPs beyond current capabilities. We investigate the sensitivity of $NewAthena$/X-IFU to photon-ALP interactions using a simulated $200 \\ \\mathrm{ks}$ observation of NGC 1275, the central AGN of the Perseus cluster. We consider four prescriptions for the ICM magnetic field: two literature cell-based models and two novel prescriptions based on a magnetohydrodynamic (MHD) simulation of an idealized cluster merger (at both pre-merger and post-merger stages). From nondetections of ALP-induced spectral distortions, we find that all photon-ALP strengths $g_\\mathrm{aγ} > (2.0 - 2.5)\\times10^{-13} \\ {\\mathrm{GeV}}^{-1}$ for the cell-based models and $g_\\mathrm{aγ} > 4.0\\times 10^{-13} \\ {\\mathrm{GeV}}^{-1}$ for the MHD models will be excluded for masses $m_\\mathrm{a} \\leq 10^{-12} \\ \\mathrm{eV}$ at the 99.7% level, exceeding the current best bounds from $Chandra$/Grating observations. The MHD models suggest that ALPs are sensitive to non-Gaussianities in the ICM magnetic field. We also motivate future searches for very-light ALPs with several cluster-hosted AGN, with possible implications for ALP DM.",
+    "lay_summary": "",
+    "scientific_summary": "",
+    "caveat": "",
+    "reference": "Júlia M. Sisk-Reynés, Henry Hiscocks, Paola Domínguez-Fernández et al. (2026), arXiv:2612.21071."
+  },
+  {
+    "id": "2612.20959",
+    "title": "An Accreting 36 Minute White Dwarf--Hot Subdwarf Binary Discovered in a Periodicity Search of 1.64 Billion Gaia Photometric Time Series",
+    "authors": [
+      "Kevin B. Burdge",
+      "Aaron Householder"
+    ],
+    "published": "2026-12-13",
+    "updated": "2026-12-13",
+    "category": "astro-ph.SR",
+    "categories": [
+      "astro-ph.SR",
+      "astro-ph.HE"
+    ],
+    "topic": "agn",
+    "tags": [
+      "accretion disk"
+    ],
+    "score": 7,
+    "status": "Preprint / verify journal status",
+    "version": 1,
+    "review_status": "metadata_only",
+    "evidence_level": "arXiv abstract (unreviewed)",
+    "link": "https://arxiv.org/abs/2612.20959",
+    "abstract": "The release of Gaia DR4 epoch photometry enables a systematic search for ultracompact binaries across both hemispheres. We performed a GPU-accelerated Lomb-Scargle search of the $G$-band photometry of 1.64 billion sources, systematically probing periods down to 2 minutes. One of the most prominent new signals among sub-hour sources with pronounced unequal alternate minima, a signature of binarity, is Gaia J1310-5319, a white dwarf accreting from a hot subdwarf (sdO) donor in a 36.4 minute orbit. Magellan/MIKE spectroscopy reveals a helium-enriched donor with $T_{\\rm eff}\\approx50,000$ K and $K_1=449\\pm11$ km/s, and the Gaia light curve requires an accretion disk that eclipses the donor. The system resembles ZTF J2130+4420, but hosts a hotter donor, likely a helium-burning star. Joint modeling of the spectrum and light curve, tied to the Roche geometry, yields $M_{\\rm WD}=0.68\\pm0.04\\,M_\\odot$ and $M_{\\rm sdO}=0.46^{+0.05}_{-0.04}\\,M_\\odot$. Nearly 12 years of Gaia, ATLAS, and TESS photometry reveal that the orbit is decaying at $\\dot{P}=(-3.07\\pm0.35)\\times10^{-12}$ s/s, consistent with gravitational radiation alone. The search recovered 18 known ultracompact binaries, including 10 of 11 ZTF and ATLAS discoveries of this morphology, and no other new source of this kind is as conspicuous as Gaia J1310-5319. This suggests that synoptic surveys have revealed most eclipsing accreting white dwarf-hot subdwarf binaries brighter than $G\\approx18$, whose strongly unequal minima mark a disk eclipse of the luminous donor and make them easy to identify among the many sinusoidal signals.",
+    "lay_summary": "",
+    "scientific_summary": "",
+    "caveat": "",
+    "reference": "Kevin B. Burdge, Aaron Householder (2026), arXiv:2612.20959."
+  },
+  {
+    "id": "2612.20217",
+    "title": "The fraction of AGN at $z \\geq 5$: constraints from the DAWN JWST Archive",
+    "authors": [
+      "N. Laporte",
+      "P. Montaigne",
+      "F. E. Bauer",
+      "C. Simmonds",
+      "L. Tresse",
+      "R. Pelló",
+      "P. Tuan-Anh",
+      "V. Bezbarua",
+      "C. Carvajal-Bohorquez",
+      "L. Ciesla"
+    ],
+    "published": "2026-12-12",
+    "updated": "2026-12-12",
+    "category": "astro-ph.GA",
+    "categories": [
+      "astro-ph.GA",
+      "astro-ph.CO"
+    ],
+    "topic": "agn",
+    "tags": [
+      "active galactic",
+      "agn",
+      "balmer"
+    ],
+    "score": 21,
+    "status": "Preprint / verify journal status",
+    "version": 1,
+    "review_status": "metadata_only",
+    "evidence_level": "arXiv abstract (unreviewed)",
+    "link": "https://arxiv.org/abs/2612.20217",
+    "abstract": "(Abridged) The incidence of active galactic nuclei (AGN) in the first billion years remains uncertain. Individual spectra often lack the sensitivity to distinguish weak accretion signatures from stellar emission. We use rest-frame optical emission-line diagnostics to constrain the fraction of AGN in galaxies at $z\\geq5$ observed with JWST/NIRSpec. We select PRISM and G395M spectra from the DAWN JWST Archive v4.5, requiring $21\\leq m_{\\mathrm{F444W}}<27$ and diagnostic-line coverage. Explicitly AGN-targeted sources are excluded. We construct inverse-variance-weighted sub-stacks of $K=30$ spectra, measure their emission lines and apply a Balmer-decrement attenuation correction. Mixtures of star-forming galaxy and AGN models relate the AGN-like sub-stack fraction to the AGN number fraction. The PRISM sample contains 677 spectra at $5.0\\leq z<6.7$; the G395M samples contain 199 spectra at $5.5\\leq z<6.75$ and 167 at $6.75\\leq z<9.3$. The attenuation-corrected higher-redshift analysis uses 159 spectra with common H$γ$ coverage. AGN-like sub-stack fractions are approximately 21%, 35% and 20%, respectively. PRISM and lower-redshift G395M calibrations give AGN fractions of $3.1^{+1.2}_{-0.9}$% and $5.7^{+2.7}_{-2.2}$%, where the intervals describe dispersion among mock catalogues at fixed observed statistics. The higher-redshift result is compatible with zero AGN under the adopted metallicity distribution. A one-sided 5% predictive-tail criterion gives conditional upper bounds of approximately 5%, 11% and 13% for the three samples. These measurements favour low AGN number fractions within the adopted population models. The constraints apply to the selected spectroscopic samples; relating them to the ionising photon budget additionally requires the AGN luminosity distribution and escape fraction.",
+    "lay_summary": "",
+    "scientific_summary": "",
+    "caveat": "",
+    "reference": "N. Laporte, P. Montaigne, F. E. Bauer et al. (2026), arXiv:2612.20217."
+  },
+  {
+    "id": "2612.20235",
+    "title": "Numerous Energetic-Particle Injections into the Solar Wind",
+    "authors": [
+      "Bin Chen",
+      "Surajit Mondal",
+      "Meiqi Wang",
+      "Peijin Zhang",
+      "Dale E. Gary",
+      "Anastasia Kuske",
+      "Cooper Downs",
+      "Sijie Yu",
+      "Christina Cohen",
+      "Gelu Nita",
+      "Gregg Hallinan",
+      "Marin Anderson",
+      "Judd D. Bowman",
+      "Ruby Byrne",
+      "Morgan Catha",
+      "Xingyao Chen",
+      "Sherry Chhabra",
+      "Larry D'Addario",
+      "Ivey Davis",
+      "Jayce Dowell",
+      "Katherine Elder",
+      "Charlie Harnach",
+      "Greg Hellbourg",
+      "Jack Hickish",
+      "Rick Hobbs",
+      "David Hodge",
+      "Mark Hodges",
+      "Yuping Huang",
+      "Andrea Isella",
+      "Daniel C. Jacobs",
+      "Ghislain Kemby",
+      "John T. Klinefelter",
+      "Matthew Kolopanis",
+      "Nikita Kosogorov",
+      "James Lamb",
+      "Casey Law",
+      "Nivedita Mahesh",
+      "Brian O'Donnell",
+      "Kathryn Plant",
+      "Corey Posner",
+      "Travis Powell",
+      "Vinand Prayag",
+      "Andres Rizo",
+      "Andrew Romero-Wolf",
+      "Jun Shi",
+      "Greg Taylor",
+      "Jordan Trim",
+      "Mike Virgin",
+      "Akshatha Vydula",
+      "Sandy Weinreb",
+      "David Woody"
+    ],
+    "published": "2026-12-12",
+    "updated": "2026-12-12",
+    "category": "astro-ph.SR",
+    "categories": [
+      "astro-ph.SR",
+      "astro-ph.HE"
+    ],
+    "topic": "agn",
+    "tags": [
+      "agn"
+    ],
+    "score": 6,
+    "status": "Preprint / verify journal status",
+    "version": 1,
+    "review_status": "metadata_only",
+    "evidence_level": "arXiv abstract (unreviewed)",
+    "link": "https://arxiv.org/abs/2612.20235",
+    "abstract": "How the solar wind is heated to over a million degrees and accelerated to supersonic speeds remains an unresolved problem. One promising mechanism invokes numerous small-scale energy release events driven by interchange reconnection between open and closed magnetic field lines in the solar corona, yet direct evidence for their ubiquity and particle-acceleration nature has remained elusive. Here, using sensitive radio imaging spectroscopy, we detect thousands of faint type III radio bursts, occurring at rates of approximately 500 per hour during otherwise quiescent periods. These bursts trace outward-propagating energetic-electron beams whose source regions lie near modeled open-closed magnetic boundaries. Parker Solar Probe observations reveal energetic particles and enhanced electron plasma-wave activity in the near-Sun solar wind while the spacecraft is magnetically connected to one of the burst-producing regions. Together, these observations support a scenario in which frequent, small-scale particle-acceleration events associated with interchange reconnection provide a pervasive channel for energetic-particle injection into the solar wind.",
+    "lay_summary": "",
+    "scientific_summary": "",
+    "caveat": "",
+    "reference": "Bin Chen, Surajit Mondal, Meiqi Wang et al. (2026), arXiv:2612.20235."
+  },
+  {
     "id": "2612.18884",
     "title": "The QUBRICS Collection of the most luminous quasars at $2.5<z\\leq5$",
     "authors": [
