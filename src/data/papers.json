@@ -1,5 +1,455 @@
 [
   {
+    "id": "2612.30354",
+    "title": "CLEAR Survey: Spatially Resolved Balmer Decrements at redshifts $0.6<z<1.6$",
+    "authors": [
+      "Yang Cheng",
+      "Ivelina G. Momcheva",
+      "Jasleen Matharu",
+      "Raymond C. Simons",
+      "Yingjie Cheng",
+      "Casey Papovich"
+    ],
+    "published": "2026-12-18",
+    "updated": "2026-12-18",
+    "category": "astro-ph.GA",
+    "categories": [
+      "astro-ph.GA"
+    ],
+    "topic": "agn",
+    "tags": [
+      "agn",
+      "balmer"
+    ],
+    "score": 12,
+    "status": "Preprint / verify journal status",
+    "version": 1,
+    "review_status": "metadata_only",
+    "evidence_level": "arXiv abstract (unreviewed)",
+    "link": "https://arxiv.org/abs/2612.30354",
+    "abstract": "We present a study of the spatial distribution of dust attenuation by tracing the resolved Balmer decrement H$α$/H$β$ in individual star-forming galaxies using deep HST WFC3/IR slitless spectroscopy from the CLEAR Survey. Our sample includes 250 galaxies spanning the redshift range $0.6 < z < 1.6$ with stellar masses $\\log(M/M_\\odot) = 8.2 - 11.4$. We derive radial mean dust attenuation profiles and investigate their dependence on stellar mass and radius. We find that dust attenuation is centrally concentrated at all stellar masses. The magnitude of dust attenuation increases with increasing stellar mass $M_\\star$. The mean central dust attenuation rises from $0.70 \\pm 0.77$ mag in the lowest-mass galaxies to $1.57 \\pm 1.29$ mag in the highest-mass systems. The scatter in dust attenuation also depends on mass and radius. The scatter is largest in the highest-mass bin, particularly in galaxy centers, suggesting more heterogeneous dust geometries in massive systems. Using the dust-corrected H$α$ profiles, we derive resolved star formation rate surface density profiles and parameterize them with exponential fits. The dust-corrected profiles remain centrally peaked across the full stellar mass range, with increasing central normalization toward higher masses but no clear dependence of profile slope on stellar mass. These results indicate that, despite substantial central dust obscuration, star formation remains active in galaxy centers over the probed mass and redshift range.",
+    "lay_summary": "",
+    "scientific_summary": "",
+    "caveat": "",
+    "reference": "Yang Cheng, Ivelina G. Momcheva, Jasleen Matharu et al. (2026), arXiv:2612.30354."
+  },
+  {
+    "id": "2612.31160",
+    "title": "Tidal disruption events as probes of supermassive black-hole binarity: the case of AT2018fyk",
+    "authors": [
+      "Wei Chen",
+      "Chris Done",
+      "Erlin Qiao",
+      "Zikun Lin"
+    ],
+    "published": "2026-12-18",
+    "updated": "2026-12-18",
+    "category": "astro-ph.HE",
+    "categories": [
+      "astro-ph.HE"
+    ],
+    "topic": "agn",
+    "tags": [
+      "active galactic",
+      "agn"
+    ],
+    "score": 10,
+    "status": "Preprint / verify journal status",
+    "version": 1,
+    "review_status": "metadata_only",
+    "evidence_level": "arXiv abstract (unreviewed)",
+    "link": "https://arxiv.org/abs/2612.31160",
+    "abstract": "Tidal disruption events (TDEs) can probe the quiescent black hole population in galactic nuclei. Some of these should be black hole binaries deriving from recent galaxy mergers, and a potential observational diagnostic is a mismatch between the black-hole mass inferred from a disc-dominated X-ray spectrum and that expected from the host galaxy. We demonstrate explicitly that such a mismatch occurs in the TDE AT2018fyk. This follows a fairly standard TDE spectral evolution, going from soft (disc-dominated) to harder (corona-dominated) states, but crucially there are XMM-Newton data of one of the soft spectra which shows a very clean disc shape, with a clear break to a much weaker $Γ\\sim2$ tail. This spectrum cannot be fit with the smooth disc-coronal geometry often assumed for TDE. However, this spectral shape is common in accreting stellar-mass black holes, where it provides the most robust constraints on the inner-disc scale. We fit this TDE XMM spectrum with the phenomenological disc-corona models commonly used for the stellar mass black holes and show that these give a black-hole mass of order $10^5M_\\odot$, about 2.5 dex below the host-galaxy $M_{\\rm BH}$--$σ_*$ estimate of $10^{7.7\\pm0.4}M_\\odot$. We explicitly show that at the mass of $10^5M_\\odot$, this TDE spectrum corresponds almost exactly to representative disc-dominated spectra from two accreting stellar mass black holes. We also fit this spectrum with the phenomenological disc plus warm corona plus hot corona models often used for the accreting supermassive black holes in Active Galactic Nuclei (AGN). These can broadly fit at the much larger mass expected from the host galaxy, but the resulting spectra do not resemble those seen from similar mass and mass accretion rate AGN. This supports a scenario in which the TDE in AT2018fyk occurred around the lower-mass member of an unresolved massive black-hole binary.",
+    "lay_summary": "",
+    "scientific_summary": "",
+    "caveat": "",
+    "reference": "Wei Chen, Chris Done, Erlin Qiao et al. (2026), arXiv:2612.31160."
+  },
+  {
+    "id": "2612.30794",
+    "title": "Connecting the dots: evolution of radio emission from little to local red dots",
+    "authors": [
+      "Krisztina Perger",
+      "Judit Fogasy",
+      "Sándor Frey",
+      "Krisztina É. Gabányi"
+    ],
+    "published": "2026-12-18",
+    "updated": "2026-12-18",
+    "category": "astro-ph.GA",
+    "categories": [
+      "astro-ph.GA"
+    ],
+    "topic": "agn",
+    "tags": [
+      "active galactic",
+      "agn"
+    ],
+    "score": 10,
+    "status": "Preprint / verify journal status",
+    "version": 1,
+    "review_status": "metadata_only",
+    "evidence_level": "arXiv abstract (unreviewed)",
+    "link": "https://arxiv.org/abs/2612.30794",
+    "abstract": "Context. Little red dots (LRDs) discovered by the James Webb Space Telescope (JWST) are active galactic nuclei-like objects only found to be present in the early Universe. They exhibit peculiar characteristics, including a V-shaped spectral energy distribution and the total lack of radio emission. A quest for finding LRD-analogue objects in the more local Universe is on the rise. Aims. To test the compatibility of the recently proposed analogue candidates, the local red dots (LoRDs) with the JWST LRDs, we investigate the radio properties of this large sample of lower-redshift objects, and discuss the implications of the differences between the two groups. Methods. After collecting the radio counterparts of LoRDs from various radio sky surveys between $76$~MHz and $3$~GHz, we analysed the radio continuum spectra of sources with multiple radio associations. Based on the spectra, the expected levels of flux densities were determined for redshifts corresponding to those of LRDs. Results. The radio spectra of LoRDs are generally flat, in agreement with being dominated by active galactic nucleus cores. The LoRD population, if placed at cosmological distances comparable to those of the JWST LRDs, would exhibit observed flux densities in the orders of magnitude of $10-100\\,μ$Jy. Conclusions. The expected levels of radio emission at higher redshifts indicate that the detection of LoRDs would be possible both in noise-reduced stacked images and sensitive targeted observations of individual sources, in contrast to the radio non-detection of LRDs down to sub-$μ$Jy levels. This finding suggests two possible scenarios: either the local and high-redshift red sources represent intrinsically different classes of astrophysical objects, or they share a common physical nature, but the radio emission of the LRD population has undergone substantial evolution over a timescale of $3-10$~Gyr.",
+    "lay_summary": "",
+    "scientific_summary": "",
+    "caveat": "",
+    "reference": "Krisztina Perger, Judit Fogasy, Sándor Frey et al. (2026), arXiv:2612.30794."
+  },
+  {
+    "id": "2612.30099",
+    "title": "The transition from supernova- to AGN-feedback dominated phase in CROCODILE simulation",
+    "authors": [
+      "Daisuke Nishihama",
+      "Yuri Oku",
+      "Daisuke Toyouchi",
+      "Kentaro Nagamine",
+      "Yuto Kuwayama"
+    ],
+    "published": "2026-12-18",
+    "updated": "2026-12-18",
+    "category": "astro-ph.GA",
+    "categories": [
+      "astro-ph.GA"
+    ],
+    "topic": "agn",
+    "tags": [
+      "active galactic",
+      "agn"
+    ],
+    "score": 10,
+    "status": "Preprint / verify journal status",
+    "version": 1,
+    "review_status": "metadata_only",
+    "evidence_level": "arXiv abstract (unreviewed)",
+    "link": "https://arxiv.org/abs/2612.30099",
+    "abstract": "Reproducing observed supermassive black hole (BH) masses is essential for assessing active galactic nucleus (AGN) feedback in cosmological simulations, as they set the feedback energy budget. We calibrate the BH accretion model in the cosmological simulation CROCODILE and study when and how AGN feedback overtakes supernova (SN) feedback over cosmic history. Following the progenitors of 1751 halos with present-day masses of $M_{\\rm 200c}=10^{11.5}$--$10^{14}M_\\odot$, we find BHs remain near the seed mass until the halo reaches a critical mass of $M_{\\rm 200c}\\simeq10^{11.8}M_\\odot$ and then grow rapidly. As more halos exceed this mass, AGN feedback begins to suppress the cosmic star formation rate density at $z \\lesssim 2.2$ and the stellar content of halos above $M_{\\rm 200c}\\simeq10^{11.7}M_\\odot$, relative to a run without BHs. The median AGN-to-SN energy injection ratio exceeds unity when halos reach a nearly universal mass of $M_{\\rm 200c}\\simeq10^{12.2}$--$10^{12.3}M_\\odot$. This transition from SN- to AGN-dominated energy injection occurs earlier in more massive halos: $z \\simeq 1.2$ and $2.1$ for present-day masses of $10^{12.5}$--$10^{13}M_\\odot$ and $10^{13}$--$10^{14}M_\\odot$, respectively. For present-day masses of $10^{12}$--$10^{12.5}M_\\odot$, the ratio instead saturates at $\\simeq 0.25$, yet their star formation rates are suppressed to about one-third of those without BHs. Galaxies do not enter the green valley until their cumulative BH energy exceeds $\\simeq7$ times the binding energy of the halo gas, consistent with a previously proposed empirical criterion. These results show that AGN feedback takes over from SN feedback as the main regulator of galaxy formation in halos above $\\sim10^{12}M_\\odot$, where rapid BH growth, AGN-dominated energy injection, and the energy needed to enter the green valley are reached in this order.",
+    "lay_summary": "",
+    "scientific_summary": "",
+    "caveat": "",
+    "reference": "Daisuke Nishihama, Yuri Oku, Daisuke Toyouchi et al. (2026), arXiv:2612.30099."
+  },
+  {
+    "id": "2612.30220",
+    "title": "Prominent Flares from the Slowest Rotating X-ray Pulsar AX J1910.7$+$0917 Detected by XRISM/Xtend",
+    "authors": [
+      "Marina Yoshimoto",
+      "Tomokage Yoneyama",
+      "Toshihiro Takagi",
+      "Megumi Shidatsu",
+      "Hironori Matsumoto",
+      "Teruaki Enoto",
+      "Mutsumi Sugizaki"
+    ],
+    "published": "2026-12-18",
+    "updated": "2026-12-18",
+    "category": "astro-ph.HE",
+    "categories": [
+      "astro-ph.HE"
+    ],
+    "topic": "agn",
+    "tags": [
+      "agn"
+    ],
+    "score": 8,
+    "status": "Preprint / verify journal status",
+    "version": 1,
+    "review_status": "metadata_only",
+    "evidence_level": "arXiv abstract (unreviewed)",
+    "link": "https://arxiv.org/abs/2612.30220",
+    "abstract": "We present spectral and timing analyses of an X-ray outburst from the high-mass X-ray binary AX J1910.7$+$0917, detected during a continuous two-week observation from April to May 2024 with Xtend onboard XRISM. AX J1910.7$+$0917 is known as the slowest X-ray pulsar, with a pulsation period of $(\\sim3.62\\pm0.01)\\times 10^{4}\\,{\\rm s}$ ($\\sim10$ hours), and has been reported to exhibit large luminosity variations exceeding two orders of magnitude from past observations. The obtained outburst light curve revealed that the X-ray activity continued for $\\gtrsim 9.5$ days, including several prominent flares, each lasting $\\sim0.7$ days. The luminosity reached up to $1\\times10^{36}\\,{\\rm erg}\\,{\\rm s}^{-1}$ at the flare peak, which is more than two orders of magnitude higher than that before the outburst. The coherent pulsation was detected with a period of $(3.66\\pm0.01)\\times 10^{4}\\,{\\rm s}$, using data minimizing flaring activity, suggesting that the pulsar has spun down since the previously reported value. The X-ray spectrum was well reproduced by an absorbed power-law model with an Fe K emission line. These variability and spectral characteristics are consistent with those of typical wind-fed supergiant X-ray binaries, and the extremely slow pulsar rotation can be explained by a quasi-spherical settling accretion scenario.",
+    "lay_summary": "",
+    "scientific_summary": "",
+    "caveat": "",
+    "reference": "Marina Yoshimoto, Tomokage Yoneyama, Toshihiro Takagi et al. (2026), arXiv:2612.30220."
+  },
+  {
+    "id": "2612.29942",
+    "title": "How LISA can guide telescopes before massive black holes merge",
+    "authors": [
+      "Argyro Sasli",
+      "Michael W. Coughlin",
+      "Nikolaos Karnesis",
+      "Michael L. Katz",
+      "K. E. Saavik Ford",
+      "Barry McKernan",
+      "Vuk Mandic",
+      "Nikolaos Stergioulas"
+    ],
+    "published": "2026-12-18",
+    "updated": "2026-12-18",
+    "category": "astro-ph.HE",
+    "categories": [
+      "astro-ph.HE",
+      "astro-ph.GA",
+      "astro-ph.IM",
+      "gr-qc"
+    ],
+    "topic": "agn",
+    "tags": [
+      "agn",
+      "quasar"
+    ],
+    "score": 8,
+    "status": "Preprint / verify journal status",
+    "version": 1,
+    "review_status": "metadata_only",
+    "evidence_level": "arXiv abstract (unreviewed)",
+    "link": "https://arxiv.org/abs/2612.29942",
+    "abstract": "The brightest electromagnetic counterparts of massive black-hole mergers may be among the hardest to locate before coalescence. Here we investigate how the Laser Interferometer Space Antenna (LISA) can guide complementary observations with the Argus Optical Array, the Vera C.\\ Rubin Observatory, and NewAthena. Argus provides pre-alert photometry across the northern sky, Rubin rapidly covers southern and equatorial localizations, and NewAthena enables targeted X-ray observations when sufficient time remains before merger. We extend our machine-learning-based \\heron{} pipeline to six gravitational-wave harmonics and analyse four simulated binaries in the presence of Galactic foregrounds. Six hours before the merger of a $3\\times10^6\\,\\Msun$ binary at $z=0.5$, including higher harmonics corrects a localization bias exceeding $20^\\circ$, reduces the $90\\%$ sky area from $316$ to $32\\,\\mathrm{deg}^2$, and reduces the number of Rubin pointings from 29 to four, one of which contains the host. The analysis takes only minutes on a single GPU. Using $10^6$ simulated quasar light curves and accounting for finite exposure times and weak gravitational lensing, we find that higher harmonics increase the expected number of candidates passing both pre-merger chirp and post-merger fading tests by a factor of $1.5$--$2.5$ over a four-year LISA mission.",
+    "lay_summary": "",
+    "scientific_summary": "",
+    "caveat": "",
+    "reference": "Argyro Sasli, Michael W. Coughlin, Nikolaos Karnesis et al. (2026), arXiv:2612.29942."
+  },
+  {
+    "id": "2612.31044",
+    "title": "The R-Matrix Method: Future Applications for Laboratory and Astrophysical Plasma Sources",
+    "authors": [
+      "Anil K. Pradhan",
+      "Sultana N. Nahar",
+      "Man Mohan",
+      "Alok Kumar Singh Jha",
+      "Zher Samak",
+      "Rahla Naghma",
+      "Narendra Singh",
+      "Arun Goyal",
+      "Falta Yadav",
+      "Narendra Kumar",
+      "Mayank Dimri",
+      "Dishu Dawra",
+      "Divya Chari",
+      "Alain Ward",
+      "Raiden Sipes",
+      "Vidit Bhandari",
+      "Mingyi Xu"
+    ],
+    "published": "2026-12-18",
+    "updated": "2026-12-18",
+    "category": "astro-ph.SR",
+    "categories": [
+      "astro-ph.SR",
+      "astro-ph.GA",
+      "astro-ph.IM",
+      "physics.atom-ph",
+      "physics.plasm-ph"
+    ],
+    "topic": "agn",
+    "tags": [
+      "active galactic"
+    ],
+    "score": 6,
+    "status": "Preprint / verify journal status",
+    "version": 1,
+    "review_status": "metadata_only",
+    "evidence_level": "arXiv abstract (unreviewed)",
+    "link": "https://arxiv.org/abs/2612.31044",
+    "abstract": "R-matrix method has long been employed as a powerful and versatile approach to treat a variety of atomic processes. Its main application has been in spectral analysis and modeling of astrophysical and laboratory sources. We describe up-to-date developments and R-matrix calculations for radiative and collisional processes in complex atomic systems and plasma effects for numerical simulations under wide-ranging physical conditions in astronomical objects such as stellar atmospheres in non-local thermodynamic equilibrium (NLTE); the interstellar medium; black hole environments and active galactic nuclei; and in high-energy-density (HED) environments such as high-intensity lasers, plasma fusion devices and stellar interiors. In particular, results are presented for atomic cross-sections for photoionization, electron impact excitation and electron--ion recombination, as well as for plasma effects in HED sources. Focusing on autoionizing resonances that characterize R-matrix cross-sections, we find that their energy distribution is attenuated by varying temperature and density due to Doppler, collisional and Stark effects. As such, atomic cross-sections become not only functions of energy, but also dependent on temperature and density of the plasma source. Large-scale projects such as updates to the Opacity Project and the Iron Project, applications to nanotechnology, and potential use of machine learning and AI algorithms are also discussed.",
+    "lay_summary": "",
+    "scientific_summary": "",
+    "caveat": "",
+    "reference": "Anil K. Pradhan, Sultana N. Nahar, Man Mohan et al. (2026), arXiv:2612.31044."
+  },
+  {
+    "id": "2612.31041",
+    "title": "ASPIRE z>6.5 Quasar Host Galaxy Sample: Diverse Host Galaxies, the Black Hole-Host Relation, and Multiwavelength Multiscale Analysis",
+    "authors": [
+      "Jinyi Yang",
+      "Feige Wang",
+      "Jaclyn B. Champagne",
+      "Xiaohui Fan",
+      "Joseph F. Hennawi",
+      "Haowen Zhang",
+      "Minghao Yue",
+      "Roberto Decarli",
+      "Emanuele Paolo Farina",
+      "Fengwu Sun",
+      "Anna-Christina Eilers",
+      "Masafusa Onoue",
+      "Jianwei Lyu",
+      "Weizhe Liu",
+      "Yichen Liu",
+      "Eduardo Bañados",
+      "Aaron J. Barth",
+      "Sarah E. I. Bosman",
+      "Zheng Cai",
+      "Hyunseop Choi",
+      "Thomas Connor",
+      "Tiago Costa",
+      "Olivier Gilbert",
+      "Anniek J. Gloudemans",
+      "Xiangyu Jin",
+      "Hyunsung D. Jun",
+      "Alessandro Lupi",
+      "Madeline Marshall",
+      "Chiara Mazzucchelli",
+      "Maria Pudoka",
+      "Wei Leong Tee",
+      "Benny Trakhtenbrot",
+      "Fabian Walter",
+      "Da-Ming Yang",
+      "Yongda Zhu",
+      "Ming-Yang Zhuang"
+    ],
+    "published": "2026-12-18",
+    "updated": "2026-12-18",
+    "category": "astro-ph.GA",
+    "categories": [
+      "astro-ph.GA"
+    ],
+    "topic": "agn",
+    "tags": [
+      "quasar"
+    ],
+    "score": 6,
+    "status": "Preprint / verify journal status",
+    "version": 1,
+    "review_status": "metadata_only",
+    "evidence_level": "arXiv abstract (unreviewed)",
+    "link": "https://arxiv.org/abs/2612.31041",
+    "abstract": "Whether the mass relation between black holes (BHs) and host galaxies holds in the early Universe and evolves over time is a long-debated question. We present JWST NIRCam imaging observations of a flux-limited sample including 25 luminous quasars and their hosts at z>6.5, constructed based on the ASPIRE program. In the ASPIRE sample, fifteen (60%) host galaxies are detected, with seven having spectroscopically confirmed close companions. We investigate the host galaxy properties together with the host galaxies of other high-redshift quasars. The majority of these quasar hosts have similar sizes, and UV-luminous quasars have low host-to-total ratios. The stellar emission of ASPIRE hosts is on average more compact than their [CII] emission. The stellar masses estimated based on JWST imaging, ranging from $\\log(M_{*}/M_{\\odot})=9.96$ to 11.26, are consistent with ALMA constraints based on [CII] emission, while systems with identified close companions show larger discrepancies. With H$β$-based BH masses, ASPIRE quasars form the largest high-redshift sample for studying the BH--host relation. The results, for both host-detected and undetected quasars, suggest a correlation between BH masses and host galaxy stellar masses in this sample, although we still cannot determine the intrinsic relation and scatter. After accounting for selection effects and measurement uncertainties, ASPIRE quasars lie $\\sim$ 0.4 dex above the prediction of a model assuming mild evolution from the local relation. In addition, the stellar masses of ASPIRE hosts are generally consistent with the constraints based on their average dark matter halo mass.",
+    "lay_summary": "",
+    "scientific_summary": "",
+    "caveat": "",
+    "reference": "Jinyi Yang, Feige Wang, Jaclyn B. Champagne et al. (2026), arXiv:2612.31041."
+  },
+  {
+    "id": "2612.31021",
+    "title": "Rotation Agreement of the Nested Jet and Wind with the Th 28 Disk Revealed by VLT/ERIS",
+    "authors": [
+      "A. Armeni",
+      "A. Caratti o Garatti",
+      "F. Bacciotti",
+      "D. Coffey",
+      "J. M. Alcalá",
+      "S. A. Federman",
+      "A. Frasca",
+      "T. Giannini",
+      "M. G. Guarcello",
+      "B. Nisini",
+      "L. Podio",
+      "C. Zanni",
+      "G. Agapito",
+      "A. Agudo Berbel",
+      "M. Bonaglia",
+      "Y. Cao",
+      "G. Cresci",
+      "R. I. Davies",
+      "M. Deysenroth",
+      "F. Eisenhauer",
+      "H. Feuchtgruber",
+      "N. M. Förster Schreiber",
+      "R. Genzel",
+      "S. Gillessen",
+      "M. Hartl",
+      "K. Kravchenko",
+      "D. Lutz",
+      "T. Ott",
+      "S. Rabien",
+      "C. Rau",
+      "T. Shimizu",
+      "E. Sturm",
+      "L. J. Tacconi"
+    ],
+    "published": "2026-12-18",
+    "updated": "2026-12-18",
+    "category": "astro-ph.SR",
+    "categories": [
+      "astro-ph.SR",
+      "astro-ph.GA",
+      "astro-ph.HE"
+    ],
+    "topic": "agn",
+    "tags": [
+      "agn"
+    ],
+    "score": 6,
+    "status": "Preprint / verify journal status",
+    "version": 1,
+    "review_status": "metadata_only",
+    "evidence_level": "arXiv abstract (unreviewed)",
+    "link": "https://arxiv.org/abs/2612.31021",
+    "abstract": "Understanding how young stellar outflows remove angular momentum requires resolving their rotation close to the launching region. Th 28 is a test case because optical measurements suggested a sense of jet rotation opposite to that of the disk, while later observations revealed precession in the inner jet, which can mimic jet rotation. We present adaptive-optics-assisted integral-field spectroscopy of Th 28 in the $H$ and $K$ bands obtained with the Enhanced Resolution Imager and Spectrograph (ERIS) at the Very Large Telescope (VLT) at an angular resolution of $\\sim 0.05^{\\prime\\prime}$ ($\\sim 8$ au) and a resolving power of $R \\simeq 10{,}000$. The data spatially and spectrally resolve the collimated [Fe II] 1.644 $μ$m jet and the broader H$_2$ 1--0 S(1) 2.122 $μ$m flow within $0.8^{\\prime\\prime}$ from the jet base. Position--velocity cuts transverse to the jet axis reveal systematic velocity gradients across both components. Close to the outflow base, the atomic and molecular components show Doppler gradients in the same direction. The implied rotation sense agrees with that of the disk, and is opposite to the previously reported optical jet gradient. Under the cold magnetocentrifugal interpretation, the jet launching radii span $r_0 \\simeq 0.03$--$0.14$ au and extend beyond the estimated corotation radius, $R_{\\rm co} \\simeq 0.040$ au, while the H$_2$ solutions are predominantly launched from farther out. This favors an extended MHD disk wind over a narrow X-wind and supports a picture in which Th 28 hosts a rotating, radially stratified outflow.",
+    "lay_summary": "",
+    "scientific_summary": "",
+    "caveat": "",
+    "reference": "A. Armeni, A. Caratti o Garatti, F. Bacciotti et al. (2026), arXiv:2612.31021."
+  },
+  {
+    "id": "2612.30236",
+    "title": "Long-term Soft X-ray Timing Analysis of Bright Sources in the Large Magellanic Cloud",
+    "authors": [
+      "Haonan Yang",
+      "Wenda Zhang",
+      "Chichuan Jin",
+      "Chandreyee Maitra",
+      "Frank Haberl",
+      "Andrzej Udalski",
+      "Chen Zhang",
+      "Zhixing Ling",
+      "Yuan Liu",
+      "Haiwu Pan",
+      "He-Yang Liu",
+      "Huaqing Cheng",
+      "Weimin Yuan"
+    ],
+    "published": "2026-12-18",
+    "updated": "2026-12-18",
+    "category": "astro-ph.HE",
+    "categories": [
+      "astro-ph.HE"
+    ],
+    "topic": "agn",
+    "tags": [
+      "accretion disk"
+    ],
+    "score": 6,
+    "status": "Preprint / verify journal status",
+    "version": 1,
+    "review_status": "metadata_only",
+    "evidence_level": "arXiv abstract (unreviewed)",
+    "link": "https://arxiv.org/abs/2612.30236",
+    "abstract": "We present long-term soft X-ray monitoring of LMC X-1, LMC X-2, LMC X-3, and LMC X-4 using 0.5-4.0 keV observations from the Lobster Eye Imager for Astronomy (LEIA) and the Einstein Probe Wide-field X-ray Telescope (EP/WXT) through 2025 December 31. We combine these data with MAXI, Swift/BAT, archival RXTE/ASM, and optical monitoring. LMC X-1 is dominated by the accretion disk while its soft X-ray flux varies with only a weak temperature-flux correlation. Its timing behaviour evolves from a transient broad candidate modulation spanning approximately 72-120 d with its strongest power at $\\sim$89 d to a detectable 3.91-day orbital modulation. LMC X-3 shows correlated accretion disk temperature and flux, broad power structures near 35 and 100-110 days, and intervals of optical-X-ray decoupling. After MJD 60500, the optical variations lead the X-rays by $12.96^{+1.90}_{-1.31}$ days. LMC X-4 displays its 30-day superorbital modulation, with the LEIA+WXT peak occurring $0.81^{+0.23}_{-0.29}$ days after the MAXI and $0.78^{+0.28}_{-0.24}$ days after the Swift/BAT peak. LMC X-2 varies rapidly on timescales of days to weeks without dynamic features which are globally significant. Wide-field soft X-ray monitoring reveals evolving energy-dependent variability. Continued monitoring is needed to determine the nature of the variability and the details of its origin.",
+    "lay_summary": "",
+    "scientific_summary": "",
+    "caveat": "",
+    "reference": "Haonan Yang, Wenda Zhang, Chichuan Jin et al. (2026), arXiv:2612.30236."
+  },
+  {
+    "id": "2612.29943",
+    "title": "Tidal Disruption Events as Probes of Black Hole Accretion Physics and Demographics",
+    "authors": [
+      "Yuhan Yao",
+      "Andrew Mummery",
+      "Xiaoshan Huang",
+      "Muryel Guolo",
+      "Sjoert van Velzen",
+      "Lixin Dai"
+    ],
+    "published": "2026-12-18",
+    "updated": "2026-12-18",
+    "category": "astro-ph.HE",
+    "categories": [
+      "astro-ph.HE"
+    ],
+    "topic": "agn",
+    "tags": [
+      "agn"
+    ],
+    "score": 6,
+    "status": "Preprint / verify journal status",
+    "version": 1,
+    "review_status": "metadata_only",
+    "evidence_level": "arXiv abstract (unreviewed)",
+    "link": "https://arxiv.org/abs/2612.29943",
+    "abstract": "Tidal disruption events (TDEs) have been shown to be powerful probes of massive black hole demographics and accretion physics. In this review, we first give an overview of TDE theory and multi-wavelength observations across the electromagnetic spectrum, focusing on results from large samples obtained by wide-field time-domain surveys. While early-time disk assembly mechanisms (stream self-intersection and nozzle shocks) remain debated, late-time observations unequivocally confirm disk formation. We summarize time-dependent disk models, which successfully predict and explain the X-ray spectral shape and evolution, UV plateau emission, and its scaling with black hole mass. We combine the observed TDE rates with theoretical loss-cone calculations, presenting evidence that $10^5$-$10^6\\,M_\\odot$ black holes are abundant in galaxy nuclei. We summarize the current sample of off-nuclear TDEs and outline their implications for the formation and evolution of intermediate-mass black holes. We conclude by highlighting open questions and prospects for future missions.",
+    "lay_summary": "",
+    "scientific_summary": "",
+    "caveat": "",
+    "reference": "Yuhan Yao, Andrew Mummery, Xiaoshan Huang et al. (2026), arXiv:2612.29943."
+  },
+  {
     "id": "2612.28356",
     "title": "Warped Accretion Disks around Black Holes. I. Continuum Reverberation Mapping",
     "authors": [
@@ -164,6 +614,42 @@
     "reference": "Emanuele Paolo Farina, Silvia Onorato, Roberto Decarli et al. (2026), arXiv:2612.29135."
   },
   {
+    "id": "2612.29524",
+    "title": "Kinematic signatures for fossil AGN outflows in the SDSS MaNGA sample",
+    "authors": [
+      "Theodor Brosi",
+      "Dominika Wylezalek",
+      "Marco Albán",
+      "Rogério Riffel",
+      "Sandra Jaison",
+      "Kastytis Zubovas",
+      "Lara Gatto",
+      "Quinn O. Casey"
+    ],
+    "published": "2026-12-17",
+    "updated": "2026-12-17",
+    "category": "astro-ph.GA",
+    "categories": [
+      "astro-ph.GA"
+    ],
+    "topic": "agn",
+    "tags": [
+      "active galactic",
+      "agn"
+    ],
+    "score": 15,
+    "status": "Preprint / verify journal status",
+    "version": 1,
+    "review_status": "metadata_only",
+    "evidence_level": "arXiv abstract (unreviewed)",
+    "link": "https://arxiv.org/abs/2612.29524",
+    "abstract": "Feedback from active galactic nuclei (AGN) plays an important role in the evolution of their host galaxies, yet the lifecycle of individual AGN episodes remains poorly understood. Observations and simulations suggest that AGN-driven outflows can persist long after the central engine has faded. Such fossil outflows can be studied systematically with spatially resolved integral field spectroscopy. We present a method to identify candidate fossil outflow regions (CFORs) in the Sloan Digital Sky Survey-IV (SDSS-IV) Mapping Nearby Galaxies at Apache Point Observatory (MaNGA) survey, which comprises $\\sim$10.000 low-redshift galaxies. Our selection is based on elevated ionized gas kinematics, traced by broad [O III] $λ$5007 emission lines. We apply a multi- component emission-line fitting model to capture the broad outflow component. By comparing the gas kinematics with the stellar velocity dispersion, we distinguish outflow-driven motions from gas motions dominated by the gravitational potential. We identify 269 non-AGN galaxies hosting fossil outflow candidates, 112 of which show a CFOR spatially detached from the galaxy center. This indicates that such sources are not rare in the low-redshift galaxy population. We discuss several promising candidates that appear to be at different stages after AGN shutdown. For some candidates, the mass outflow rates and kinetic energy rates are comparable to those of outflows in currently active galaxies. Simple age estimates suggest that the outflows remain detectable for up to $\\sim$8 Myr after the AGN has switched off consistent with simulations.",
+    "lay_summary": "",
+    "scientific_summary": "",
+    "caveat": "",
+    "reference": "Theodor Brosi, Dominika Wylezalek, Marco Albán et al. (2026), arXiv:2612.29524."
+  },
+  {
     "id": "2612.29432",
     "title": "Beyond Little Red Dots: a RUBIES Census of Broad-line AGN at $3<z<9$",
     "authors": [
@@ -254,7 +740,7 @@
       "Wing-Fai Thi"
     ],
     "published": "2026-12-17",
-    "updated": "2026-12-17",
+    "updated": "2026-12-18",
     "category": "astro-ph.GA",
     "categories": [
       "astro-ph.GA",
@@ -268,7 +754,7 @@
     ],
     "score": 10,
     "status": "Preprint / verify journal status",
-    "version": 1,
+    "version": 2,
     "review_status": "metadata_only",
     "evidence_level": "arXiv abstract (unreviewed)",
     "link": "https://arxiv.org/abs/2612.29024",
@@ -308,6 +794,44 @@
     "scientific_summary": "",
     "caveat": "",
     "reference": "Mohamad Ali-Dib (2026), arXiv:2612.28065."
+  },
+  {
+    "id": "2612.29609",
+    "title": "Everything Everywhere: The Power Sources of Nearby LINERs",
+    "authors": [
+      "Laura Duffy",
+      "Aristea Alexopoulos",
+      "Michael Eracleous",
+      "Mallory Molina",
+      "Joseph C. Shields",
+      "Luis C. Ho",
+      "Dan Maoz",
+      "Jessie C. Runnoe",
+      "Jonelle L. Walsh"
+    ],
+    "published": "2026-12-17",
+    "updated": "2026-12-17",
+    "category": "astro-ph.GA",
+    "categories": [
+      "astro-ph.GA",
+      "astro-ph.HE"
+    ],
+    "topic": "agn",
+    "tags": [
+      "active galactic",
+      "agn"
+    ],
+    "score": 10,
+    "status": "Preprint / verify journal status",
+    "version": 1,
+    "review_status": "metadata_only",
+    "evidence_level": "arXiv abstract (unreviewed)",
+    "link": "https://arxiv.org/abs/2612.29609",
+    "abstract": "Low-ionization nuclear emission regions (LINERs) are observed in more than half of nearby galaxies, and the majority of nearby LINERs harbor low-luminosity active galactic nuclei (LLAGN). Despite the ubiquity of LINERs, the mechanisms for gas excitation within them are poorly understood. To investigate how LLAGN impart energy onto their hosts, we present Hubble Space Telescope spectra of a diverse set of 14 LINERs. We map emission-line diagnostics and compare observed emission-line ratios to models for shock excitation, and photoionization by LLAGN, young hot stars, and evolved stellar populations. We find a diversity of behavior; in eight of the LINERs, we conclude that photoionization excites the gas on small scales, but that the exact scale may depend on the Eddington ratio of the LLAGN. Two of the LINERs are powered by evolved stars. The remaining four LINERs are powered either entirely by shocks or are ambiguous and may be powered by some combination of shocks and AGN photoionization. Nine of the LINERs in the sample show [S II] emission that is stronger than can be explained by the model grids we use. Furthermore, we confirm that in 6 of the LINERs, photoionization from an LLAGN is not powerful enough to explain observed emission at scales beyond 50 pc. We also find emission from coronal lines in three of the LINERs, pointing towards the importance of shocks in exciting LINER emission beyond the nucleus. In making these conclusions, we stress the necessity of constraints beyond the commonly-used emission-line diagnostics.",
+    "lay_summary": "",
+    "scientific_summary": "",
+    "caveat": "",
+    "reference": "Laura Duffy, Aristea Alexopoulos, Michael Eracleous et al. (2026), arXiv:2612.29609."
   },
   {
     "id": "2612.29438",
@@ -373,6 +897,37 @@
     "scientific_summary": "",
     "caveat": "",
     "reference": "Osase Omoruyi, Grant R. Tremblay, Michael Reefe et al. (2026), arXiv:2612.29438."
+  },
+  {
+    "id": "2612.29528",
+    "title": "A unified galaxy model for UV and H$α$ emission at z > 4 from JWST to Roman and SPHEREx",
+    "authors": [
+      "Sarah Libanore",
+      "Adam Lidz",
+      "Ely D. Kovetz"
+    ],
+    "published": "2026-12-17",
+    "updated": "2026-12-17",
+    "category": "astro-ph.GA",
+    "categories": [
+      "astro-ph.GA",
+      "astro-ph.CO"
+    ],
+    "topic": "agn",
+    "tags": [
+      "balmer"
+    ],
+    "score": 8,
+    "status": "Preprint / verify journal status",
+    "version": 1,
+    "review_status": "metadata_only",
+    "evidence_level": "arXiv abstract (unreviewed)",
+    "link": "https://arxiv.org/abs/2612.29528",
+    "abstract": "JWST is constraining early phases of the cosmic star-formation history and the properties of the galaxies that drive reionization. Detailed spectroscopic measurements are mostly limited to the brightest objects, so population-level statistics provide important insights into more typical galaxies. We construct a 15-parameter model connecting dark-matter halos to their star formation, UV and H$α$ emission, and dust attenuation. We perform joint fits to HST and JWST datasets, including UV luminosity functions at $4<z<13$, H$α$ luminosity functions at $4<z<6.6$, and Balmer decrements (H$α$/H$β$) of individual galaxies. At fixed halo mass, the median star-formation efficiency declines towards high redshift while the UV scatter grows. The fit prefers a super-linear scaling between H$α$ and star-formation rate (SFR) at $2.3σ$, and the population-averaged H$α$-to-UV ratio falls below standard calibrations, possibly reflecting bursty star formation, enhanced ionizing-photon escape, stronger dust attenuation, or non-standard stellar populations. Our empirically calibrated modeling framework sharpens forecasts for upcoming Roman Space Telescope observations and SPHEREx line-intensity mapping surveys. Roman will tighten star-formation parameters by up to a factor of $\\sim 3.5$ relative to our current bounds, while SPHEREx measurements of the H$α$ power spectrum will constrain the normalization and scatter of the H$α$ - SFR relation and the redshift evolution of its dust attenuation, probing galaxies beyond both the bright and faint ends of current samples. Our framework is publicly available, modular, and can be extended to fit new datasets as they arrive.",
+    "lay_summary": "",
+    "scientific_summary": "",
+    "caveat": "",
+    "reference": "Sarah Libanore, Adam Lidz, Ely D. Kovetz (2026), arXiv:2612.29528."
   },
   {
     "id": "2612.29260",
