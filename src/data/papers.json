@@ -1,5 +1,330 @@
 [
   {
+    "id": "2612.44364",
+    "title": "Revisiting the Dual-quasar Classification of J0841+4825: Correlated Gaia DR4 Variability and Line-dependent Flux Ratios from JWST",
+    "authors": [
+      "Yu Tao"
+    ],
+    "published": "2026-12-28",
+    "updated": "2026-12-28",
+    "category": "astro-ph.GA",
+    "categories": [
+      "astro-ph.GA"
+    ],
+    "topic": "agn",
+    "tags": [
+      "agn",
+      "quasar",
+      "broad-line"
+    ],
+    "score": 17,
+    "status": "Preprint / verify journal status",
+    "version": 1,
+    "review_status": "metadata_only",
+    "evidence_level": "arXiv abstract (unreviewed)",
+    "link": "https://arxiv.org/abs/2612.44364",
+    "abstract": "The two components of the z=2.95 quasar J0841+4825 are separated by 0.458 arcsec, corresponding to 3.5 kpc if they form a physical pair. We use Gaia Data Release 4 epoch images to test whether they vary independently. Over 13 visits spanning five years, the two light curves track each other closely (r=0.945). The fainter component varies by 0.47 mag, while the standard deviation of the magnitude difference is only 0.050 mag. The correlation persists in the six visits with separate readout windows. Models of light leaking from the brighter component into the fainter one fail to reproduce the observed amplitude and correlation. In archival JWST/NIRSpec spectra, the A/B flux ratio falls from 1.63-1.86 in the continuum to 1.00-1.17 in the cores of four broad emission lines. The ratio is higher in the wings of H-alpha than in its core in all six exposures least affected by microshutter leakage. These spectral differences are consistent with microlensing but can also arise in two quasars with different broad-line profiles. The correlated variability favors a gravitationally lensed quasar over two independently varying quasars. The Gaia sampling leaves the time delay unresolved, and the JWST/NIRCam images do not establish the presence of a deflector.",
+    "lay_summary": "",
+    "scientific_summary": "",
+    "caveat": "",
+    "reference": "Yu Tao (2026), arXiv:2612.44364."
+  },
+  {
+    "id": "2612.43881",
+    "title": "A Blind X-Ray-Radio Search for Naked Wandering Black Holes in the Galaxy: Two Candidates and the AGN Background",
+    "authors": [
+      "Louis Deslauriers",
+      "Michal Zajaček",
+      "Daria T. Harabor"
+    ],
+    "published": "2026-12-27",
+    "updated": "2026-12-27",
+    "category": "astro-ph.HE",
+    "categories": [
+      "astro-ph.HE",
+      "astro-ph.GA"
+    ],
+    "topic": "agn",
+    "tags": [
+      "agn",
+      "seyfert"
+    ],
+    "score": 10,
+    "status": "Preprint / verify journal status",
+    "version": 1,
+    "review_status": "metadata_only",
+    "evidence_level": "arXiv abstract (unreviewed)",
+    "link": "https://arxiv.org/abs/2612.43881",
+    "abstract": "Cosmological simulations predict wandering black holes (BHs) in Milky-Way-mass galaxies, many without detectable stellar counterparts. Such naked wanderers may reveal themselves through the gas they accrete. We report a blind X-ray/radio search for naked wanderers whose accretion emission is also faint in the optical and infrared. From 101,801 eROSITA-DE eRASS1 sources with no reliable optical/infrared counterpart, 2,184 have NVSS or SUMSS radio associations within 15 arcseconds. High-resolution image vetting leaves no northern candidates. In the south, a selection based on radio morphology, optical/infrared blankness within 3 arcseconds, and positional consistency retains 14 sources, against a mean of 2.44 in 100 shifted skies. Rates measured for host-detected controls predict about 11 AGN associations (95 percent counting interval of 5.2 to 20) before individual vetting among the survivors with arcsecond RACS positions, where six are found, so the counts show no excess beyond AGN. Archival vetting leaves two candidates, J002216.0-431112 and J063519.3-333907: compact, persistent radio sources with eROSITA detections and no optical counterpart down to an r-band magnitude of about 24. J002216 is the cleaner of the two, because J063519 may be a jet knot or hotspot of a neighboring Seyfert 2 galaxy. Their fluxes do not distinguish them from background AGN, and the Galactic models tested require gas denser than the mean at the assumed heights above the disk. Chandra imaging can test the X-ray/radio associations, and Long Baseline Array astrometry can search for proper motion. The search gives future censuses a selection procedure, a measured chance-association background, and an AGN estimate.",
+    "lay_summary": "",
+    "scientific_summary": "",
+    "caveat": "",
+    "reference": "Louis Deslauriers, Michal Zajaček, Daria T. Harabor (2026), arXiv:2612.43881."
+  },
+  {
+    "id": "2612.44035",
+    "title": "Probing the cold ISM in the Milky Way, M31 and Magellanic Clouds with Roman: identification of quasars behind their disks",
+    "authors": [
+      "Valentin D. Ivanov"
+    ],
+    "published": "2026-12-27",
+    "updated": "2026-12-27",
+    "category": "astro-ph.GA",
+    "categories": [
+      "astro-ph.GA"
+    ],
+    "topic": "agn",
+    "tags": [
+      "agn",
+      "quasar"
+    ],
+    "score": 9,
+    "status": "Preprint / verify journal status",
+    "version": 1,
+    "review_status": "metadata_only",
+    "evidence_level": "arXiv abstract (unreviewed)",
+    "link": "https://arxiv.org/abs/2612.44035",
+    "abstract": "The cold ISM in the Milky Way and in nearby galaxies is difficult to detect and characterize, except in absorption. This requires the identification of background objects, preferably with flat spectra and distant quasars are well suited for this purpose. However, the blending with the intervening population of the Milky Way and the nearby galaxies and the dust in them modify the quasar colors due to blending and reddening, making the quasar identification more challenging. Here we report a study of quasar selection strategies with the Roman filter set and conclude that combined optical - near-infrared (NIR) color-magnitude diagrams (CMDs) have an advantage over pure optical or pure NIR CMDs. Furthermore, we underline that variability monitoring can improve significantly the success rate of such a selection.",
+    "lay_summary": "",
+    "scientific_summary": "",
+    "caveat": "",
+    "reference": "Valentin D. Ivanov (2026), arXiv:2612.44035."
+  },
+  {
+    "id": "2612.43667",
+    "title": "Magnitude-dependent Color Corrections for Gaia DR4 from LAMOST and DESI Spectroscopy",
+    "authors": [
+      "Xu Shuai",
+      "Haibo Yuan",
+      "Lin Yang",
+      "Zexi Niu"
+    ],
+    "published": "2026-12-27",
+    "updated": "2026-12-27",
+    "category": "astro-ph.GA",
+    "categories": [
+      "astro-ph.GA",
+      "astro-ph.SR"
+    ],
+    "topic": "agn",
+    "tags": [
+      "agn"
+    ],
+    "score": 6,
+    "status": "Preprint / verify journal status",
+    "version": 1,
+    "review_status": "metadata_only",
+    "evidence_level": "arXiv abstract (unreviewed)",
+    "link": "https://arxiv.org/abs/2612.43667",
+    "abstract": "We apply stellar color regression (SCR) to nearly one million well-selected stars from LAMOST DR12 and DESI DR1 to map and correct magnitude-dependent systematics in the integrated Gaia Data Release 4 (DR4) colors. Their complementary magnitude coverage lets us trace fine-scale variations over 10 <= G <= 19. We deredden G - G_RP and G_BP - G_RP using DR4 extinction coefficients calibrated with the star-pair method, and scale the reddening by the foreground dust fraction from a three-dimensional dust map. LAMOST stars at 13.3 < G < 13.7 set the SCR reference scale; we transfer it to DESI by recalibrating DESI intrinsic-color relations with stars at 16 < G < 17. Relative to the SCR predictions, both colors show redward offsets at the bright end (G < 12), which decrease as G increases from 10 to 12, and remain nearly zero over 12 to 14, with a small discontinuity in G - G_RP near G about 13 associated with a change in the observing configuration. At fainter magnitudes, the redward offset in G - G_RP increases over 14 to 15.5 and decreases over 15.5 to 18, while the offset in G_BP - G_RP generally increases with G. At G around 18 and fainter, both redward offsets increase sharply, reaching maxima of about 6.6 and 17.4 mmag in G - G_RP and G_BP - G_RP, respectively. We provide magnitude-dependent additive corrections over 10 <= G <= 19 that homogenize the DR4 relative color scale; after zero-point matching, they agree with an independent Landolt-based calibration to within 1 mmag over 11 < G < 18. The corrected colors improve the reliability of applications that depend on sub-percent photometry, including extinction mapping, stellar-parameter inference, unresolved-binary searches, and studies of Galactic stellar populations.",
+    "lay_summary": "",
+    "scientific_summary": "",
+    "caveat": "",
+    "reference": "Xu Shuai, Haibo Yuan, Lin Yang et al. (2026), arXiv:2612.43667."
+  },
+  {
+    "id": "2612.42645",
+    "title": "A Machine-Learning View of Gamma-Ray Blazars: BCU Classification and the Blazar Sequence",
+    "authors": [
+      "Yingzhi Ye",
+      "Ke-Rui Zhu",
+      "Yunchuan Xiang",
+      "Xiankai Pang",
+      "Qingquan Jiang",
+      "Yangping Luo",
+      "Hao Chen",
+      "Hui Li",
+      "Kun Wang"
+    ],
+    "published": "2026-12-26",
+    "updated": "2026-12-26",
+    "category": "astro-ph.HE",
+    "categories": [
+      "astro-ph.HE"
+    ],
+    "topic": "agn",
+    "tags": [
+      "agn",
+      "changing-look"
+    ],
+    "score": 14,
+    "status": "Preprint / verify journal status",
+    "version": 1,
+    "review_status": "metadata_only",
+    "evidence_level": "arXiv abstract (unreviewed)",
+    "link": "https://arxiv.org/abs/2612.42645",
+    "abstract": "In the Fermi-LAT FL16Y source list, 36.26% of cataloged blazars and blazar candidates lack secure optical subclassifications before the analysis cuts. We use machine learning to classify high-Galactic-latitude blazar candidates of uncertain type (BCUs) and examine the BL Lac--FSRQ population ordering. A Tabular Prior-Data Fitted Network (TabPFN-3) classifier using eight features selected from 30 gamma-ray observables achieves a post-selection five-fold balanced accuracy of $0.9125 \\pm 0.0157$ (mean $\\pm$ standard deviation). Applying the classifier to 1236 BCUs yields 702 FSRQ-like and 534 BL Lac-like candidates. In the unsupervised analysis, principal component analysis (PCA), uniform manifold approximation and projection (UMAP), and t-distributed stochastic neighbor embedding (t-SNE) give different views of the 30-feature space. The representations show regions with different subclass compositions and a consistent local ordering. We quantify local composition using the mean FSRQ-neighbor fraction, $\\overline{f}_{\\rm F}$. The 15 spectroscopically confirmed changing-look blazars (CLBs) span a broad range of FSRQ scores, with a median of 0.795 indicating an FSRQ-like tendency in their gamma-ray features. Toward the FSRQ-dominated side, synchrotron peak frequency decreases and Compton dominance increases, consistent with population-level trends in the blazar-sequence framework. For BCUs, the TabPFN FSRQ score $p_{\\rm FSRQ}$ correlates strongly with $\\overline{f}_{\\rm F}$ (Spearman $ρ=0.9407$). The catalog reports both diagnostics for spectroscopic follow-up and population studies.",
+    "lay_summary": "",
+    "scientific_summary": "",
+    "caveat": "",
+    "reference": "Yingzhi Ye, Ke-Rui Zhu, Yunchuan Xiang et al. (2026), arXiv:2612.42645."
+  },
+  {
+    "id": "2612.42607",
+    "title": "Predicting the Distribution of Metals in the Intergalactic Medium using a Semi-Analytical Model of Galaxy Formation",
+    "authors": [
+      "Yue Pan",
+      "Romain Teyssier"
+    ],
+    "published": "2026-12-26",
+    "updated": "2026-12-26",
+    "category": "astro-ph.GA",
+    "categories": [
+      "astro-ph.GA"
+    ],
+    "topic": "agn",
+    "tags": [
+      "active galactic"
+    ],
+    "score": 6,
+    "status": "Preprint / verify journal status",
+    "version": 1,
+    "review_status": "metadata_only",
+    "evidence_level": "arXiv abstract (unreviewed)",
+    "link": "https://arxiv.org/abs/2612.42607",
+    "abstract": "We present a semi-analytical framework for the inhomogeneous enrichment of the intergalactic medium (IGM), applying the \\texttt{GRUMPY} regulator model to a \\texttt{RAMSES} dark-matter-only simulation. Instead of a fixed metallicity floor, we follow the metals that galaxies eject into supernova-driven wind bubbles, which move with their halos. The IGM metallicity around each halo sets that of the gas accreted by its galaxy. Our model reproduces the large-scale distribution of metals in a hydrodynamical simulation run from the same initial conditions, at a fraction of the computational cost. The gas around a typical halo has about one per cent of the solar metallicity at every redshift. For classical dwarfs ($M_\\star\\sim10^6$--$10^{10}\\,M_\\odot$), our patchy IGM metallicity raises the mass--metallicity relations slightly but systematically compared with a uniform pre-enrichment, most for the smallest galaxies. At $z=0.45$, our mock Lyman-$α$ absorbers contain metals at least as often as the observed ones, but none of our wind models produces the most metal-rich absorbers. Our model also misses the metal-rich gas of the hydrodynamical simulation. Because our bubbles spread the metals of each galaxy evenly, they lack the metal-rich circumgalactic gas that these absorbers most likely probe. The missing metal-rich gas may also come from outflows driven by active galactic nuclei, which \\texttt{GRUMPY} does not include. An independent Monte Carlo model reproduces the range and main peak of the IGM metallicity distribution, showing that it is mostly set by galactic outflows and halo statistics.",
+    "lay_summary": "",
+    "scientific_summary": "",
+    "caveat": "",
+    "reference": "Yue Pan, Romain Teyssier (2026), arXiv:2612.42607."
+  },
+  {
+    "id": "2612.42276",
+    "title": "X-ray Spectral Evolution of Neutron Star Low-mass X-ray Binaries: XSPECT/XPoSat view",
+    "authors": [
+      "Vivek Kumar Agrawal",
+      "Rwitika Chatterjee",
+      "V. P. Shyam Prakash"
+    ],
+    "published": "2026-12-25",
+    "updated": "2026-12-25",
+    "category": "astro-ph.HE",
+    "categories": [
+      "astro-ph.HE"
+    ],
+    "topic": "agn",
+    "tags": [
+      "accretion disk"
+    ],
+    "score": 10,
+    "status": "Preprint / verify journal status",
+    "version": 1,
+    "review_status": "metadata_only",
+    "evidence_level": "arXiv abstract (unreviewed)",
+    "link": "https://arxiv.org/abs/2612.42276",
+    "abstract": "We present the results of a detailed spectral evolution study of six neutron star low-mass X-ray binaries: Cyg X-2, 4U 1820-30,4U 0614+091, Ser X-1, GX 9+1, and 4U 1735-44, in the soft energy band using data from X-ray SPECtroscopy and Timing (\\textit{XSPECT}) payload onboard \\textit{XPoSat}. The observations revealed a prominent HB and NB in the HID of Cyg X-2. The source 4U 0614+091 showed `island' and `banana' states, 4U 1820-30 remained in the lower island state. The X-ray spectra of these sources are well described by a thermal Comptonization model, in which disk emission is either partially or completely Comptonized by a thermal corona. We detect an absorption feature at $\\sim$ 1 keV in the X-ray spectra of 4U 1820-30 and 4U 0614+091. The X-ray spectra of Cyg X-2 required a low energy emission line at $0.9-1.0$ keV. An iron line at $\\sim$ 6.6 keV was detected in five sources, excluding 4U 0614+091. In Cyg X-2, the optical depth increased from 14 to 20, while the electron temperature ($kT_e$) decreased from $\\sim$ 2.2 keV to $\\sim$ 1.3 keV as the source moved from HB to lower NB. During this transition, the inferred inner disk radius also showed an increase from $\\sim$ 130 km to $\\sim$ 220 km as the source evolved from the HB to lower NB. We further find that the photon index decreases with increasing total flux in atoll sources, indicating spectral hardening. $kT_e$ decreased from $\\sim$ 100 keV to $\\sim$ 1.3 keV as the source 4U 0614+091 moved from the island to the banana state. The source 4U 1820-30 exhibited cooling of the corona with increasing X-ray flux. Ser X-1, GX 9+1, and 4U 1735-44 were found in the soft spectral state, where the accretion disk appears truncated and is covered by an optically thick, low temperature corona. We discuss the implications of our findings in detail.",
+    "lay_summary": "",
+    "scientific_summary": "",
+    "caveat": "",
+    "reference": "Vivek Kumar Agrawal, Rwitika Chatterjee, V. P. Shyam Prakash (2026), arXiv:2612.42276."
+  },
+  {
+    "id": "2612.42407",
+    "title": "Observational signatures of equilibrium thick accretion disks around Kerr black holes",
+    "authors": [
+      "Valentin O. Deliyski",
+      "Inês Rainho",
+      "Galin N. Gyulchev",
+      "Sergio Gimeno-Soler",
+      "José A. Font",
+      "Stoytcho S. Yazadjiev"
+    ],
+    "published": "2026-12-25",
+    "updated": "2026-12-25",
+    "category": "astro-ph.HE",
+    "categories": [
+      "astro-ph.HE",
+      "gr-qc"
+    ],
+    "topic": "agn",
+    "tags": [
+      "agn",
+      "accretion disk"
+    ],
+    "score": 9,
+    "status": "Preprint / verify journal status",
+    "version": 1,
+    "review_status": "metadata_only",
+    "evidence_level": "arXiv abstract (unreviewed)",
+    "link": "https://arxiv.org/abs/2612.42407",
+    "abstract": "We study the observational appearance of self-consistent equilibrium models of magnetized, thick accretion disks around Kerr black holes and demonstrate their applicability in modeling astrophysical sources, such as M87*. The models we consider incorporate a toroidal magnetic field directly into the hydrostatic balance of the disk and employ a physically motivated prescription for the specific angular momentum profile. We adapt these models to reproduce the observed 500 - 600 mJy radio flux from M87* and discuss how their parameters affect the polarized images seen by a distant observer. In particular, we show the impact of the angular momentum prescription on the polarization scrambling effects, occurring inside the disk, and how they can lead to a coherent generation of circular polarization. We further simulate a realistic observation of one of the models to demonstrate that they can reproduce the main features of the linearly polarized 2017 EHT observations. The main novelty of our approach is that it entirely bypasses the need for costly GRMHD time evolutions of simplistic initial data, namely constant specific angular momentum profile disks. This allows for a direct, controlled study of how the disk angular momentum profile and the resulting disk morphology and thermodynamics translate into observable quantities.",
+    "lay_summary": "",
+    "scientific_summary": "",
+    "caveat": "",
+    "reference": "Valentin O. Deliyski, Inês Rainho, Galin N. Gyulchev et al. (2026), arXiv:2612.42407."
+  },
+  {
+    "id": "2612.42364",
+    "title": "Local Group Massive-Star Contamination in Gaia DR4 (Gaia-CRF4): Reference-Frame Spin Bias, Dust Mimicry, and Spurious H$α$ Redshifts in M31 and M33",
+    "authors": [
+      "Ayan Mitra",
+      "Phuong M. Cao"
+    ],
+    "published": "2026-12-25",
+    "updated": "2026-12-25",
+    "category": "astro-ph.GA",
+    "categories": [
+      "astro-ph.GA",
+      "astro-ph.IM",
+      "astro-ph.SR"
+    ],
+    "topic": "agn",
+    "tags": [
+      "quasar"
+    ],
+    "score": 6,
+    "status": "Preprint / verify journal status",
+    "version": 1,
+    "review_status": "metadata_only",
+    "evidence_level": "arXiv abstract (unreviewed)",
+    "link": "https://arxiv.org/abs/2612.42364",
+    "abstract": "Evolved massive stars in nearby galaxies can mimic distant quasars in optical and mid-infrared surveys, contaminating the celestial reference frame. Auditing all 632 Gaia Data Release 4 (DR4) FrameRotatorSource spin calibrators inside $r < 2.0^\\circ$ of M31 and $r < 1.0^\\circ$ of M33 against archival spectroscopy, AllWISE photometry, and M31M33Members yields three results: (i) 17 spectroscopically confirmed M31 and M33 massive stars and compact H II regions (9 in M31, 8 in M33; $G = 16.96$--$19.42$, including Hubble--Sandage variable M33 Var A, warm hypergiants, red supergiants, a WN11 Wolf--Rayet star, and nine candidate Luminous Blue Variables) plus 3 photometric red supergiants carry used_for_reference_frame_spin = True in Gaia-CRF4, with 23.5% (4/17) newly added since Gaia-CRF3; (ii) 100% (13/13) of CRF3-inherited stars entered via AllWISE selection (93.3%, 14/15 have circumstellar-dust $W1 - W2 > 0.70$), and 70.6% (12/17) receive spurious qso_candidates redshifts on discrete H$α$ aliases ($z = 1.34$, $2.45$, $4.34$, $6.38$) despite 64.7% (11/17) carrying classlabel_dsc = star; and (iii) conversely, M31M33Members assigns $P > 0.90$ to 19 spectroscopically confirmed background quasars ($z = 0.073$--$2.840$). Inside M33 ($r < 0.50^\\circ$, $N = 48$), bright ($G < 19$) $P_{\\rm star} > 0.5$ spin calibrators are $189\\times$ overdense ($p = 1.84 \\times 10^{-14}$), and the 8 confirmed stars supply 71.5% of the right-ascension weight, biasing the local proper-motion zero-point to $(+48.3 \\pm 11.7, +27.9 \\pm 11.0)\\,μ{\\rm as\\,yr^{-1}}$ ($p = 8.50 \\times 10^{-6}$); removing only those 8 stars restores $(-6.3 \\pm 22.0, +7.3 \\pm 21.4)\\,μ{\\rm as\\,yr^{-1}}$ ($p = 0.905$).",
+    "lay_summary": "",
+    "scientific_summary": "",
+    "caveat": "",
+    "reference": "Ayan Mitra, Phuong M. Cao (2026), arXiv:2612.42364."
+  },
+  {
+    "id": "2612.42067",
+    "title": "Roman Breaker Monitor. Candidates of Lyman and Balmer break galaxies labeled by community and a classifier in the commissioning data of the Nancy Grace Roman Space Telescope",
+    "authors": [
+      "Rhythm Shimakawa",
+      "Jialai Wang",
+      "Ryo Albert Sutanto",
+      "Naoki Matsumoto",
+      "Kosuke Takahashi",
+      "Riku A. Sato",
+      "Kun-Bao Yang",
+      "Yongming Liang",
+      "Masafusa Onoue",
+      "Gareth C. Jones",
+      "Takahiro Morishita",
+      "Kohei Ichikawa",
+      "Akio K. Inoue"
+    ],
+    "published": "2026-12-25",
+    "updated": "2026-12-25",
+    "category": "astro-ph.GA",
+    "categories": [
+      "astro-ph.GA"
+    ],
+    "topic": "agn",
+    "tags": [
+      "balmer"
+    ],
+    "score": 6,
+    "status": "Preprint / verify journal status",
+    "version": 1,
+    "review_status": "metadata_only",
+    "evidence_level": "arXiv abstract (unreviewed)",
+    "link": "https://arxiv.org/abs/2612.42067",
+    "abstract": "We introduce a public catalog of Lyman and Balmer break galaxy candidates and artifacts based on wide-field imaging data from the Nancy Grace Roman Space Telescope (NGRST). Its key feature is that it is continuously updated on the open platform (termed ``Roman Breaker Monitor'') with new data and labels during the 5-year prime mission. The platform processes Level 3 products to run photometry and extract Lyman and Balmer break galaxy candidates showing dropouts in the near-infrared filters. Any researcher with a valid ORCID can contribute to classification on the dedicated website. After a one-week trial period following the public release of commissioning data on 2026 December 9, we established the initial catalog of 2,931 candidates over an effective area of $\\sim 4.2$ deg$^2$. We then refined the candidates to 1,466 sources using a gradient boosting classifier trained with the collected labels, where the current model excludes artifacts with an AUC of 0.997. We also discuss how to conveniently remove artifacts from the Level 4 catalog based on the collected labels. Our scheme is expected to provide ultimately provide of the order of $10^6$ refined candidates in the medium and deep tiers of the NGRST's High-Latitude Wide-Area Survey.",
+    "lay_summary": "",
+    "scientific_summary": "",
+    "caveat": "",
+    "reference": "Rhythm Shimakawa, Jialai Wang, Ryo Albert Sutanto et al. (2026), arXiv:2612.42067."
+  },
+  {
     "id": "2612.40201",
     "title": "Near-IR spectroscopy for DESI quasars from Roman first-look grism data",
     "authors": [
@@ -32,6 +357,37 @@
     "scientific_summary": "",
     "caveat": "",
     "reference": "Qiaoya Wu, Yue Shen, Ming-Yang Zhuang et al. (2026), arXiv:2612.40201."
+  },
+  {
+    "id": "2612.41487",
+    "title": "RUBIES-EGS-9809 revisited: Radio, submillimetre and x-ray constraints on a dust-obscured quasar at z = 5.7",
+    "authors": [
+      "Subrata Ashe"
+    ],
+    "published": "2026-12-24",
+    "updated": "2026-12-24",
+    "category": "astro-ph.GA",
+    "categories": [
+      "astro-ph.GA",
+      "astro-ph.CO"
+    ],
+    "topic": "agn",
+    "tags": [
+      "agn",
+      "quasar",
+      "broad-line"
+    ],
+    "score": 13,
+    "status": "Preprint / verify journal status",
+    "version": 1,
+    "review_status": "metadata_only",
+    "evidence_level": "arXiv abstract (unreviewed)",
+    "link": "https://arxiv.org/abs/2612.41487",
+    "abstract": "RUBIES-EGS-9809 is a dust-obscured broad-line AGN at $z=5.70$ that has been interpreted as a quenching candidate. We re-examine it with previously unused archival data. Its SCUBA-2 counterpart has $S_{850}=2.30\\pm0.26$ mJy, about five times the value adopted previously; if the dust is heated by stars, the star-formation rate is $\\approx$300-1000 M$_\\odot$ yr$^{-1}$. Narrow H$α$ in an archival NIRCam slitless spectrum, fitted jointly with G395M H$β$, limits star formation seen through $A_V\\leq4.1$ mag to $<270$ M$_\\odot$ yr$^{-1}$, or to $\\lesssim830$ M$_\\odot$ yr$^{-1}$ for wider extractions or other broad-line profiles. A LOFAR 144-MHz counterpart gives a 144 MHz-1.4 GHz spectral index of $-0.6$ to $-0.8$, and the radio luminosity is 2.4-56 times the nominal star-formation expectation. Spitzer photometry with JWST priors gives $223\\pm5$ $μ$Jy at 24 $μ$m, i.e. $νL_ν$(3.5 $μ$m) $\\approx10^{46}$ erg s$^{-1}$ from hot dust. After correction for the fitted absorption, its faint Chandra counterpart is about five times weaker than expected from its mid-infrared and bolometric luminosities, as for Compton-thick obscuration, although the deficit is below $2σ$. The slitless spectrum independently recovers the H$α$ complex but not the broad-line width, so the black-hole mass remains uncertain by about 1 dex. The higher far-infrared luminosity is consistent with vigorous obscured star formation if stars dominate the dust heating, which would weaken the case for quenching.",
+    "lay_summary": "",
+    "scientific_summary": "",
+    "caveat": "",
+    "reference": "Subrata Ashe (2026), arXiv:2612.41487."
   },
   {
     "id": "2612.41030",
@@ -250,6 +606,53 @@
     "scientific_summary": "",
     "caveat": "",
     "reference": "Francesca Alemanno, Qi An, Philipp Azzarello et al. (2026), arXiv:2612.40576."
+  },
+  {
+    "id": "2612.41476",
+    "title": "OCEANS of feedback: the incidence and properties of ionized-gas outflows in Extreme Emission-Line galaxies at $z=4-9$",
+    "authors": [
+      "M. Llerena",
+      "L. Pentericci",
+      "R. C. Simons",
+      "K. Davis",
+      "A. Acharyya",
+      "R. Amorín",
+      "F. Arevalo-Gonzalez",
+      "A. Arroyo-Polonio",
+      "M. Brooks",
+      "A. Calabrò",
+      "D. Dottorini",
+      "A. Ferrara",
+      "D. Kocevski",
+      "R. A. Lucas",
+      "L. Napolitano",
+      "A. Starrs",
+      "R. Tripodi",
+      "S. Wang",
+      "X. Wang",
+      "S. Wuyts"
+    ],
+    "published": "2026-12-24",
+    "updated": "2026-12-24",
+    "category": "astro-ph.GA",
+    "categories": [
+      "astro-ph.GA"
+    ],
+    "topic": "agn",
+    "tags": [
+      "agn"
+    ],
+    "score": 6,
+    "status": "Preprint / verify journal status",
+    "version": 1,
+    "review_status": "metadata_only",
+    "evidence_level": "arXiv abstract (unreviewed)",
+    "link": "https://arxiv.org/abs/2612.41476",
+    "abstract": "We investigate the incidence and properties of ionized-gas outflows in a sample of 228 Extreme Emission-Line galaxies (EELGs) at $z\\sim4-9$, using high-resolution (R$\\sim2700$) JWST/NIRSpec spectroscopy in the EGS, GOODS-North, and GOODS-South fields from the OCEANS survey and public spectroscopy from the DAWN JWST Archive. We find outflow incidences of 18.5% in [OIII] and 19.2% in H$α$, while broad H$β$ is detected in only one galaxy. The observed incidence increases with spectral signal-to-noise (S/N), and simulations show that the detection completeness depends strongly on the relative amplitude and width of the broad component. The outflow incidence tends to increase with several host-galaxy properties, being higher in more massive, actively star-forming, UV-brighter, and dustier EELGs. Some of these trends persist in the high-S/N [OIII] subsample (S/N$>40$), suggesting that they are not solely driven by spectral sensitivity. Emission-line diagnostics and kinematics favor stellar feedback as the dominant origin of the broad components, although a contribution from faint AGNs cannot be completely excluded. The outflow velocities have median values of 279 and 229 km s$^{-1}$ for H$α$ and [OIII], respectively. The inferred mass-loading factors are generally lower than predictions from cosmological simulations, and most outflows appear gravitationally bound to their host galaxies. Finally, galaxies hosting outflows tend to exhibit higher specific star formation rates and dust attenuation, consistent with a dusty onset of feedback. Interestingly, outflow hosts show higher O32 ratios but redder UV slopes, suggesting that Lyman-continuum escape may be anisotropic, with low-column-density channels allowing photon escape in some directions while dust attenuation persists along our line of sight.",
+    "lay_summary": "",
+    "scientific_summary": "",
+    "caveat": "",
+    "reference": "M. Llerena, L. Pentericci, R. C. Simons et al. (2026), arXiv:2612.41476."
   },
   {
     "id": "2612.38766",
