@@ -1,5 +1,238 @@
 [
   {
+    "id": "2612.48771",
+    "title": "Studying Seyfert galaxies with CTAO",
+    "authors": [
+      "J. Albinet",
+      "E. Peretti",
+      "T. R. Caba Pineda",
+      "A. Chen",
+      "M. Cerruti",
+      "E. M. De Gouveia Dal Pino",
+      "P. Kornecki",
+      "A. Lamastra",
+      "B. Le Nagat Neher",
+      "S. Menon",
+      "L. Passos-Reis",
+      "F. Tombesi for the CTAO collaboration"
+    ],
+    "published": "2026-12-30",
+    "updated": "2026-12-30",
+    "category": "astro-ph.HE",
+    "categories": [
+      "astro-ph.HE"
+    ],
+    "topic": "agn",
+    "tags": [
+      "active galactic",
+      "seyfert"
+    ],
+    "score": 12,
+    "status": "Preprint / verify journal status",
+    "version": 1,
+    "review_status": "metadata_only",
+    "evidence_level": "arXiv abstract (unreviewed)",
+    "link": "https://arxiv.org/abs/2612.48771",
+    "abstract": "Seyfert galaxies represent a distinctive subclass of Active Galactic Nuclei and are emerging as compelling multi-messenger sources in the high-energy universe. They may accelerate cosmic rays to extreme energies, thereby producing both gamma rays and high-energy neutrinos. Notably, some of the nearest Seyfert galaxies, such as NGC 1068 and NGC 4151, have been identified among the brightest neutrino-emitting candidates by the IceCube Neutrino Observatory. The possibility of studying these objects with the Cherenkov Telescope Array Observatory (CTAO) in the very-high-energy domain represents a major opportunity to investigate the different cosmic-ray acceleration sites within Seyfert galaxies. These include star-forming regions, collimated radio jets, wide-angle outflows, and hot coronae, each associated with distinct multi-messenger signatures. In this contribution, we critically assess these environments and the underlying physical mechanisms, focusing on their observability with CTAO and their implications for high-energy neutrino production.",
+    "lay_summary": "",
+    "scientific_summary": "",
+    "caveat": "",
+    "reference": "J. Albinet, E. Peretti, T. R. Caba Pineda et al. (2026), arXiv:2612.48771."
+  },
+  {
+    "id": "2612.49088",
+    "title": "Impacts of the Eddington Ratio Distribution on High-Energy Neutrino and Gamma-Ray Emission from Coronae of Active Galactic Nuclei",
+    "authors": [
+      "Yu-Jia Wei",
+      "Demma Al-Fadhel",
+      "Kohta Murase"
+    ],
+    "published": "2026-12-30",
+    "updated": "2026-12-30",
+    "category": "astro-ph.HE",
+    "categories": [
+      "astro-ph.HE",
+      "astro-ph.GA",
+      "hep-ph"
+    ],
+    "topic": "agn",
+    "tags": [
+      "active galactic",
+      "agn"
+    ],
+    "score": 10,
+    "status": "Preprint / verify journal status",
+    "version": 1,
+    "review_status": "metadata_only",
+    "evidence_level": "arXiv abstract (unreviewed)",
+    "link": "https://arxiv.org/abs/2612.49088",
+    "abstract": "The coronae of active galactic nuclei (AGNs), which dominate the cosmic X-ray background, have been considered as dominant sources of the all-sky astrophysical neutrino intensity in the 10-100 TeV range. The Eddington ratio is a key quantity characterizing black-hole accretion, and its distribution among AGNs contributes to systematic uncertainty in testing the AGN population as sources of high-energy neutrinos. In this work, we construct an observationally motivated Eddington-ratio distribution, accounting for its dependence on X-ray luminosity and redshift, and investigate its impact on high-energy emission within the magnetically powered corona framework. Our representative models broadly reproduce the observed all-sky neutrino spectrum from tens of TeV to PeV energies, while accounting for the cosmic X-ray background and providing a substantial contribution to the MeV gamma-ray background. We find that the predicted all-sky neutrino intensity in the 10-100~TeV range is relatively robust against details of the Eddingto ratio distribution, whereas the intensity above $\\sim100$ TeV is more sensitive to the population of low-Eddington-ratio AGNs. We also show that the diversity of Eddington ratios can introduce substantial scatter in the relation between neutrino and X-ray luminosities, depending on the model realization. Our results highlight the importance of measuring the Eddington ratios of individual AGNs and understanding the dependence of coronal properties on the Eddington ratio for more definitive multimessenger tests of the AGN-corona scenario.",
+    "lay_summary": "",
+    "scientific_summary": "",
+    "caveat": "",
+    "reference": "Yu-Jia Wei, Demma Al-Fadhel, Kohta Murase (2026), arXiv:2612.49088."
+  },
+  {
+    "id": "2612.48591",
+    "title": "Colors and Optical Luminosities of Cataclysmic Variables with Negative Superhumps in Gaia DR4",
+    "authors": [
+      "Qi-Bin Sun",
+      "Sheng-Bang Qian",
+      "Li-Ying Zhu",
+      "Qin-Mei Li"
+    ],
+    "published": "2026-12-30",
+    "updated": "2026-12-30",
+    "category": "astro-ph.SR",
+    "categories": [
+      "astro-ph.SR",
+      "astro-ph.GA"
+    ],
+    "topic": "agn",
+    "tags": [
+      "agn",
+      "accretion disk"
+    ],
+    "score": 10,
+    "status": "Preprint / verify journal status",
+    "version": 1,
+    "review_status": "metadata_only",
+    "evidence_level": "arXiv abstract (unreviewed)",
+    "link": "https://arxiv.org/abs/2612.48591",
+    "abstract": "Negative superhumps (nSHs) in cataclysmic variables (CVs) have periods a few percent shorter than the orbital period. They are generally attributed to retrograde precession of a tilted accretion disk, but the origin of the tilt remains unclear. We use Gaia Data Release 4 (DR4) photometry and a three-dimensional dust map to compare 87 CVs with reported nSHs and 2360 comparison objects covered by the map. We correct for interstellar extinction and apply the tentative DR4 parallax bias correction to each source. The nSH systems are bluer and brighter on average. Their mean color is 0.34 mag, compared with 0.69 mag for the comparison sample. The corresponding mean values of $M_{G,0}$ are 5.98 and 9.23 mag. Most nSH systems lie in the nova-like region of the color--magnitude diagram. The concentration of nSH dwarf novae in this region persists after we exclude Z Cam stars and apply the same quality cuts to both samples. For 63 pairs matched in period irrespective of subtype, the median differences (nSH minus comparison) are $-0.405$ mag in color and $-1.436$ mag in $M_{G,0}$. The color difference decreases when we also match in absolute magnitude. For the comparison CVs, an empirical fit of orbital period to corrected color and absolute magnitude gives a residual standard deviation of 0.26 in $\\ln P$. These results are consistent with stronger optical emission from a hot disk or a higher accretion state, although variability and selection effects may also contribute.",
+    "lay_summary": "",
+    "scientific_summary": "",
+    "caveat": "",
+    "reference": "Qi-Bin Sun, Sheng-Bang Qian, Li-Ying Zhu et al. (2026), arXiv:2612.48591."
+  },
+  {
+    "id": "2612.49089",
+    "title": "The GRAMS Project: A Next-Generation Mission for Gamma-Ray and Antimatter Studies",
+    "authors": [
+      "Svanik Tandon",
+      "for the GRAMS Collaboration"
+    ],
+    "published": "2026-12-30",
+    "updated": "2026-12-30",
+    "category": "astro-ph.HE",
+    "categories": [
+      "astro-ph.HE",
+      "hep-ex"
+    ],
+    "topic": "agn",
+    "tags": [
+      "active galactic"
+    ],
+    "score": 6,
+    "status": "Preprint / verify journal status",
+    "version": 1,
+    "review_status": "metadata_only",
+    "evidence_level": "arXiv abstract (unreviewed)",
+    "link": "https://arxiv.org/abs/2612.49089",
+    "abstract": "GRAMS (Gamma-Ray and AntiMatter Survey) is a NASA-supported mission designed to carry out both MeV gamma-ray observations and searches for indirect signatures of dark matter. Making use of cost-effective, scalable LArTPC (Liquid Argon Time Projection Chamber) technology, GRAMS can provide unprecedented sensitivity to gamma rays in the under-explored \"MeV gap,\" a crucial window for studying highly energetic, multi-messenger phenomena, including supernova remnants, neutron star mergers, gamma-ray bursts, and active galactic nuclei. The GRAMS LArTPC functions as both a Compton telescope and a 3D particle tracking detector, providing fine spatial and energy resolution. GRAMS has been funded by NASA for a prototype balloon flight (pGRAMS), slated to launch from Tucson, Arizona in 2027. In this contribution, we provide an overview of the GRAMS detection technique and mission progress, and present simulation-based sensitivity estimates to MeV gamma rays for a pGRAMS-scale detector on an ultra-long-duration balloon flight.",
+    "lay_summary": "",
+    "scientific_summary": "",
+    "caveat": "",
+    "reference": "Svanik Tandon, for the GRAMS Collaboration (2026), arXiv:2612.49089."
+  },
+  {
+    "id": "2612.48320",
+    "title": "Constraining the High-mass End of the Stellar Mass Function at $z\\sim2$ with a Wide-area Euclid Q1 Sample of Massive Red Galaxies",
+    "authors": [
+      "Cheng Cheng",
+      "Jia-sheng Huang",
+      "Haojing Yan",
+      "Weichen Wang",
+      "Yaru Shi"
+    ],
+    "published": "2026-12-30",
+    "updated": "2026-12-30",
+    "category": "astro-ph.GA",
+    "categories": [
+      "astro-ph.GA"
+    ],
+    "topic": "agn",
+    "tags": [
+      "balmer"
+    ],
+    "score": 6,
+    "status": "Preprint / verify journal status",
+    "version": 1,
+    "review_status": "metadata_only",
+    "evidence_level": "arXiv abstract (unreviewed)",
+    "link": "https://arxiv.org/abs/2612.48320",
+    "abstract": "We present a study of massive red galaxies at cosmic noon ($z\\sim2$) using Euclid Quick Release 1 near-infrared imaging in the North Ecliptic Pole field. A simple $Y-J$ and $J-H$ color selection isolates galaxies whose Balmer/4000 Angstrom break falls between the $Y$ and $J$ bands, targeting the progenitors of today's most massive quiescent systems. Combined with deep optical and mid-infrared data, we construct a stellar mass function over a large cosmological volume, reaching the rare high-mass regime where pencil-beam surveys are limited by small-number statistics and cosmic variance. Our measurements agree well with the massive end of the quiescent stellar mass function from deeper multi-wavelength catalogues, confirming that the simple Euclid selection captures the same dominant population. The wide survey area significantly reduces statistical uncertainties and provides a more robust census of galaxies with {$M_\\star \\gtrsim 10^{11}\\,M_\\odot$} at $z\\sim2$. Far-infrared detections indicate that dusty star-forming contaminants are not a major concern. A radial neighbor-count analysis further shows that the most massive galaxies ($\\log M_\\star/M_\\odot>11$) have an excess of similarly red neighbor galaxies on halo-like scales ($\\lesssim 75$ kpc), suggesting that environmental assembly is already underway at $z\\sim2$. These results highlight the power of wide-field space-based near-infrared surveys to bridge the gap between ultra-deep fields and statistically meaningful samples of rare objects. Future Euclid data releases, with complementary ground- and space-based observations, will sharpen constraints on the assembly and quenching of the most massive galaxies at early cosmic times.",
+    "lay_summary": "",
+    "scientific_summary": "",
+    "caveat": "",
+    "reference": "Cheng Cheng, Jia-sheng Huang, Haojing Yan et al. (2026), arXiv:2612.48320."
+  },
+  {
+    "id": "2612.48319",
+    "title": "Rest-UV absorption along the Dn4000 sequence: MgII as a statistical tracer of evolved stellar populations",
+    "authors": [
+      "Cheng Cheng",
+      "Jia-sheng Huang",
+      "Wei-Jian Guo",
+      "Weichen Wang"
+    ],
+    "published": "2026-12-30",
+    "updated": "2026-12-30",
+    "category": "astro-ph.GA",
+    "categories": [
+      "astro-ph.GA"
+    ],
+    "topic": "agn",
+    "tags": [
+      "agn"
+    ],
+    "score": 6,
+    "status": "Preprint / verify journal status",
+    "version": 1,
+    "review_status": "metadata_only",
+    "evidence_level": "arXiv abstract (unreviewed)",
+    "link": "https://arxiv.org/abs/2612.48319",
+    "abstract": "As the 4000 Angstrom break becomes observationally inaccessible for typical optical or near-infrared spectroscopy beyond $z\\sim1.5$, identifying reliable rest-UV features is essential for characterizing evolved stellar populations at high redshifts. We aim to establish the rest-frame MgII $λ\\lambda2796,2803$ absorption doublet as a statistical tracer of evolved stellar populations by calibrating it against standard optical diagnostics. Using galaxy spectroscopy from the Dark Energy Spectroscopic Instrument (DESI) Data Release 1 at $0.4<z<0.8$, we stack galaxies in bins of the optical D$_n$4000 index. We then measure the mean equivalent widths (EWs) of MgII, MgI, and H$δ$ along the stellar-population sequence. We find that the EWs of MgII and MgI increase monotonically with D$_n$4000, while H$δ$ varies only mildly along the sequence and lies below the single-burst model predictions. The observed trends are broadly consistent with theoretical stellar population models. Strong rest-UV MgII absorption is therefore a practical population-level indicator of evolved galaxies, although it does not give a precise age for an individual object. The calibration offers a reference for narrow- and medium-band searches for strong MgII absorbers at high redshift.",
+    "lay_summary": "",
+    "scientific_summary": "",
+    "caveat": "",
+    "reference": "Cheng Cheng, Jia-sheng Huang, Wei-Jian Guo et al. (2026), arXiv:2612.48319."
+  },
+  {
+    "id": "2612.47766",
+    "title": "Spatially resolved spectroscopy of the planetary nebula Sh 2-216:ionization structure and kinematics",
+    "authors": [
+      "Juan-Juan Ren",
+      "Wei Zhang",
+      "Chao Liu",
+      "Chao-Jian Wu",
+      "Jian-Jun Chen",
+      "Hong Wu"
+    ],
+    "published": "2026-12-30",
+    "updated": "2026-12-30",
+    "category": "astro-ph.SR",
+    "categories": [
+      "astro-ph.SR",
+      "astro-ph.GA"
+    ],
+    "topic": "agn",
+    "tags": [
+      "agn"
+    ],
+    "score": 6,
+    "status": "Preprint / verify journal status",
+    "version": 1,
+    "review_status": "metadata_only",
+    "evidence_level": "arXiv abstract (unreviewed)",
+    "link": "https://arxiv.org/abs/2612.47766",
+    "abstract": "We present LAMOST MRS-N spectra at R $\\sim$ 7500 of the nearby evolved planetary nebula Sh 2-216, spatially sampling the 1.6$^{\\circ}$-diameter nebula with more than 500 fibers. The nebula is of low excitation (median [NII]/H$α$ = 1.60, [SII]/H$α$ = 0.98) and highly rarefied, with more than half of the sightlines at the [SII] low-density limit, and the typical electron density ($n_{\\mathrm{e}}$) is $\\lesssim$ 10$^2$ cm$^{-3}$. The optically bright eastern rim has the lowest [SII]/H$α$. There is no evidence for a significant enhancement of $n_{\\mathrm{e}}$ in that rim. Its brightness is due to path length along the limb-brightened rim rather than to shock compression. A weak shock in the faint outer envelope cannot be excluded, but the density there remains $\\sim$ 10$^2$ cm$^{-3}$. The velocity field is quiet, with systemic velocity relative to the local standard of rest $V_{\\mathrm{LSR}}$ = +3.3 $\\mathrm{km\\,s^{-1}}$. The line-of-sight velocity amplitude is compatible with $v_{\\mathrm{exp}}$ < 4 $\\mathrm{km\\,s^{-1}}$ of Reynolds. The geometry is that of stage 3 of the Wareing-Zijlstra-O'Brien (WZO) sequence, and the leading rim is consistent with shaping by a magnetized interstellar medium (ISM).",
+    "lay_summary": "",
+    "scientific_summary": "",
+    "caveat": "",
+    "reference": "Juan-Juan Ren, Wei Zhang, Chao Liu et al. (2026), arXiv:2612.47766."
+  },
+  {
     "id": "2612.47072",
     "title": "Line reverberation mapping of active galactic nuclei with Gaia DR4",
     "authors": [
@@ -31,6 +264,35 @@
     "scientific_summary": "",
     "caveat": "",
     "reference": "Juri Wladimir Seib, Francisco Pozo Nuñez (2026), arXiv:2612.47072."
+  },
+  {
+    "id": "2612.47303",
+    "title": "Spatially resolved evidence for localized negative feedback from a low-luminosity AGN",
+    "authors": [
+      "Rogemar A. Riffel"
+    ],
+    "published": "2026-12-29",
+    "updated": "2026-12-29",
+    "category": "astro-ph.GA",
+    "categories": [
+      "astro-ph.GA"
+    ],
+    "topic": "agn",
+    "tags": [
+      "active galactic",
+      "agn"
+    ],
+    "score": 11,
+    "status": "Preprint / verify journal status",
+    "version": 1,
+    "review_status": "metadata_only",
+    "evidence_level": "arXiv abstract (unreviewed)",
+    "link": "https://arxiv.org/abs/2612.47303",
+    "abstract": "A major focus of modern astrophysics is understanding how galaxies stop forming stars and evolve into quiescent systems. Feedback from active galactic nuclei (AGNs), through the coupling of radiation or radiation-driven outflows with the interstellar medium, is widely invoked as a primary quenching mechanism in massive galaxies, although this radiative mode is generally assumed to operate efficiently only in luminous AGNs. However, the mismatch between the short variability timescales of AGN activity ($\\sim10^{4}$-$10^{7}$ yr) and the longer timescales traced by star formation indicators ($\\sim10^{7}$-$10^{8}$ yr) makes it elusive to directly observe AGN feedback in the act of suppressing star formation. We present spatially resolved evidence for localized suppression of star formation associated with a low-luminosity AGN in the nearby galaxy NGC 4303. Using high-resolution observations from HST, JWST, ALMA, VLT/MUSE, and VLT/SINFONI, we resolve the AGN-associated ionized-gas outflow and the circumnuclear star-forming ring on scales of a few hundred parsecs. We find that the mean H$α$-based star formation rate in the portions of the ring overlapping the projected outflow bicone is 40-45% lower than outside the bicone. This localized reduction is not explained by the observed spatial distribution of extinction, while comparisons with outflow kinematics and gas-excitation diagnostics do not uniquely distinguish between mechanical interaction and the AGN radiation field. These results establish a spatially resolved association between a low-luminosity AGN outflow and reduced circumnuclear star formation, suggesting that localized negative feedback can occur even in relatively weak AGNs. They highlight the potential role of low-luminosity AGNs in regulating star formation in galaxy nuclei and motivate further investigation of how this effect contributes to long-term galaxy evolution.",
+    "lay_summary": "",
+    "scientific_summary": "",
+    "caveat": "",
+    "reference": "Rogemar A. Riffel (2026), arXiv:2612.47303."
   },
   {
     "id": "2612.47134",
